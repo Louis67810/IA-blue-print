@@ -1,0 +1,189 @@
+<title>Gagnez du temps · briefs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : une colonne de lecture, en-tête de carte, onglets, puis brief complet dépliable */
+:root{
+  --bg:#F3F0ED; --surface:#FFFFFF; --sunk:#ECE7E1; --line:#E2DCD4;
+  --fg:#1C1B19; --muted:#6F6A63; --accent:#3745F1; --accent-soft:#E4E6FD;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1A1917; --surface:#242220; --sunk:#2C2A27; --line:#3A3733;
+  --fg:#EEEAE4; --muted:#A39D94; --accent:#8C95FF; --accent-soft:#2B2E52; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1A1917; --surface:#242220; --sunk:#2C2A27; --line:#3A3733;
+  --fg:#EEEAE4; --muted:#A39D94; --accent:#8C95FF; --accent-soft:#2B2E52; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.15;margin:8px 0 10px;font-weight:600;text-wrap:balance;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:62ch;margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.head{padding:28px;display:grid;gap:18px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.fact{background:var(--sunk);border-radius:10px;padding:12px 14px}
+.fact b{display:block;font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:28px 0 14px}
+.tab{font:inherit;font-size:14px;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tab:focus-visible,.thumb:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.panel{padding:26px;display:grid;gap:22px}
+.concept{font-size:19px;font-weight:500;line-height:1.35;margin:0;text-wrap:balance}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-family:var(--mono);font-size:12px;background:var(--sunk);border-radius:6px;padding:3px 8px;color:var(--muted)}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ref{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.thumb{display:block;border:0;padding:0;background:var(--sunk);cursor:zoom-in;width:100%}
+.thumb img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ref-body{padding:12px 14px;display:grid;gap:6px;font-size:14px}
+.ref-id{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.ref-body p{margin:0}
+.ref-body .no{color:var(--muted)}
+.ref-body a{color:var(--muted);font-size:12px}
+.fiche{min-width:0}
+.md h2{font-size:19px;margin:0 0 10px;font-weight:600}
+.md h3{font-size:16px;margin:22px 0 8px}
+.md p,.md li{max-width:75ch}
+.md ol,.md ul{padding-left:20px}
+.md li{margin:4px 0}
+.md table{border-collapse:collapse;font-size:13.5px;min-width:640px}
+.md th,.md td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.md th{font-weight:600;background:var(--sunk)}
+.md code{font-family:var(--mono);font-size:13px;background:var(--sunk);padding:1px 5px;border-radius:4px}
+.md hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.scroll{overflow-x:auto}
+.cmp{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+.cmp thead th{font-weight:600}
+.cmp tbody th{font-family:var(--mono);font-weight:500;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;width:150px}
+.pick{display:inline-block;font-family:var(--mono);font-size:11px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.minis{display:flex;gap:6px;flex-wrap:wrap}
+.minis button{width:64px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:zoom-in;background:var(--sunk)}
+.minis img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+details{margin-top:28px}
+summary{cursor:pointer;padding:18px 22px;font-weight:500}
+details .md{padding:0 26px 26px}
+.lb{position:fixed;inset:0;background:rgba(15,14,12,.86);display:flex;align-items:center;justify-content:center;padding:max(20px,env(safe-area-inset-top,0px)) 20px 20px;z-index:20;cursor:zoom-out}
+.lb img{max-height:92vh;max-width:96vw;border-radius:8px;width:auto}
+.lb span{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#EEE;font-family:var(--mono);font-size:12px}
+</style>
+
+<div class="wrap">
+  <div class="eyebrow">Brief d'illustration · carte bénéfice · 569 × 597</div>
+  <h1>Gagnez du temps au quotidien</h1>
+  <p class="lede">Automatisez les tâches répétitives et concentrez-vous sur ce qui compte vraiment pour votre activité.</p>
+
+  <div class="card head" style="margin-top:24px">
+    <div class="facts">
+      <div class="fact"><b>Le lecteur se projette</b>Demain à 8 h, les corvées du jour sont déjà faites. Il ne reste que le travail qui fait avancer son activité.</div>
+      <div class="fact"><b>Le moment qui le prouve</b>Il ouvre son ordinateur et voit que tout ce qui revient chaque jour a tourné sans lui.</div>
+      <div class="fact"><b>Le contraste visible</b>La répétition petite, pâle, identique, gérée par la marque, contre ce qui compte : grand, net, avec un nom de client.</div>
+    </div>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Variantes">
+    <button class="tab" role="tab" id="t-a" aria-controls="p-a" data-v="a">A · La semaine dégagée</button>
+    <button class="tab" role="tab" id="t-b" aria-controls="p-b" data-v="b">B · Écrit une fois, fait chaque matin</button>
+    <button class="tab" role="tab" id="t-c" aria-controls="p-c" data-v="c">C · La liste qui fond</button>
+    <button class="tab" role="tab" id="t-comparer" aria-controls="p-comparer" data-v="comparer">Comparer</button>
+  </div>
+
+  <section class="card panel" role="tabpanel" id="p-a" aria-labelledby="t-a">
+    <p class="concept">Une semaine où la même corvée revient chaque matin, petite et pâle, gérée par la marque, et où un grand bloc net est réservé à un client.</p>
+    <div class="tags"><span class="tag">interface idéalisée</span><span class="tag">rail répété + grand bloc libre</span><span class="tag">lecture horizontale</span><span class="tag">0 lien · 0 curseur</span></div>
+    <div class="refs">
+      <div class="ref"><button class="thumb" data-full="img/bgef4759a8-a.jpg" data-cap="bgef4759a8 · case bas-gauche"><img src="img/bgef4759a8-a.jpg" alt="Calendrier sombre avec liste de tâches à glisser dans les créneaux"></button>
+        <div class="ref-body"><span class="ref-id">bgef4759a8 · calendrier + tâches</span><p>Repris : la grille où les tâches deviennent des blocs de temps, blocs pâles derrière et un bloc net devant.</p><p class="no">Laissé : mode sombre, violet, la liste « My tasks » à cases.</p><a href="img/bgef4759a8.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+      <div class="ref"><button class="thumb" data-full="img/bgef4759a8-b.jpg" data-cap="bgef4759a8 · case bas-droite"><img src="img/bgef4759a8-b.jpg" alt="Tâche glissée dans le calendrier, panneau Auto scheduled"></button>
+        <div class="ref-body"><span class="ref-id">bgef4759a8 · « Auto scheduled »</span><p>Repris : l'idée qu'une tâche se place toute seule dans le temps.</p><p class="no">Laissé : le panneau de réglages (Estimate, Deadline).</p><a href="img/bgef4759a8.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+      <div class="ref"><button class="thumb" data-full="img/bg7919e011-a.jpg" data-cap="bg7919e011 · Schedule Payment"><img src="img/bg7919e011-a.jpg" alt="Carte de paiement programmé, mention Monthly on 2nd"></button>
+        <div class="ref-body"><span class="ref-id">bg7919e011 · Schedule Payment</span><p>Repris : dire « récurrent » en très peu, une ligne nette et une mention grise, pour les barres du rail.</p><p class="no">Laissé : montant, e-mail, dégradé vert.</p><a href="img/bg7919e011.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+    </div>
+    <div class="fiche md" id="f-a"></div>
+  </section>
+
+  <section class="card panel" role="tabpanel" id="p-b" aria-labelledby="t-b" hidden>
+    <p class="concept">Une seule règle posée une fois en haut, et sous elle la pile de ses passages jour après jour : aujourd'hui net devant, les jours d'avant qui s'éloignent.</p>
+    <div class="tags"><span class="tag">bénéfice abstrait</span><span class="tag">règle + pile d'exécutions</span><span class="tag">lecture verticale</span><span class="tag">1 lien · 0 curseur</span></div>
+    <div class="refs">
+      <div class="ref"><button class="thumb" data-full="img/bgfd2acfd5-a.jpg" data-cap="bgfd2acfd5 · Robust alerting"><img src="img/bgfd2acfd5-a.jpg" alt="Carte blanche avec une condition If Monday 9 AM surlignée"></button>
+        <div class="ref-body"><span class="ref-id">bgfd2acfd5 · Robust alerting</span><p>Repris : la condition en petite pastille surlignée dans une grande carte blanche presque vide.</p><p class="no">Laissé : le « If » et l'écriture code, l'orange vif.</p><a href="img/bgfd2acfd5.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+      <div class="ref"><button class="thumb" data-full="img/bg1820874f-a.jpg" data-cap="bg1820874f · Workflow Runs"><img src="img/bg1820874f-a.jpg" alt="Rangée Run cochée en vert, la précédente éteinte derrière"></button>
+        <div class="ref-body"><span class="ref-id">bg1820874f · Workflow Runs</span><p>Repris : la rangée d'exécution nette avec sa coche, la même juste derrière, plus petite et éteinte.</p><p class="no">Laissé : le compteur géant, le mode sombre.</p><a href="img/bg1820874f.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+      <div class="ref"><button class="thumb" data-full="img/be60bc9f4b-a.jpg" data-cap="be60bc9f4b · Automated Follow-Ups"><img src="img/be60bc9f4b-a.jpg" alt="Séquence de relances avec interrupteur On et étapes cochées"></button>
+        <div class="ref-body"><span class="ref-id">be60bc9f4b · Automated Follow-Ups</span><p>Repris : l'interrupteur « On » sur la règle et les étapes cochées, très peu de texte.</p><p class="no">Laissé : la frise Day 1 / 3 / 7, le graphique 68 %, le bleu ciel.</p><a href="img/be60bc9f4b.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+    </div>
+    <div class="fiche md" id="f-b"></div>
+  </section>
+
+  <section class="card panel" role="tabpanel" id="p-c" aria-labelledby="t-c" hidden>
+    <p class="concept">Avant, une to-do du matin pleine de corvées ; après, ces corvées repliées en une ligne déjà faite, et une seule tâche nette, celle qui compte.</p>
+    <div class="tags"><span class="tag">avant / après</span><span class="tag">liste repliée + carte sortie</span><span class="tag">diagonale</span><span class="tag">0 lien · 0 curseur</span></div>
+    <div class="refs">
+      <div class="ref"><button class="thumb" data-full="img/bg4d8cd962-a.jpg" data-cap="bg4d8cd962 · Payroll Success"><img src="img/bg4d8cd962-a.jpg" alt="Notification Payroll Success posée sur un tableau de salaires"></button>
+        <div class="ref-body"><span class="ref-id">bg4d8cd962 · Payroll Success</span><p>Repris : la notification « c'est fait » posée par-dessus la liste, qui la déborde.</p><p class="no">Laissé : le tableau, les statuts colorés, le mode sombre.</p><a href="img/bg4d8cd962.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+      <div class="ref"><button class="thumb" data-full="img/bg72cab160-a.jpg" data-cap="bg72cab160 · Smart incident merging"><img src="img/bg72cab160-a.jpg" alt="Cinq incidents regroupés sous une seule ligne d'en-tête"></button>
+        <div class="ref-body"><span class="ref-id">bg72cab160 · Smart incident merging</span><p>Repris : plusieurs éléments rassemblés sous une ligne d'en-tête, les autres glissés dessous et qui s'éteignent.</p><p class="no">Laissé : le rouge d'alerte, les URL, le mode sombre.</p><a href="img/bg72cab160.jpg" target="_blank" rel="noopener">Image entière</a></div></div>
+    </div>
+    <div class="fiche md" id="f-c"></div>
+  </section>
+
+  <section class="card panel" role="tabpanel" id="p-comparer" aria-labelledby="t-comparer" hidden>
+    <div class="scroll">
+      <table class="cmp">
+        <thead><tr><th></th><th>A · La semaine dégagée</th><th>B · Écrit une fois</th><th>C · La liste qui fond <span class="pick">recommandée</span></th></tr></thead>
+        <tbody>
+          <tr><th>Idée</th><td>La même corvée chaque matin, pâle ; un grand bloc net pour un client.</td><td>Une règle en haut, la pile de ses passages jour après jour.</td><td>La to-do de corvées repliée en une ligne faite ; une seule tâche qui compte.</td></tr>
+          <tr><th>« Au quotidien »</th><td>Le rail identique du lundi au vendredi.</td><td>« Chaque jour · 8 h 00 » et la pile qui s'enfonce.</td><td>« 6 tâches faites à 8 h 02 ».</td></tr>
+          <tr><th>« Ce qui compte »</th><td>Bloc « Atelier stratégie · Client Moreau ».</td><td>Les clients relancés, sans vous (plus faible).</td><td>Carte « Préparer le rendez-vous Lefèvre ».</td></tr>
+          <tr><th>Famille</th><td>Interface idéalisée</td><td>Bénéfice abstrait</td><td>Avant / après</td></tr>
+          <tr><th>Point focal</th><td>Le bloc qui déborde sur deux jours</td><td>La rangée « Aujourd'hui, 8 h 00 »</td><td>La carte Lefèvre, case vide</td></tr>
+          <tr><th>Éléments · textes</th><td>4 · 16 (lecture du calendrier)</td><td>4 · 6</td><td>5 · 7</td></tr>
+          <tr><th>Note /25</th><td>22</td><td>22</td><td>23</td></tr>
+          <tr><th>Quand la choisir</th><td>Si une autre carte de la page fait déjà un avant/après.</td><td>Si la page parle surtout de régler une fois.</td><td>Par défaut : elle dit le titre et la description.</td></tr>
+          <tr><th>Références</th><td><div class="minis"><button data-full="img/bgef4759a8-a.jpg" data-cap="bgef4759a8"><img src="img/bgef4759a8-a.jpg" alt="bgef4759a8"></button><button data-full="img/bg7919e011-a.jpg" data-cap="bg7919e011"><img src="img/bg7919e011-a.jpg" alt="bg7919e011"></button></div></td>
+            <td><div class="minis"><button data-full="img/bgfd2acfd5-a.jpg" data-cap="bgfd2acfd5"><img src="img/bgfd2acfd5-a.jpg" alt="bgfd2acfd5"></button><button data-full="img/bg1820874f-a.jpg" data-cap="bg1820874f"><img src="img/bg1820874f-a.jpg" alt="bg1820874f"></button><button data-full="img/be60bc9f4b-a.jpg" data-cap="be60bc9f4b"><img src="img/be60bc9f4b-a.jpg" alt="be60bc9f4b"></button></div></td>
+            <td><div class="minis"><button data-full="img/bg4d8cd962-a.jpg" data-cap="bg4d8cd962"><img src="img/bg4d8cd962-a.jpg" alt="bg4d8cd962"></button><button data-full="img/bg72cab160-a.jpg" data-cap="bg72cab160"><img src="img/bg72cab160-a.jpg" alt="bg72cab160"></button></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="card">
+    <summary>Brief complet (bénéfice, grille de notation, trois fiches, règles qui ont gêné)</summary>
+    <div class="md" id="full">Chargement du brief…</div>
+  </details>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+<script>
+const tabs=[...document.querySelectorAll('.tab')];
+function show(v){
+  if(!document.getElementById('p-'+v)) v='a';
+  tabs.forEach(t=>{const on=t.dataset.v===v;t.setAttribute('aria-selected',on);document.getElementById('p-'+t.dataset.v).hidden=!on;});
+}
+tabs.forEach(t=>t.addEventListener('click',()=>{show(t.dataset.v);history.replaceState(null,'','#'+t.dataset.v);}));
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1)||'a');
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-full]'); if(!b) return;
+  const lb=document.createElement('div'); lb.className='lb';
+  lb.innerHTML='<img alt=""><span></span>'; lb.querySelector('img').src=b.dataset.full; lb.querySelector('span').textContent=b.dataset.cap+' · cliquer pour fermer';
+  lb.addEventListener('click',()=>lb.remove()); document.body.appendChild(lb);
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.lb').forEach(n=>n.remove());});
+
+const wrapTables=root=>root.querySelectorAll('table').forEach(t=>{const d=document.createElement('div');d.className='scroll';t.before(d);d.appendChild(t);});
+fetch('briefs.md').then(r=>r.text()).then(md=>{
+  const full=document.getElementById('full'); full.innerHTML=marked.parse(md); wrapTables(full);
+  const parts=md.split(/\n(?=## )/);
+  const pick=n=>parts.find(p=>p.startsWith('## '+n+'.'))||'';
+  [['f-a',3],['f-b',4],['f-c',5]].forEach(([id,n])=>{
+    const s=pick(n).replace(/^## [^\n]*\n/,'').replace(/\n---\s*$/,'');
+    document.getElementById(id).innerHTML='<h2>Fiche de construction</h2>'+marked.parse(s);
+  });
+}).catch(()=>{document.getElementById('full').textContent='Le brief n’a pas pu être chargé.';});
+</script>

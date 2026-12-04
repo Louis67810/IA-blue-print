@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 398" width="568" height="398"><defs><clipPath id="c"><rect width="568" height="398"/></clipPath></defs><rect width="568" height="398" fill="#EFEBE7"/><g clip-path="url(#c)">
+<rect x="114" y="24" width="340" height="350" rx="22" fill="#E6E0D9" stroke="none" stroke-width="1" opacity="1"/>
+<g opacity="1"><rect x="130" y="43" width="308" height="318" rx="16" fill="#000" opacity=".05"/><rect x="130" y="40" width="308" height="318" rx="16" fill="#fff" stroke="#D9D3CB"/></g>
+<rect x="146" y="56" width="276" height="110" rx="12" fill="#F5F3F0" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="174" cy="86" r="14" fill="#D9CFC4" stroke="none" opacity="1"/>
+<text x="198" y="91" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F1B17" text-anchor="start" opacity="1">Claire Roux</text>
+<text x="162" y="124" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="1">Fuite sous l’évier, vous pourriez</text>
+<text x="162" y="142" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="1">passer cette semaine ?</text>
+<text x="146" y="192" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#8C857D" text-anchor="start" opacity="1">Réponse de l’atelier</text>
+<text x="146" y="216" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="1">Bonjour Madame Roux, je peux</text>
+<text x="146" y="234" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="1">passer à l’un de ces horaires :</text>
+<rect x="146" y="262" width="120" height="40" rx="20" fill="#fff" stroke="#D9D3CB" stroke-width="1" opacity="1"/>
+<text x="206" y="287" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F1B17" text-anchor="middle" opacity="1">Ven. 14:00</text>
+<rect x="278" y="262" width="144" height="40" rx="20" fill="#1F1B17" stroke="#1F1B17" stroke-width="1" opacity="1"/>
+<text x="350" y="287" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle" opacity="1">Jeu. 9:00</text>
+<path d="M412 292 l0 18 l5 -5 l4 8 l3 -1.5 l-4 -8 l7 0 z" fill="#1F1B17" stroke="#fff" stroke-width="1"/>
+<rect x="424" y="312" width="48.1" height="20" rx="10" fill="#F1D9D9" stroke="none" stroke-width="1" opacity="1"/>
+<text x="432" y="326" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#1F1B17" text-anchor="start" opacity="1">Claire</text>
+<rect x="272" y="256" width="156" height="52" rx="24" fill="none" stroke="#3745F1" stroke-width="1.5" stroke-dasharray="5 4"/>
+</g></svg>

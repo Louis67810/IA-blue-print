@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+.figwright/
+*.log
+.env*
+.DS_Store
+Thumbs.db

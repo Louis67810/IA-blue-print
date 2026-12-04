@@ -1,0 +1,1906 @@
+[
+ {
+  "id": "6086-222",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Priority Inbox Sorting",
+  "themes": [
+   "ia",
+   "tri",
+   "priorite"
+  ],
+  "idee": "boîte mail : une ligne sortie et mise en avant, curseur, le reste estompé",
+  "fichier": "img/6086-222.jpg",
+  "w": 1281,
+  "h": 1349,
+  "page": ""
+ },
+ {
+  "id": "6086-223",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Turn Conversation into Profitable Outcome",
+  "themes": [
+   "ia",
+   "prediction",
+   "donnees",
+   "priorite"
+  ],
+  "idee": "une ligne choisie, 3 pilules sombres de prédictions reliées par des fils",
+  "fichier": "img/6086-223.jpg",
+  "w": 1594,
+  "h": 1600,
+  "page": ""
+ },
+ {
+  "id": "6086-224",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Instant Smart Reply",
+  "themes": [
+   "ia",
+   "redaction",
+   "vitesse",
+   "gain-de-temps"
+  ],
+  "idee": "éditeur de mail, texte surligné, barre de format + curseur, pilule « en train de réfléchir »",
+  "fichier": "img/6086-224.jpg",
+  "w": 1600,
+  "h": 1158,
+  "page": ""
+ },
+ {
+  "id": "6086-225",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Automated Follow-up Nudge",
+  "themes": [
+   "automatisation",
+   "relances",
+   "gain-de-temps"
+  ],
+  "idee": "menu, un élément sorti + interrupteur + curseur, carte de mail, pilule « relance programmée demain 9 h »",
+  "fichier": "img/6086-225.jpg",
+  "w": 1600,
+  "h": 1158,
+  "page": ""
+ },
+ {
+  "id": "6086-210",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Onglets par public (Non-Profits)",
+  "themes": [
+   "paiement",
+   "public"
+  ],
+  "idee": "onglets, carte, une ligne de taux sortie + curseur",
+  "fichier": "img/6086-210.jpg",
+  "w": 1600,
+  "h": 1390,
+  "page": ""
+ },
+ {
+  "id": "6086-226",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Onglets par public (Startups)",
+  "themes": [
+   "paiement",
+   "statut"
+  ],
+  "idee": "pilule → carte de compte → statut, en ligne verticale",
+  "fichier": "img/6086-226.jpg",
+  "w": 1600,
+  "h": 1391,
+  "page": ""
+ },
+ {
+  "id": "6086-227",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Onglets par public (Established Businesses)",
+  "themes": [
+   "supervision",
+   "international"
+  ],
+  "idee": "radar en ondes, pastille centrale, éléments en orbite captés",
+  "fichier": "img/6086-227.jpg",
+  "w": 1600,
+  "h": 1391,
+  "page": ""
+ },
+ {
+  "id": "6086-228",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Onglets par public (Freelancers)",
+  "themes": [
+   "flux",
+   "international"
+  ],
+  "idee": "envoi → réseau d'hexagones → réception",
+  "fichier": "img/6086-228.jpg",
+  "w": 1600,
+  "h": 1391,
+  "page": ""
+ },
+ {
+  "id": "6095-11",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Fill out / Get approved / Start processing",
+  "themes": [
+   "etapes",
+   "simplicite"
+  ],
+  "idee": "3 étapes reliées, chacune un petit objet",
+  "fichier": "img/6095-11.jpg",
+  "w": 1600,
+  "h": 545,
+  "page": ""
+ },
+ {
+  "id": "6095-14",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Bento Apptics (checkout, abonnements, analyse)",
+  "themes": [
+   "paiement",
+   "croissance",
+   "donnees"
+  ],
+  "idee": "5 cases : formulaire, convergence d'avatars, barres + bouton, tableau de bord, carte client",
+  "fichier": "img/6095-14.jpg",
+  "w": 1600,
+  "h": 1105,
+  "page": ""
+ },
+ {
+  "id": "6096-2",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Monitoring Everywhere",
+  "themes": [
+   "supervision",
+   "notifications"
+  ],
+  "idee": "téléphone flou, une notification nette par-dessus",
+  "fichier": "img/6096-2.jpg",
+  "w": 1013,
+  "h": 1180,
+  "page": ""
+ },
+ {
+  "id": "6096-4",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Minimize fines / Avoid pulled campaigns / Protect reputation",
+  "themes": [
+   "risques",
+   "donnees",
+   "preuve"
+  ],
+  "idee": "3 cartes : courbe qui baisse, calendrier avec jauges, avis notés",
+  "fichier": "img/6096-4.jpg",
+  "w": 1600,
+  "h": 900,
+  "page": ""
+ },
+ {
+  "id": "6095-20",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Des retours sous-exploités / Données dispersées / Audits coûteux",
+  "themes": [
+   "probleme",
+   "temps",
+   "couts"
+  ],
+  "idee": "compteur rouge, logos éparpillés reliés en pointillés, document avec pilules rouges de coûts",
+  "fichier": "img/6095-20.jpg",
+  "w": 1600,
+  "h": 760,
+  "page": ""
+ },
+ {
+  "id": "6095-23",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "API & configurations avancées",
+  "themes": [
+   "configuration",
+   "integrations"
+  ],
+  "idee": "rangées de logos avec interrupteurs",
+  "fichier": "img/6095-23.jpg",
+  "w": 1093,
+  "h": 1600,
+  "page": ""
+ },
+ {
+  "id": "6096-7",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Un onglet par établissement / Répondre prend un temps fou",
+  "themes": [
+   "probleme",
+   "temps",
+   "gain-de-temps"
+  ],
+  "idee": "onglets de navigateur + « +99 » ; document « temps consacré » : calcul 5 min x 48 avis = +42 h par mois",
+  "fichier": "img/6096-7.jpg",
+  "w": 1600,
+  "h": 1254,
+  "page": ""
+ },
+ {
+  "id": "6095-26",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Dix minutes par semaine suffisent (3 étapes)",
+  "themes": [
+   "temps",
+   "gain-de-temps",
+   "etapes",
+   "simplicite"
+  ],
+  "idee": "liste cochée + bouton ; avis → éclair → réponse suggérée ; « approuver et publier » + curseur",
+  "fichier": "img/6095-26.jpg",
+  "w": 1600,
+  "h": 1111,
+  "page": ""
+ },
+ {
+  "id": "6096-13",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Gagnez des dizaines d'heures / Évitez les erreurs / Tout centralisé / …",
+  "themes": [
+   "temps",
+   "gain-de-temps",
+   "centralisation",
+   "erreurs",
+   "prix"
+  ],
+  "idee": "documents + graphique « +175 heures économisées » ; erreurs avec une sortie en rouge ; centre + orbite ; fiches ; comparaison de prix",
+  "fichier": "img/6096-13.jpg",
+  "w": 1600,
+  "h": 1299,
+  "page": ""
+ },
+ {
+  "id": "6097-29",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "3 étapes : Inscription / Ajoutez / Accédez",
+  "themes": [
+   "etapes",
+   "simplicite"
+  ],
+  "idee": "bouton seul incliné + main ; carte avec bouton ; grille avec main",
+  "fichier": "img/6097-29.jpg",
+  "w": 1600,
+  "h": 850,
+  "page": ""
+ },
+ {
+  "id": "6096-10",
+  "origine": "figma",
+  "statut": "structure",
+  "titre": "Avis : réponses, roue, fiches, sujets, concurrents, alerte",
+  "themes": [
+   "validation",
+   "gain-de-temps",
+   "alertes",
+   "comparaison"
+  ],
+  "idee": "6 cases : réponse suggérée + « valider » ; roue ; liste à points verts ; barres de sujets ; barres comparées ; carte arrière derrière la réponse (effet aimé par Louis)",
+  "fichier": "img/6096-10.jpg",
+  "w": 1600,
+  "h": 1419,
+  "page": ""
+ },
+ {
+  "id": "bg73961270",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site wope.com",
+  "themes": [
+   "ia",
+   "acces"
+  ],
+  "idee": "3 cartes empilées : bouton avec curseurs, orbite d'icônes, objet 3D",
+  "fichier": "img/bg73961270.jpg",
+  "w": 1400,
+  "h": 1368,
+  "page": "https://wope.com/",
+  "src": "https://s.bentogrids.com/clsxgsmxf00014s2q9imcbm4s.webp"
+ },
+ {
+  "id": "bgb6c10ffc",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "contenu",
+   "produit"
+  ],
+  "idee": "bento produit audio : note chiffrée, objet central, liste",
+  "fichier": "img/bgb6c10ffc.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://dribbble.com/shots/20779529-Echo-Visual-Identity",
+  "src": "https://s.bentogrids.com/clsbmr9sg001jers3hn20j9jn.png"
+ },
+ {
+  "id": "bge57d9155",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site mintlify.com",
+  "themes": [
+   "developpeur",
+   "vitesse"
+  ],
+  "idee": "fenêtre doc + éclair, logos en pile, historique",
+  "fichier": "img/bge57d9155.jpg",
+  "w": 1400,
+  "h": 935,
+  "page": "https://mintlify.com/",
+  "src": "https://s.bentogrids.com/cltisk6af00011aqwa2gbx6ox.png"
+ },
+ {
+  "id": "bg88b694fa",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site attio.com",
+  "themes": [
+   "donnees",
+   "tableau-de-bord",
+   "collaboration"
+  ],
+  "idee": "carte avec infobulle, onglets de tableaux de bord, courbe + bouton ajouter, curseurs",
+  "fichier": "img/bg88b694fa.jpg",
+  "w": 1400,
+  "h": 1048,
+  "page": "https://attio.com/",
+  "src": "https://s.bentogrids.com/clt0010b300013vm4txu9vyq6.png"
+ },
+ {
+  "id": "bg9689a12e",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "preuve",
+   "gagner-plus",
+   "formation"
+  ],
+  "idee": "avant → après chiffré (65 $ → 130 $), barre de croissance, rangée de labels",
+  "fichier": "img/bg9689a12e.jpg",
+  "w": 1400,
+  "h": 1211,
+  "page": "https://twitter.com/ivanvolti",
+  "src": "https://s.bentogrids.com/clsbnl1m5003cers35bs91bzr.png"
+ },
+ {
+  "id": "bgdcb4e708",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site glassflow.dev",
+  "themes": [
+   "infrastructure",
+   "securite",
+   "ia"
+  ],
+  "idee": "objets 3D (nuage, coffre, ruban infini), notification de statut",
+  "fichier": "img/bgdcb4e708.jpg",
+  "w": 1400,
+  "h": 882,
+  "page": "https://www.glassflow.dev/",
+  "src": "https://s.bentogrids.com/cm05fqvat000012h2e0ffe2rx.webp"
+ },
+ {
+  "id": "bgcfd0da63",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "communaute",
+   "recompenses"
+  ],
+  "idee": "classement en barres, trophée, avatars, gros chiffre",
+  "fichier": "img/bgcfd0da63.jpg",
+  "w": 1400,
+  "h": 1544,
+  "page": "https://twitter.com/namyakhann/status/1688909786707079169",
+  "src": "https://s.bentogrids.com/clsbom02e004uers34xo7emcc.png"
+ },
+ {
+  "id": "bg7919e011",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site copperx.io",
+  "themes": [
+   "paiement",
+   "automatisation",
+   "equipe"
+  ],
+  "idee": "listes de personnes + bouton, paiement programmé, flux d'envoi",
+  "fichier": "img/bg7919e011.jpg",
+  "w": 1400,
+  "h": 966,
+  "page": "https://copperx.io/payout",
+  "src": "https://s.bentogrids.com/cltfy7dxu0000n8ztbrubv5om.png"
+ },
+ {
+  "id": "bgcdd0fd14",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site dovetail.com",
+  "themes": [
+   "ia",
+   "transcription",
+   "contenu"
+  ],
+  "idee": "bulles, surlignage + menu « Magic », résumé horodaté, regroupement",
+  "fichier": "img/bgcdd0fd14.jpg",
+  "w": 1400,
+  "h": 1410,
+  "page": "https://dovetail.com/",
+  "src": "https://s.bentogrids.com/clzjt5i6s000emwvmohesfqky.png"
+ },
+ {
+  "id": "bg72a3882b",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "vitesse",
+   "transformation",
+   "fichiers",
+   "gain-de-temps"
+  ],
+  "idee": "onde audio qui devient texte, processeur pour la vitesse, fichiers qui montent en liste",
+  "fichier": "img/bg72a3882b.jpg",
+  "w": 1400,
+  "h": 893,
+  "page": "https://twitter.com/arvydas_gecas/status/1771167007708160251",
+  "src": "https://s.bentogrids.com/clugx8nh60000az3ggutkwhn4.webp"
+ },
+ {
+  "id": "bg36a2cfe6",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site artone.studio",
+  "themes": [
+   "temps",
+   "vitesse",
+   "delai",
+   "gain-de-temps"
+  ],
+  "idee": "gros chiffre « 48 h », facture barrée, bouton « Pause », curseurs nommés",
+  "fichier": "img/bg36a2cfe6.jpg",
+  "w": 1400,
+  "h": 869,
+  "page": "https://www.artone.studio/",
+  "src": "https://s.bentogrids.com/clt9vmypm00007uy5sje08p8e.webp"
+ },
+ {
+  "id": "bg88cbf19e",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "donnees",
+   "recherche"
+  ],
+  "idee": "tableaux, scan, fiche marque",
+  "fichier": "img/bg88cbf19e.jpg",
+  "w": 1400,
+  "h": 1019,
+  "page": "https://dribbble.com/shots/23464708-Alqen-Website",
+  "src": "https://s.bentogrids.com/cltg0w8tp000046o8zqjdvbti.png"
+ },
+ {
+  "id": "bg0943443e",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site bolt.com",
+  "themes": [
+   "conversion"
+  ],
+  "idee": "illustrations dessinées : style à ne pas prendre",
+  "fichier": "img/bg0943443e.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://www.bolt.com/",
+  "src": "https://s.bentogrids.com/clsbogl1s004cers3fygg6hgw.png"
+ },
+ {
+  "id": "bgf072ae02",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "collaboration",
+   "developpeur"
+  ],
+  "idee": "code + curseurs, partage, chat",
+  "fichier": "img/bgf072ae02.jpg",
+  "w": 1400,
+  "h": 1254,
+  "page": "https://dribbble.com/shots/23021428--Proda-Website-Bento-Box",
+  "src": "https://s.bentogrids.com/cltgwepl000002n3gvyq36d6s.png"
+ },
+ {
+  "id": "bg0f28cfe7",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site taipy.io",
+  "themes": [
+   "temps",
+   "planification",
+   "automatisation"
+  ],
+  "idee": "scénario en nœuds reliés, minuteur rond 09:16, bouton « Run the task », courbe",
+  "fichier": "img/bg0f28cfe7.jpg",
+  "w": 1400,
+  "h": 889,
+  "page": "https://taipy.io/",
+  "src": "https://s.bentogrids.com/clzjtyh3g000e12lei273gzyf.png"
+ },
+ {
+  "id": "be00123cd4",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Features Section ♻️",
+  "themes": [
+   "fonctionnalites"
+  ],
+  "idee": "grille d'icônes + texte (aucune illustration)",
+  "fichier": "img/be00123cd4.jpg",
+  "w": 1400,
+  "h": 1051,
+  "page": "https://www.behance.net/gallery/207198761/Features-Section-",
+  "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0703b6207198761.66d95b0a3e5b1.jpg"
+ },
+ {
+  "id": "bg4a0fc0fb",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site novabenefits.com",
+  "themes": [
+   "sante",
+   "mobile"
+  ],
+  "idee": "téléphone + carte de statut, photos",
+  "fichier": "img/bg4a0fc0fb.jpg",
+  "w": 1400,
+  "h": 698,
+  "page": "https://www.novabenefits.com/",
+  "src": "https://s.bentogrids.com/clsutamlb0001ari3oue10w4t.png"
+ },
+ {
+  "id": "bge38b52ef",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site diagram.com",
+  "themes": [
+   "temps",
+   "automatisation",
+   "gain-de-temps",
+   "collaboration"
+  ],
+  "idee": "« Automate the busy work away » : liste de commandes + produits, éditeur sans code, tuiles d'outils, cartes d'automatisations",
+  "fichier": "img/bge38b52ef.jpg",
+  "w": 1400,
+  "h": 988,
+  "page": "https://diagram.com/",
+  "src": "https://s.bentogrids.com/clsboztkd0062ers37dmonxh2.png"
+ },
+ {
+  "id": "bg2d8f8613",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "donnees",
+   "support",
+   "integrations",
+   "contenu"
+  ],
+  "idee": "courbe avec point, bulle de chat, tuiles d'applis, éditeur",
+  "fichier": "img/bg2d8f8613.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://dribbble.com/shots/22620506-Bento-Grid",
+  "src": "https://s.bentogrids.com/clsbp3os0006gers32zseka4a.png"
+ },
+ {
+  "id": "bg674d90e8",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "communaute",
+   "formation"
+  ],
+  "idee": "visio en grille, fils de discussion, livres",
+  "fichier": "img/bg674d90e8.jpg",
+  "w": 1400,
+  "h": 1049,
+  "page": "https://twitter.com/ivanvolti",
+  "src": "https://s.bentogrids.com/clsbo80t3003kers32quf5ei7.png"
+ },
+ {
+  "id": "bg9ccd5453",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "design",
+   "collaboration",
+   "securite"
+  ],
+  "idee": "logo en orbite, curseurs, nuage, bouclier",
+  "fichier": "img/bg9ccd5453.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://dribbble.com/shots/22854741-Figma-Plugin-Illustrations",
+  "src": "https://s.bentogrids.com/clsvo9ekb000013b2fyvdvrse.png"
+ },
+ {
+  "id": "bgc10e66b0",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site kortex.co",
+  "themes": [
+   "contenu",
+   "notes",
+   "connexion"
+  ],
+  "idee": "barre d'outils, tuiles de catégories, nœuds",
+  "fichier": "img/bgc10e66b0.jpg",
+  "w": 1400,
+  "h": 848,
+  "page": "https://www.kortex.co/",
+  "src": "https://s.bentogrids.com/clt4nxnc90000y2hkrruknkuz.png"
+ },
+ {
+  "id": "bg30d42258",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site gitbook.com",
+  "themes": [
+   "documentation",
+   "workflow",
+   "ia"
+  ],
+  "idee": "cartes colorées, ligne de branches, éditeur",
+  "fichier": "img/bg30d42258.jpg",
+  "w": 1400,
+  "h": 839,
+  "page": "https://www.gitbook.com/",
+  "src": "https://s.bentogrids.com/cluha3g5o0000zf8i2x88ukmy.png"
+ },
+ {
+  "id": "bgf97cf68d",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site github.com",
+  "themes": [
+   "preuve",
+   "vitesse",
+   "gain-de-temps"
+  ],
+  "idee": "gros chiffre « 55 % plus vite », icône en pastille, texte fort",
+  "fichier": "img/bgf97cf68d.jpg",
+  "w": 1400,
+  "h": 1228,
+  "page": "https://github.com/features/copilot",
+  "src": "https://s.bentogrids.com/clte7sfvn0000i094jkfa42fh.png"
+ },
+ {
+  "id": "bgfa316ac0",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site starlight.money",
+  "themes": [
+   "finance",
+   "controle",
+   "integrations",
+   "automatisation"
+  ],
+  "idee": "mosaïque de cases : paiements automatiques, rôles, courbes, notification",
+  "fichier": "img/bgfa316ac0.jpg",
+  "w": 1400,
+  "h": 981,
+  "page": "https://www.starlight.money/",
+  "src": "https://s.bentogrids.com/clsbm5rv80009ers34mxs32ln.png"
+ },
+ {
+  "id": "bge59b9f52",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site gravitates.me",
+  "themes": [
+   "ia",
+   "resume",
+   "personnalisation",
+   "gain-de-temps"
+  ],
+  "idee": "bouton « TL;DR » au-dessus d'un contenu, pile de tuiles, curseur, chips",
+  "fichier": "img/bge59b9f52.jpg",
+  "w": 1400,
+  "h": 897,
+  "page": "https://gravitates.me/",
+  "src": "https://s.bentogrids.com/clsu9eqrv0000fip6fz3hh868.png"
+ },
+ {
+  "id": "bg2f877175",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "securite",
+   "communaute",
+   "progression"
+  ],
+  "idee": "objet 3D bouclier, globe, jauge en arc",
+  "fichier": "img/bg2f877175.jpg",
+  "w": 1400,
+  "h": 519,
+  "page": "https://twitter.com/arvydas_gecas",
+  "src": "https://s.bentogrids.com/cltmqocea0004hnnni1afw892.jpg"
+ },
+ {
+  "id": "bg7c0646ae",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site hookdeck.com",
+  "themes": [
+   "infrastructure",
+   "workflow",
+   "fiabilite",
+   "controle"
+  ],
+  "idee": "flux en nœuds, pic de courbe, liste de statuts, bouton pause",
+  "fichier": "img/bg7c0646ae.jpg",
+  "w": 1400,
+  "h": 1494,
+  "page": "https://hookdeck.com/",
+  "src": "https://s.bentogrids.com/cltg5uaac00005rk61zqb3vs3.png"
+ },
+ {
+  "id": "bga06cf49a",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site authkit.com",
+  "themes": [
+   "securite",
+   "authentification"
+  ],
+  "idee": "empreinte, champs masqués, radar",
+  "fichier": "img/bga06cf49a.jpg",
+  "w": 1400,
+  "h": 729,
+  "page": "https://www.authkit.com/",
+  "src": "https://s.bentogrids.com/clsyjr8rv0003mrg3wpymvi3d.webp"
+ },
+ {
+  "id": "bg65a559a8",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site diagram.com",
+  "themes": [
+   "ia",
+   "design",
+   "creation"
+  ],
+  "idee": "icônes magiques, images, renommage",
+  "fichier": "img/bg65a559a8.jpg",
+  "w": 1400,
+  "h": 1406,
+  "page": "https://diagram.com/",
+  "src": "https://s.bentogrids.com/clsboxyo2005wers3kixuq4fi.png"
+ },
+ {
+  "id": "bg2e1c5544",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site framer.com",
+  "themes": [
+   "croissance",
+   "integrations",
+   "collaboration"
+  ],
+  "idee": "mini-graphes, orbite de logos, chips",
+  "fichier": "img/bg2e1c5544.jpg",
+  "w": 1400,
+  "h": 941,
+  "page": "https://www.framer.com/templates/atomic/",
+  "src": "https://s.bentogrids.com/clsvot6yx0000ht9d00amn6yn.png"
+ },
+ {
+  "id": "be7afb4116",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Rallo | Padel Court Booking Platform UI/UX Concept",
+  "themes": [
+   "tarifs"
+  ],
+  "idee": "tarifs et FAQ : pas une illustration",
+  "fichier": "img/be7afb4116.jpg",
+  "w": 1400,
+  "h": 1069,
+  "page": "https://www.behance.net/gallery/258374867/Rallo-Padel-Court-Booking-Platform-UIUX-Concept",
+  "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2c4203258374867.6af50c9990e14.png"
+ },
+ {
+  "id": "bg4d682602",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "public",
+   "preuve",
+   "chiffres"
+  ],
+  "idee": "chips de profils, barres de répartition, pictos de personnes + %",
+  "fichier": "img/bg4d682602.jpg",
+  "w": 1400,
+  "h": 1391,
+  "page": "https://twitter.com/ivanvolti",
+  "src": "https://s.bentogrids.com/clsbo9sql003qers3n1cvb8kx.png"
+ },
+ {
+  "id": "bgfd2acfd5",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site index.app",
+  "themes": [
+   "alertes",
+   "donnees",
+   "personnalisation"
+  ],
+  "idee": "champs d'alerte, barres + menu, tableau, curseurs",
+  "fichier": "img/bgfd2acfd5.jpg",
+  "w": 1400,
+  "h": 1441,
+  "page": "https://index.app/",
+  "src": "https://s.bentogrids.com/clta35mj300058sit1k8rojnt.webp"
+ },
+ {
+  "id": "bgf4ee26af",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "documentation",
+   "performance",
+   "croissance"
+  ],
+  "idee": "fenêtre doc, éclair, courbe montante, liste de mises à jour",
+  "fichier": "img/bgf4ee26af.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://twitter.com/oguzyagizkara/status/1734178288082284822",
+  "src": "https://s.bentogrids.com/clt1e5y8f0001c9436rmg3hmy.webp"
+ },
+ {
+  "id": "bgef4759a8",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "temps",
+   "planification",
+   "calendrier",
+   "concentration"
+  ],
+  "idee": "calendrier avec blocs posés + liste de tâches + panneau de détail, curseur : « bloquez du temps »",
+  "fichier": "img/bgef4759a8.jpg",
+  "w": 1400,
+  "h": 1061,
+  "page": "https://dribbble.com/shots/21513760--Some-W-ork-I-n-P-rogress",
+  "src": "https://s.bentogrids.com/cltqp1k19000014e6nsfrx14s.png"
+ },
+ {
+  "id": "bg90524a0a",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site framer.com",
+  "themes": [
+   "cms",
+   "performance",
+   "international"
+  ],
+  "idee": "tableau, jauge 99, globe, menu de langues",
+  "fichier": "img/bg90524a0a.jpg",
+  "w": 1400,
+  "h": 1199,
+  "page": "https://www.framer.com/",
+  "src": "https://s.bentogrids.com/clssv3pt60000s8i51tapf5q7.webp"
+ },
+ {
+  "id": "bg6ca36192",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site june.so",
+  "themes": [
+   "rapports",
+   "automatisation",
+   "ia"
+  ],
+  "idee": "cartes colorées : rapport généré, jalons, CRM, flèches dessinées",
+  "fichier": "img/bg6ca36192.jpg",
+  "w": 1400,
+  "h": 1342,
+  "page": "https://www.june.so/",
+  "src": "https://s.bentogrids.com/clzjt8i9q000012lelne411ql.png"
+ },
+ {
+  "id": "bg2254d6fd",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site typefully.com",
+  "themes": [
+   "contenu",
+   "publication",
+   "preuve"
+  ],
+  "idee": "grille de petites cartes : fenêtres, avatars, graphe",
+  "fichier": "img/bg2254d6fd.jpg",
+  "w": 1400,
+  "h": 1375,
+  "page": "https://typefully.com/",
+  "src": "https://s.bentogrids.com/clsrxbkq80002fn4bbepbudsw.webp"
+ },
+ {
+  "id": "bg48ad6bc9",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site useparagon.com",
+  "themes": [
+   "api",
+   "volume",
+   "fiabilite"
+  ],
+  "idee": "jauge segmentée, gros chiffres, bouton Oui/Non de relance auto",
+  "fichier": "img/bg48ad6bc9.jpg",
+  "w": 1400,
+  "h": 1022,
+  "page": "https://www.useparagon.com/",
+  "src": "https://s.bentogrids.com/clzyx1l0u0001vxavu8soidsi.png"
+ },
+ {
+  "id": "bg076996ce",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site alfabank.ru",
+  "themes": [
+   "banque",
+   "promo"
+  ],
+  "idee": "visuels colorés : style à ne pas prendre",
+  "fichier": "img/bg076996ce.jpg",
+  "w": 1400,
+  "h": 759,
+  "page": "https://alfabank.ru/",
+  "src": "https://s.bentogrids.com/cm7vfw6xj000012elo2hrfouv.webp"
+ },
+ {
+  "id": "bg0458f7bd",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site saturation.io",
+  "themes": [
+   "temps",
+   "gain-de-temps",
+   "integrations",
+   "personnalisation"
+  ],
+  "idee": "cercles d'intégrations, tableau, emojis, photo « moins de compta, plus de création »",
+  "fichier": "img/bg0458f7bd.jpg",
+  "w": 1400,
+  "h": 1145,
+  "page": "https://saturation.io/",
+  "src": "https://s.bentogrids.com/clsx2zee500097qyp1tir3d1q.png"
+ },
+ {
+  "id": "bg20f789b6",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site wope.com",
+  "themes": [
+   "seo",
+   "analyse"
+  ],
+  "idee": "chips de mots-clés, jauge circulaire, 3D",
+  "fichier": "img/bg20f789b6.jpg",
+  "w": 1400,
+  "h": 953,
+  "page": "https://wope.com/",
+  "src": "https://s.bentogrids.com/clsxgu6zy00044s2qmak0ts9g.png"
+ },
+ {
+  "id": "bgc69216be",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site tochka.com",
+  "themes": [
+   "support",
+   "conversation"
+  ],
+  "idee": "chat, personnage dessiné, pile de documents",
+  "fichier": "img/bgc69216be.jpg",
+  "w": 1400,
+  "h": 1101,
+  "page": "https://tochka.com/",
+  "src": "https://s.bentogrids.com/clsu7lfl80009k73cknga9oea.png"
+ },
+ {
+  "id": "be33a48945",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "B2B Website for Tax Consulting & Financial Consulting",
+  "themes": [
+   "rebrand",
+   "avant-apres"
+  ],
+  "idee": "avant / après de deux pages côte à côte",
+  "fichier": "img/be33a48945.jpg",
+  "w": 1400,
+  "h": 902,
+  "page": "https://www.behance.net/gallery/254312287/B2B-Website-for-Tax-Consulting-Financial-Consulting",
+  "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/37804c254312287.6a8061fee3038.png"
+ },
+ {
+  "id": "bg1434d25b",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site todesktop.com",
+  "themes": [
+   "mises-a-jour",
+   "notifications",
+   "developpeur"
+  ],
+  "idee": "notification, pastille de version, icônes de fichiers",
+  "fichier": "img/bg1434d25b.jpg",
+  "w": 1400,
+  "h": 784,
+  "page": "https://www.todesktop.com/",
+  "src": "https://s.bentogrids.com/clsfu56hy00029vl2771w3kmq.png"
+ },
+ {
+  "id": "bg79fc20ee",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site vercel.com",
+  "themes": [
+   "performance",
+   "experimentation",
+   "mesure"
+  ],
+  "idee": "jauges, deux variantes reliées par un fil, cartes de mesure",
+  "fichier": "img/bg79fc20ee.jpg",
+  "w": 1400,
+  "h": 1223,
+  "page": "https://vercel.com/",
+  "src": "https://s.bentogrids.com/clta280i90005zwqtolu8hdyp.png"
+ },
+ {
+  "id": "bg3dc2e657",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "video",
+   "equipe",
+   "fiabilite",
+   "planification"
+  ],
+  "idee": "vidéo + avatars, frise horaire à 9h, sauvegarde auto, secours",
+  "fichier": "img/bg3dc2e657.jpg",
+  "w": 1400,
+  "h": 1319,
+  "page": "https://twitter.com/jamesm/status/1694997295782121692",
+  "src": "https://s.bentogrids.com/clsbow94x005qers3bwgtqju8.png"
+ },
+ {
+  "id": "bg0a8ec0d3",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site lottielab.com",
+  "themes": [
+   "motion",
+   "collaboration"
+  ],
+  "idee": "blocs colorés, icônes flottantes",
+  "fichier": "img/bg0a8ec0d3.jpg",
+  "w": 1400,
+  "h": 831,
+  "page": "https://www.lottielab.com/",
+  "src": "https://s.bentogrids.com/cltnc7qki00026q31m1udca9f.webp"
+ },
+ {
+  "id": "bg49d993b5",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site workos.com",
+  "themes": [
+   "utilisateurs",
+   "securite",
+   "integrations"
+  ],
+  "idee": "interrupteurs, tuiles 3D, globe",
+  "fichier": "img/bg49d993b5.jpg",
+  "w": 1400,
+  "h": 1116,
+  "page": "https://workos.com/user-management",
+  "src": "https://s.bentogrids.com/clt00cirp0000tztkgwddsj55.png"
+ },
+ {
+  "id": "bg9cc663c3",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "preuve",
+   "international"
+  ],
+  "idee": "gros chiffres, logos, étoiles, globe en points",
+  "fichier": "img/bg9cc663c3.jpg",
+  "w": 1400,
+  "h": 880,
+  "page": "https://dribbble.com/emrekayawork/shots",
+  "src": "https://s.bentogrids.com/clt5gemw20002a1thewsyuf7u.png"
+ },
+ {
+  "id": "bg72cab160",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site betterstack.com",
+  "themes": [
+   "supervision",
+   "incidents",
+   "integrations",
+   "fiabilite"
+  ],
+  "idee": "fil d'incidents, regroupement « 5 similaires », rangée de logos, tâches planifiées",
+  "fichier": "img/bg72cab160.jpg",
+  "w": 1400,
+  "h": 1084,
+  "page": "https://betterstack.com/pingdom-alternative",
+  "src": "https://s.bentogrids.com/clsboohnp0052ers3hcc7v7zm.jpg"
+ },
+ {
+  "id": "bgc49414f4",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "conformite",
+   "automatisation",
+   "securite"
+  ],
+  "idee": "flux document → rapport, badges, bouclier, connexion unique",
+  "fichier": "img/bgc49414f4.jpg",
+  "w": 1400,
+  "h": 886,
+  "page": "https://twitter.com/kacperfyi/status/1747573994986041538",
+  "src": "https://s.bentogrids.com/clsx41jsx000k7qypi5uyrn8l.png"
+ },
+ {
+  "id": "bg89ef26f1",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site artboard.studio",
+  "themes": [
+   "animation",
+   "outils"
+  ],
+  "idee": "9 petites cases d'outils avec mini-démos",
+  "fichier": "img/bg89ef26f1.jpg",
+  "w": 1400,
+  "h": 1048,
+  "page": "https://artboard.studio/",
+  "src": "https://s.bentogrids.com/clsbmcwma000rers3o8lrzgy0.png"
+ },
+ {
+  "id": "bg57921897",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site tuple.app",
+  "themes": [
+   "appels",
+   "collaboration",
+   "securite"
+  ],
+  "idee": "réglages, cadenas entre 2 écrans, fenêtre de visio",
+  "fichier": "img/bg57921897.jpg",
+  "w": 1400,
+  "h": 881,
+  "page": "https://tuple.app/",
+  "src": "https://s.bentogrids.com/clzyxawsu0003vxavrbjt7wqb.webp"
+ },
+ {
+  "id": "bgee5767ea",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "finance",
+   "analyse",
+   "support"
+  ],
+  "idee": "mini-graphes, carte profit, import de fichier, chat",
+  "fichier": "img/bgee5767ea.jpg",
+  "w": 1400,
+  "h": 1622,
+  "page": "https://twitter.com/evrenkarsit/status/1760686276498588129",
+  "src": "https://s.bentogrids.com/clt0ctfxq000213vafgnxmbdk.png"
+ },
+ {
+  "id": "bg0058935a",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site wiza.co",
+  "themes": [
+   "prospection",
+   "donnees",
+   "verification"
+  ],
+  "idee": "chips de données, fiche vérifiée, crédits restants, liste de contacts",
+  "fichier": "img/bg0058935a.jpg",
+  "w": 1400,
+  "h": 1002,
+  "page": "https://wiza.co/",
+  "src": "https://s.bentogrids.com/clsrxjeiq0002i9vls6zf21d8.webp"
+ },
+ {
+  "id": "bga3c9f455",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "securite",
+   "chiffrement",
+   "integrations"
+  ],
+  "idee": "schéma central relié à un appareil et un serveur",
+  "fichier": "img/bga3c9f455.jpg",
+  "w": 1400,
+  "h": 819,
+  "page": "https://twitter.com/kacperfyi/status/1712090089612832986",
+  "src": "https://s.bentogrids.com/clswb4v870000pmbohfe478n8.png"
+ },
+ {
+  "id": "bge3ca1912",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site dyte.io",
+  "themes": [
+   "infrastructure",
+   "personnalisation",
+   "support"
+  ],
+  "idee": "globe, aperçu de thème, barre de fiabilité, icônes",
+  "fichier": "img/bge3ca1912.jpg",
+  "w": 1400,
+  "h": 851,
+  "page": "https://dyte.io/",
+  "src": "https://s.bentogrids.com/cltfyv2q90000d3ic4ijt1fu2.png"
+ },
+ {
+  "id": "bg227d2a8f",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "temps",
+   "vitesse",
+   "notifications",
+   "mobile"
+  ],
+  "idee": "menu d'accès rapide, interrupteur, taux +79 %, liste de notifications",
+  "fichier": "img/bg227d2a8f.jpg",
+  "w": 1400,
+  "h": 1186,
+  "page": "https://twitter.com/mertcaneyriyer/status/1714961237836972412",
+  "src": "https://s.bentogrids.com/clsx2se2p00007qypfidj36qb.png"
+ },
+ {
+  "id": "bg285f9f67",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Mobile",
+  "themes": [
+   "donnees",
+   "integrations"
+  ],
+  "idee": "petites cases : pile de logos, graphe",
+  "fichier": "img/bg285f9f67.jpg",
+  "w": 1400,
+  "h": 832,
+  "page": "https://mobile.twitter.com/jamesm/status/1571115643906453504",
+  "src": "https://s.bentogrids.com/clsbobnwc003wers3rvdpnzgt.jpg"
+ },
+ {
+  "id": "bg9d5f1fe6",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site raycast.com",
+  "themes": [
+   "ia",
+   "assistant",
+   "synchronisation"
+  ],
+  "idee": "fenêtre de code avec halo, chat, interrupteur de synchronisation",
+  "fichier": "img/bg9d5f1fe6.jpg",
+  "w": 1400,
+  "h": 1216,
+  "page": "https://www.raycast.com/",
+  "src": "https://s.bentogrids.com/clsym2r6v0002dino450mj2rj.png"
+ },
+ {
+  "id": "bgf9f681f3",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site dimension.dev",
+  "themes": [
+   "equipe",
+   "commandes",
+   "resume",
+   "planification"
+  ],
+  "idee": "commandes à la barre oblique, tâches, curseurs, résumé IA",
+  "fichier": "img/bgf9f681f3.jpg",
+  "w": 1400,
+  "h": 801,
+  "page": "https://www.dimension.dev/",
+  "src": "https://s.bentogrids.com/clswahepw0001j54vbfqjlius.webp"
+ },
+ {
+  "id": "bg9b396b2d",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "paiement",
+   "securite",
+   "gain"
+  ],
+  "idee": "liste de gains, cadenas, anneau central avec logos autour",
+  "fichier": "img/bg9b396b2d.jpg",
+  "w": 1400,
+  "h": 1400,
+  "page": "https://twitter.com/cactusui/status/1689401698354184192",
+  "src": "https://s.bentogrids.com/clsborx1c005eers3dglimjkm.jpg"
+ },
+ {
+  "id": "bg211ebda4",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "developpeur",
+   "vitesse",
+   "preuve",
+   "gain-de-temps"
+  ],
+  "idee": "prix, code, gros chiffre 55 % plus vite",
+  "fichier": "img/bg211ebda4.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://dribbble.com/shots/20869685-Copilot-bento-box",
+  "src": "https://s.bentogrids.com/clsbmpvod001fers3am9rhd5v.png"
+ },
+ {
+  "id": "bg0dee0715",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "api",
+   "recherche",
+   "personnalisation"
+  ],
+  "idee": "chips, recherche avancée, barres",
+  "fichier": "img/bg0dee0715.jpg",
+  "w": 1400,
+  "h": 1008,
+  "page": "https://twitter.com/umitceliks/status/1750454442766258239",
+  "src": "https://s.bentogrids.com/clsx2jwrb0006e9i4oetzwycy.png"
+ },
+ {
+  "id": "bg4d8cd962",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site layers.to",
+  "themes": [
+   "finance",
+   "automatisation",
+   "gain-de-temps"
+  ],
+  "idee": "paiements automatiques empilés, facturation, relevé « clore les comptes vite », drapeaux en orbite",
+  "fichier": "img/bg4d8cd962.jpg",
+  "w": 1400,
+  "h": 901,
+  "page": "https://layers.to/layers/cls4fw5g1001bkv0c29zcjdr6",
+  "src": "https://s.bentogrids.com/cltqux7iy0000gu5k0li4ldvq.png"
+ },
+ {
+  "id": "bg928cf202",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site diagram.com",
+  "themes": [
+   "design",
+   "ia"
+  ],
+  "idee": "champ de saisie, interrupteur, liste d'éléments",
+  "fichier": "img/bg928cf202.jpg",
+  "w": 1400,
+  "h": 1172,
+  "page": "https://diagram.com/",
+  "src": "https://s.bentogrids.com/clsboi498004iers3ysh8pjsx.png"
+ },
+ {
+  "id": "bgfe4f6716",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "documentation",
+   "performance",
+   "croissance"
+  ],
+  "idee": "version sombre de la 34 : éclair, courbe, liste",
+  "fichier": "img/bgfe4f6716.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://twitter.com/oguzyagizkara/status/1734178288082284822",
+  "src": "https://s.bentogrids.com/clsw9xis30000i22qzll0oppq.webp"
+ },
+ {
+  "id": "bg1820874f",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "preuve",
+   "chiffres",
+   "volume",
+   "automatisation"
+  ],
+  "idee": "grands compteurs (50 152 667), curseurs nommés, frise d'activité",
+  "fichier": "img/bg1820874f.jpg",
+  "w": 1400,
+  "h": 1400,
+  "page": "https://twitter.com/attio/status/1764688087949647942",
+  "src": "https://s.bentogrids.com/clte0961r0000bkvwbw9nbzjl.png"
+ },
+ {
+  "id": "bg102f634c",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site wope.com",
+  "themes": [
+   "ia",
+   "redaction",
+   "gain-de-temps"
+  ],
+  "idee": "menu IA sur un texte sélectionné, anneau lumineux, action en 1 clic",
+  "fichier": "img/bg102f634c.jpg",
+  "w": 1400,
+  "h": 1129,
+  "page": "https://wope.com/content-assistant",
+  "src": "https://s.bentogrids.com/cluidayq60000t35ag5vovczj.png"
+ },
+ {
+  "id": "bgf95cd01a",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site clerk.com",
+  "themes": [
+   "roles",
+   "permissions",
+   "equipe"
+  ],
+  "idee": "grille d'avatars, adhésion automatique, menu d'organisation",
+  "fichier": "img/bgf95cd01a.jpg",
+  "w": 1400,
+  "h": 642,
+  "page": "https://clerk.com/",
+  "src": "https://s.bentogrids.com/clsrcks840000ym63kaxgoi0t.png"
+ },
+ {
+  "id": "be60bc9f4b",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Bento Animation | AI Sales CRM SaaS Landing Page",
+  "themes": [
+   "prospection",
+   "automatisation",
+   "gain-de-temps",
+   "pipeline"
+  ],
+  "idee": "5 cases claires : profils, pipeline, message, séquence de relances J1-J3-J7 + barres, analyse",
+  "fichier": "img/be60bc9f4b.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://www.behance.net/gallery/257357247/Bento-Animation-AI-Sales-CRM-SaaS-Landing-Page",
+  "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/70c4ea257357247.6ad75ddd10a59.jpg"
+ },
+ {
+  "id": "bg687ebbae",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site linear.app",
+  "themes": [
+   "vitesse",
+   "temps",
+   "clavier",
+   "commandes"
+  ],
+  "idee": "clavier avec touches, escalier lumineux, palette de commandes",
+  "fichier": "img/bg687ebbae.jpg",
+  "w": 1400,
+  "h": 1217,
+  "page": "https://linear.app/homepage",
+  "src": "https://s.bentogrids.com/clsssqzr10006f97rsemumlu9.webp"
+ },
+ {
+  "id": "bg9a6bca25",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site specifyapp.com",
+  "themes": [
+   "design",
+   "code"
+  ],
+  "idee": "jetons de design, éditeur de code",
+  "fichier": "img/bg9a6bca25.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://specifyapp.com/",
+  "src": "https://s.bentogrids.com/clsbnda1y0033ers33qv4spdz.png"
+ },
+ {
+  "id": "bg9efa4ce3",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site webcontainers.io",
+  "themes": [
+   "developpeur",
+   "compatibilite"
+  ],
+  "idee": "icônes en pastilles reliées, pile de terminaux",
+  "fichier": "img/bg9efa4ce3.jpg",
+  "w": 1400,
+  "h": 1301,
+  "page": "https://webcontainers.io/",
+  "src": "https://s.bentogrids.com/cltba1hrv0001w6he97cmamvn.png"
+ },
+ {
+  "id": "be70509d57",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Features Sections 🌟",
+  "themes": [
+   "analyse",
+   "automatisation"
+  ],
+  "idee": "listes à coches + captures",
+  "fichier": "img/be70509d57.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://www.behance.net/gallery/204748495/Features-Sections-",
+  "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/364888204748495.66ae589097bd9.jpg"
+ },
+ {
+  "id": "bg840fe48e",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site limelight.framer.website",
+  "themes": [
+   "langues",
+   "chat",
+   "personnalisation"
+  ],
+  "idee": "chat, bandes 3D, menu de versions",
+  "fichier": "img/bg840fe48e.jpg",
+  "w": 1400,
+  "h": 1047,
+  "page": "https://limelight.framer.website/",
+  "src": "https://s.bentogrids.com/clsyvtacd0001kjc6d5rz4vv1.png"
+ },
+ {
+  "id": "bg9aa44b8e",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "crm",
+   "synchronisation",
+   "integrations",
+   "collaboration"
+  ],
+  "idee": "liste synchronisée, circuit de logos, raccourci clavier, avatars en réseau",
+  "fichier": "img/bg9aa44b8e.jpg",
+  "w": 1400,
+  "h": 1225,
+  "page": "https://twitter.com/hanifalhafizh10/status/1698983215829303704",
+  "src": "https://s.bentogrids.com/clsbovqly005oers3wub62rt3.png"
+ },
+ {
+  "id": "bg384779b9",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site alignui.com",
+  "themes": [
+   "design-system"
+  ],
+  "idee": "grille de tuiles de réglages",
+  "fichier": "img/bg384779b9.jpg",
+  "w": 1400,
+  "h": 779,
+  "page": "https://www.alignui.com/components",
+  "src": "https://s.bentogrids.com/clt4q8eye0008boaovrt230ew.png"
+ },
+ {
+  "id": "be1a22ef38",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Bento Animation | AI Sales CRM SaaS Landing Page",
+  "themes": [
+   "prospection",
+   "automatisation",
+   "gain-de-temps",
+   "pipeline"
+  ],
+  "idee": "même bento que la 72 avec un titre « accélérez vos ventes »",
+  "fichier": "img/be1a22ef38.jpg",
+  "w": 1400,
+  "h": 1363,
+  "page": "https://www.behance.net/gallery/257357247/Bento-Animation-AI-Sales-CRM-SaaS-Landing-Page",
+  "src": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/65a513257357247.6ad75ddd10548.jpg"
+ },
+ {
+  "id": "bg15371cdc",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site medusajs.com",
+  "themes": [
+   "commerce",
+   "commandes",
+   "operations"
+  ],
+  "idee": "livraison avec interrupteurs, paiement, menu d'actions, curseur",
+  "fichier": "img/bg15371cdc.jpg",
+  "w": 1400,
+  "h": 1212,
+  "page": "https://medusajs.com/",
+  "src": "https://s.bentogrids.com/clt9v2ggq0004wqn9j1hwpwz0.png"
+ },
+ {
+  "id": "bgf6fbce85",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "equipe",
+   "feedback",
+   "classement"
+  ],
+  "idee": "avatars reliés, bulle verte, classement, statistiques verrouillées",
+  "fichier": "img/bgf6fbce85.jpg",
+  "w": 1400,
+  "h": 1324,
+  "page": "https://twitter.com/jamesm/status/1569664775600349187",
+  "src": "https://s.bentogrids.com/clsbn1ypf0027ers3qymp3lsp.jpg"
+ },
+ {
+  "id": "bg332c7c9f",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site nucleum.framer.website",
+  "themes": [
+   "integrations",
+   "ia",
+   "croissance"
+  ],
+  "idee": "mur de logos, icône centrale avec curseurs, éditeur de script, courbe",
+  "fichier": "img/bg332c7c9f.jpg",
+  "w": 1400,
+  "h": 945,
+  "page": "https://nucleum.framer.website/",
+  "src": "https://s.bentogrids.com/clsx37uis000b7qypvd38jswl.webp"
+ },
+ {
+  "id": "bgdf07da81",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site supernova.io",
+  "themes": [
+   "documentation",
+   "versions",
+   "sauvegarde"
+  ],
+  "idee": "images qui se mettent à jour, menu de versions",
+  "fichier": "img/bgdf07da81.jpg",
+  "w": 1400,
+  "h": 1048,
+  "page": "https://www.supernova.io/documentation",
+  "src": "https://s.bentogrids.com/clsbmmwms0017ers3ce4b544q.png"
+ },
+ {
+  "id": "bga9d3f808",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site flowbase.co",
+  "themes": [
+   "bibliotheque"
+  ],
+  "idee": "4 cartes avec pile de maquettes",
+  "fichier": "img/bga9d3f808.jpg",
+  "w": 1400,
+  "h": 991,
+  "page": "https://www.flowbase.co/",
+  "src": "https://s.bentogrids.com/clt5rpelj000810j623h6pju2.png"
+ },
+ {
+  "id": "bgcd783f10",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "integrations",
+   "donnees",
+   "gain-de-temps"
+  ],
+  "idee": "orbite en arc de logos, flux, questions en langage courant, nuage",
+  "fichier": "img/bgcd783f10.jpg",
+  "w": 1400,
+  "h": 1168,
+  "page": "https://twitter.com/PJadeszko/status/1747950149760946324",
+  "src": "https://s.bentogrids.com/clt17014h0000w9amk8ofnvu2.png"
+ },
+ {
+  "id": "bg3a4415f8",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site family.co",
+  "themes": [
+   "crypto",
+   "vitesse",
+   "simplicite",
+   "gain-de-temps"
+  ],
+  "idee": "liste d'actions, bouton, étapes soumis → en attente → terminé, « environ 60 s »",
+  "fichier": "img/bg3a4415f8.jpg",
+  "w": 1400,
+  "h": 786,
+  "page": "https://family.co/",
+  "src": "https://s.bentogrids.com/clssutnf00000wfs3ssvwgs05.webp"
+ },
+ {
+  "id": "bg25aa2e65",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site steep.app",
+  "themes": [
+   "bi",
+   "definitions"
+  ],
+  "idee": "fiche de métrique, colonnes orange",
+  "fichier": "img/bg25aa2e65.jpg",
+  "w": 1400,
+  "h": 1111,
+  "page": "https://steep.app/",
+  "src": "https://s.bentogrids.com/cltfynmaz0006n8ztcfqmn8da.png"
+ },
+ {
+  "id": "bg14dfe24d",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Dribbble",
+  "themes": [
+   "securite",
+   "roles",
+   "deploiement"
+  ],
+  "idee": "6 cases sombres : globe, connexion unique, partage",
+  "fichier": "img/bg14dfe24d.jpg",
+  "w": 1400,
+  "h": 1050,
+  "page": "https://dribbble.com/shots/20929611-Shiny-cards-for-new-project",
+  "src": "https://s.bentogrids.com/clsbnas24002ters30xddlsky.webp"
+ },
+ {
+  "id": "bg7e7d0070",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site clickup.com",
+  "themes": [
+   "productivite",
+   "gain-de-temps",
+   "planification",
+   "preuve"
+  ],
+  "idee": "bento saturé : IA qui raccourcit, vues, interrupteurs, applis remplacées, accueil, globe + chiffres",
+  "fichier": "img/bg7e7d0070.jpg",
+  "w": 1400,
+  "h": 1350,
+  "page": "https://clickup.com/",
+  "src": "https://s.bentogrids.com/cltfps93g0000t1bgftzryhhw.png"
+ },
+ {
+  "id": "bga79ec77f",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento repérée sur Twitter",
+  "themes": [
+   "temps",
+   "planification",
+   "calendrier",
+   "raccourcis"
+  ],
+  "idee": "calendrier du jour + « réunion dans 2 min », clavier, recherche de fuseaux, cadenas",
+  "fichier": "img/bga79ec77f.jpg",
+  "w": 1400,
+  "h": 1411,
+  "page": "https://twitter.com/oguzyagizkara/status/1661727140080132099",
+  "src": "https://s.bentogrids.com/cltbad8ah0000ovkzdha48phn.png"
+ },
+ {
+  "id": "bg85e1a012",
+  "origine": "banque en ligne",
+  "statut": "like",
+  "titre": "Grille bento du site pavyon.framer.website",
+  "themes": [
+   "api",
+   "recherche"
+  ],
+  "idee": "chips, recherche avancée, barres",
+  "fichier": "img/bg85e1a012.jpg",
+  "w": 1400,
+  "h": 936,
+  "page": "https://pavyon.framer.website/",
+  "src": "https://s.bentogrids.com/clu8rigz10008njjtw7e1kuke.png"
+ },
+ {
+  "id": "bg175f2716",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site novu.co",
+  "themes": [
+   "notifications",
+   "preferences"
+  ],
+  "idee": "menu d'actions, cloche en halo, boîte de réception",
+  "fichier": "img/bg175f2716.jpg",
+  "w": 1400,
+  "h": 996,
+  "page": "https://novu.co/inbox/",
+  "src": "https://s.bentogrids.com/cm6jjsf450002afm48ufh8rwa.png"
+ },
+ {
+  "id": "bg135e6835",
+  "origine": "banque en ligne",
+  "statut": "project",
+  "titre": "Grille bento du site cosmic.framer.website",
+  "themes": [
+   "analyse",
+   "donnees"
+  ],
+  "idee": "revenus, sources, courbe avec point",
+  "fichier": "img/bg135e6835.jpg",
+  "w": 1400,
+  "h": 977,
+  "page": "https://cosmic.framer.website/",
+  "src": "https://s.bentogrids.com/clsx2dvts0003e9i4tuclq4u8.png"
+ }
+]

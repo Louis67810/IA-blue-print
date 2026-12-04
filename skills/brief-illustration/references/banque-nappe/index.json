@@ -1,0 +1,1386 @@
+[
+ {
+  "id": "figma-01-01",
+  "titre": "Documentation prête à l’emploi",
+  "fichier": "img/figma-01-01.jpg",
+  "w": 235,
+  "h": 140,
+  "statut": "project"
+ },
+ {
+  "id": "figma-01-02",
+  "titre": "Éditer les docs en Markdown",
+  "fichier": "img/figma-01-02.jpg",
+  "w": 235,
+  "h": 140,
+  "statut": "project"
+ },
+ {
+  "id": "figma-01-03",
+  "titre": "Interface rapide",
+  "fichier": "img/figma-01-03.jpg",
+  "w": 157,
+  "h": 163,
+  "statut": "project"
+ },
+ {
+  "id": "figma-01-05",
+  "titre": "Documentation facile à maintenir",
+  "fichier": "img/figma-01-05.jpg",
+  "w": 156,
+  "h": 163,
+  "statut": "project"
+ },
+ {
+  "id": "figma-02-04",
+  "titre": "Collaborer sur les rapports",
+  "fichier": "img/figma-02-04.jpg",
+  "w": 184,
+  "h": 170,
+  "statut": "project"
+ },
+ {
+  "id": "figma-03-01",
+  "titre": "Paiements groupés",
+  "fichier": "img/figma-03-01.jpg",
+  "w": 152,
+  "h": 210,
+  "statut": "project"
+ },
+ {
+  "id": "figma-03-02",
+  "titre": "Envoyer de l’argent par e-mail",
+  "fichier": "img/figma-03-02.jpg",
+  "w": 152,
+  "h": 102,
+  "statut": "project"
+ },
+ {
+  "id": "figma-03-03",
+  "titre": "Programmer un paiement",
+  "fichier": "img/figma-03-03.jpg",
+  "w": 152,
+  "h": 100,
+  "statut": "project"
+ },
+ {
+  "id": "figma-03-04",
+  "titre": "Gérer les bénéficiaires",
+  "fichier": "img/figma-03-04.jpg",
+  "w": 152,
+  "h": 212,
+  "statut": "project"
+ },
+ {
+  "id": "figma-03-05",
+  "titre": "Payer des fournisseurs",
+  "fichier": "img/figma-03-05.jpg",
+  "w": 152,
+  "h": 210,
+  "statut": "project"
+ },
+ {
+  "id": "figma-03-06",
+  "titre": "Vérifier le bénéficiaire",
+  "fichier": "img/figma-03-06.jpg",
+  "w": 152,
+  "h": 102,
+  "statut": "project"
+ },
+ {
+  "id": "figma-04-01",
+  "titre": "Transcrire un entretien",
+  "fichier": "img/figma-04-01.jpg",
+  "w": 274,
+  "h": 235,
+  "statut": "project"
+ },
+ {
+  "id": "figma-04-02",
+  "titre": "Surligner les moments clés",
+  "fichier": "img/figma-04-02.jpg",
+  "w": 193,
+  "h": 235,
+  "statut": "project"
+ },
+ {
+  "id": "figma-04-03",
+  "titre": "Résumer un entretien",
+  "fichier": "img/figma-04-03.jpg",
+  "w": 193,
+  "h": 236,
+  "statut": "project"
+ },
+ {
+  "id": "figma-05-01",
+  "titre": "Coder en équipe",
+  "fichier": "img/figma-05-01.jpg",
+  "w": 254,
+  "h": 204,
+  "statut": "project"
+ },
+ {
+  "id": "figma-05-02",
+  "titre": "Partager un projet par lien",
+  "fichier": "img/figma-05-02.jpg",
+  "w": 204,
+  "h": 204,
+  "statut": "project"
+ },
+ {
+  "id": "figma-05-03",
+  "titre": "Recevoir des retours en direct",
+  "fichier": "img/figma-05-03.jpg",
+  "w": 203,
+  "h": 201,
+  "statut": "project"
+ },
+ {
+  "id": "figma-05-04",
+  "titre": "Compléter son code",
+  "fichier": "img/figma-05-04.jpg",
+  "w": 255,
+  "h": 201,
+  "statut": "project"
+ },
+ {
+  "id": "figma-06-02",
+  "titre": "Planifier les tâches",
+  "fichier": "img/figma-06-02.jpg",
+  "w": 111,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-06-04",
+  "titre": "Gérer plusieurs utilisateurs",
+  "fichier": "img/figma-06-04.jpg",
+  "w": 111,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-06-05",
+  "titre": "Lancer un traitement long",
+  "fichier": "img/figma-06-05.jpg",
+  "w": 112,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-06-06",
+  "titre": "Questionner ses données",
+  "fichier": "img/figma-06-06.jpg",
+  "w": 234,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-07-01",
+  "titre": "Automatiser le travail répétitif",
+  "fichier": "img/figma-07-01.jpg",
+  "w": 233,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-07-02",
+  "titre": "Créer des automatisations sans code",
+  "fichier": "img/figma-07-02.jpg",
+  "w": 234,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-07-03",
+  "titre": "Synchroniser les automatisations",
+  "fichier": "img/figma-07-03.jpg",
+  "w": 233,
+  "h": 159,
+  "statut": "project"
+ },
+ {
+  "id": "figma-07-04",
+  "titre": "Réutiliser des workflows de la communauté",
+  "fichier": "img/figma-07-04.jpg",
+  "w": 234,
+  "h": 159,
+  "statut": "project"
+ },
+ {
+  "id": "figma-08-01",
+  "titre": "Suivre la croissance",
+  "fichier": "img/figma-08-01.jpg",
+  "w": 214,
+  "h": 175,
+  "statut": "project"
+ },
+ {
+  "id": "figma-08-03",
+  "titre": "Contacter le support",
+  "fichier": "img/figma-08-03.jpg",
+  "w": 215,
+  "h": 117,
+  "statut": "project"
+ },
+ {
+  "id": "figma-08-04",
+  "titre": "Composer une newsletter",
+  "fichier": "img/figma-08-04.jpg",
+  "w": 215,
+  "h": 175,
+  "statut": "project"
+ },
+ {
+  "id": "figma-09-01",
+  "titre": "Capturer une idée",
+  "fichier": "img/figma-09-01.jpg",
+  "w": 233,
+  "h": 137,
+  "statut": "project"
+ },
+ {
+  "id": "figma-09-03",
+  "titre": "Relier ses notes",
+  "fichier": "img/figma-09-03.jpg",
+  "w": 233,
+  "h": 133,
+  "statut": "project"
+ },
+ {
+  "id": "figma-09-04",
+  "titre": "Passer des notes à la rédaction",
+  "fichier": "img/figma-09-04.jpg",
+  "w": 233,
+  "h": 133,
+  "statut": "project"
+ },
+ {
+  "id": "figma-10-02",
+  "titre": "Synchroniser la comptabilité",
+  "fichier": "img/figma-10-02.jpg",
+  "w": 175,
+  "h": 73,
+  "statut": "project"
+ },
+ {
+  "id": "figma-10-03",
+  "titre": "Compte courant professionnel",
+  "fichier": "img/figma-10-03.jpg",
+  "w": 108,
+  "h": 149,
+  "statut": "project"
+ },
+ {
+  "id": "figma-10-04",
+  "titre": "Automatiser les paiements",
+  "fichier": "img/figma-10-04.jpg",
+  "w": 109,
+  "h": 73,
+  "statut": "project"
+ },
+ {
+  "id": "figma-10-07",
+  "titre": "Connecter des banques",
+  "fichier": "img/figma-10-07.jpg",
+  "w": 152,
+  "h": 74,
+  "statut": "project"
+ },
+ {
+  "id": "figma-10-08",
+  "titre": "Unifier les contacts crypto",
+  "fichier": "img/figma-10-08.jpg",
+  "w": 108,
+  "h": 74,
+  "statut": "project"
+ },
+ {
+  "id": "figma-10-10",
+  "titre": "Recevoir des alertes bancaires",
+  "fichier": "img/figma-10-10.jpg",
+  "w": 86,
+  "h": 72,
+  "statut": "project"
+ },
+ {
+  "id": "figma-11-01",
+  "titre": "Personnaliser sans exposer ses données",
+  "fichier": "img/figma-11-01.jpg",
+  "w": 152,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-11-02",
+  "titre": "Résumer des articles avec l’IA",
+  "fichier": "img/figma-11-02.jpg",
+  "w": 152,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-11-03",
+  "titre": "Rassembler ses sources",
+  "fichier": "img/figma-11-03.jpg",
+  "w": 152,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-11-04",
+  "titre": "Partager une idée en quelques lignes",
+  "fichier": "img/figma-11-04.jpg",
+  "w": 152,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-11-05",
+  "titre": "Configurer un fil de lecture",
+  "fichier": "img/figma-11-05.jpg",
+  "w": 312,
+  "h": 143,
+  "statut": "project"
+ },
+ {
+  "id": "figma-12-01",
+  "titre": "Démarrer en cybersécurité",
+  "fichier": "img/figma-12-01.jpg",
+  "w": 146,
+  "h": 146,
+  "statut": "project"
+ },
+ {
+  "id": "figma-12-03",
+  "titre": "Progresser en cybersécurité",
+  "fichier": "img/figma-12-03.jpg",
+  "w": 146,
+  "h": 146,
+  "statut": "project"
+ },
+ {
+  "id": "figma-13-01",
+  "titre": "Afficher des notifications natives",
+  "fichier": "img/figma-13-01.jpg",
+  "w": 154,
+  "h": 81,
+  "statut": "project"
+ },
+ {
+  "id": "figma-13-02",
+  "titre": "Accéder aux API natives",
+  "fichier": "img/figma-13-02.jpg",
+  "w": 154,
+  "h": 126,
+  "statut": "project"
+ },
+ {
+  "id": "figma-13-04",
+  "titre": "Personnaliser une fenêtre",
+  "fichier": "img/figma-13-04.jpg",
+  "w": 154,
+  "h": 80,
+  "statut": "project"
+ },
+ {
+  "id": "figma-13-05",
+  "titre": "Étendre l’application avec des plugins",
+  "fichier": "img/figma-13-05.jpg",
+  "w": 153,
+  "h": 81,
+  "statut": "project"
+ },
+ {
+  "id": "figma-13-06",
+  "titre": "Distribuer des installateurs natifs",
+  "fichier": "img/figma-13-06.jpg",
+  "w": 153,
+  "h": 126,
+  "statut": "project"
+ },
+ {
+  "id": "figma-14-01",
+  "titre": "Intégrer les bonnes pratiques",
+  "fichier": "img/figma-14-01.jpg",
+  "w": 248,
+  "h": 217,
+  "statut": "project"
+ },
+ {
+  "id": "figma-14-04",
+  "titre": "Mesurer l’expérience réelle",
+  "fichier": "img/figma-14-04.jpg",
+  "w": 248,
+  "h": 215,
+  "statut": "project"
+ },
+ {
+  "id": "figma-15-01",
+  "titre": "Capturer les erreurs",
+  "fichier": "img/figma-15-01.jpg",
+  "w": 154,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-15-02",
+  "titre": "Reconstituer la chronologie d’un incident",
+  "fichier": "img/figma-15-02.jpg",
+  "w": 151,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-15-03",
+  "titre": "Surveiller domaine et certificats",
+  "fichier": "img/figma-15-03.jpg",
+  "w": 155,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-15-04",
+  "titre": "Fusionner les incidents similaires",
+  "fichier": "img/figma-15-04.jpg",
+  "w": 154,
+  "h": 167,
+  "statut": "project"
+ },
+ {
+  "id": "figma-15-05",
+  "titre": "Connecter ses services de monitoring",
+  "fichier": "img/figma-15-05.jpg",
+  "w": 151,
+  "h": 167,
+  "statut": "project"
+ },
+ {
+  "id": "figma-15-06",
+  "titre": "Surveiller ses tâches Cron",
+  "fichier": "img/figma-15-06.jpg",
+  "w": 155,
+  "h": 167,
+  "statut": "project"
+ },
+ {
+  "id": "figma-16-01",
+  "titre": "Générer ses documents de conformité",
+  "fichier": "img/figma-16-01.jpg",
+  "w": 146,
+  "h": 134,
+  "statut": "project"
+ },
+ {
+  "id": "figma-16-02",
+  "titre": "Automatiser la conformité",
+  "fichier": "img/figma-16-02.jpg",
+  "w": 146,
+  "h": 134,
+  "statut": "project"
+ },
+ {
+  "id": "figma-16-03",
+  "titre": "Afficher une couverture internationale",
+  "fichier": "img/figma-16-03.jpg",
+  "w": 146,
+  "h": 134,
+  "statut": "project"
+ },
+ {
+  "id": "figma-16-04",
+  "titre": "Mettre en avant ses partenaires",
+  "fichier": "img/figma-16-04.jpg",
+  "w": 146,
+  "h": 132,
+  "statut": "project"
+ },
+ {
+  "id": "figma-16-05",
+  "titre": "Confirmer un accès sécurisé",
+  "fichier": "img/figma-16-05.jpg",
+  "w": 146,
+  "h": 132,
+  "statut": "project"
+ },
+ {
+  "id": "figma-16-06",
+  "titre": "Intégrer les outils existants",
+  "fichier": "img/figma-16-06.jpg",
+  "w": 146,
+  "h": 132,
+  "statut": "project"
+ },
+ {
+  "id": "figma-17-03",
+  "titre": "Importer une paie mensuelle",
+  "fichier": "img/figma-17-03.jpg",
+  "w": 223,
+  "h": 172,
+  "statut": "project"
+ },
+ {
+  "id": "figma-17-04",
+  "titre": "Présenter une FAQ",
+  "fichier": "img/figma-17-04.jpg",
+  "w": 224,
+  "h": 172,
+  "statut": "project"
+ },
+ {
+  "id": "figma-17-05",
+  "titre": "Créer un compte",
+  "fichier": "img/figma-17-05.jpg",
+  "w": 223,
+  "h": 172,
+  "statut": "project"
+ },
+ {
+  "id": "figma-18-02",
+  "titre": "Se connecter depuis son langage",
+  "fichier": "img/figma-18-02.jpg",
+  "w": 148,
+  "h": 124,
+  "statut": "project"
+ },
+ {
+  "id": "figma-18-04",
+  "titre": "Connecter les services d’observabilité",
+  "fichier": "img/figma-18-04.jpg",
+  "w": 147,
+  "h": 123,
+  "statut": "project"
+ },
+ {
+  "id": "figma-18-05",
+  "titre": "Réduire le coût du stockage",
+  "fichier": "img/figma-18-05.jpg",
+  "w": 148,
+  "h": 123,
+  "statut": "project"
+ },
+ {
+  "id": "figma-18-06",
+  "titre": "Configurer des endpoints",
+  "fichier": "img/figma-18-06.jpg",
+  "w": 147,
+  "h": 123,
+  "statut": "project"
+ },
+ {
+  "id": "figma-19-02",
+  "titre": "Interroger ChatGPT à tout moment",
+  "fichier": "img/figma-19-02.jpg",
+  "w": 150,
+  "h": 150,
+  "statut": "project"
+ },
+ {
+  "id": "figma-19-03",
+  "titre": "Synchroniser ses réglages",
+  "fichier": "img/figma-19-03.jpg",
+  "w": 150,
+  "h": 150,
+  "statut": "project"
+ },
+ {
+  "id": "figma-19-04",
+  "titre": "Changer de thème",
+  "fichier": "img/figma-19-04.jpg",
+  "w": 150,
+  "h": 150,
+  "statut": "project"
+ },
+ {
+  "id": "figma-20-01",
+  "titre": "Recevoir du cashback",
+  "fichier": "img/figma-20-01.jpg",
+  "w": 181,
+  "h": 210,
+  "statut": "project"
+ },
+ {
+  "id": "figma-21-02",
+  "titre": "Rechercher dans un catalogue d’API",
+  "fichier": "img/figma-21-02.jpg",
+  "w": 219,
+  "h": 200,
+  "statut": "project"
+ },
+ {
+  "id": "figma-21-03",
+  "titre": "Explorer le code d’une API",
+  "fichier": "img/figma-21-03.jpg",
+  "w": 220,
+  "h": 200,
+  "statut": "project"
+ },
+ {
+  "id": "figma-21-04",
+  "titre": "Comparer visuellement l’activité d’une API",
+  "fichier": "img/figma-21-04.jpg",
+  "w": 220,
+  "h": 96,
+  "statut": "project"
+ },
+ {
+  "id": "figma-22-01",
+  "titre": "Automatiser ses paiements récurrents",
+  "fichier": "img/figma-22-01.jpg",
+  "w": 154,
+  "h": 140,
+  "statut": "project"
+ },
+ {
+  "id": "figma-22-03",
+  "titre": "Clôturer les comptes rapidement",
+  "fichier": "img/figma-22-03.jpg",
+  "w": 152,
+  "h": 140,
+  "statut": "project"
+ },
+ {
+  "id": "figma-22-04",
+  "titre": "Gérer la paie de son équipe",
+  "fichier": "img/figma-22-04.jpg",
+  "w": 233,
+  "h": 146,
+  "statut": "project"
+ },
+ {
+  "id": "figma-22-05",
+  "titre": "Payer à l’international",
+  "fichier": "img/figma-22-05.jpg",
+  "w": 232,
+  "h": 146,
+  "statut": "project"
+ },
+ {
+  "id": "figma-23-03",
+  "titre": "Itérer sur ses maquettes",
+  "fichier": "img/figma-23-03.jpg",
+  "w": 233,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-23-04",
+  "titre": "Concevoir avec son design system",
+  "fichier": "img/figma-23-04.jpg",
+  "w": 233,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-23-06",
+  "titre": "Décrire un composant à générer",
+  "fichier": "img/figma-23-06.jpg",
+  "w": 112,
+  "h": 159,
+  "statut": "project"
+ },
+ {
+  "id": "figma-23-07",
+  "titre": "Inviter un assistant dans Figma",
+  "fichier": "img/figma-23-07.jpg",
+  "w": 112,
+  "h": 159,
+  "statut": "project"
+ },
+ {
+  "id": "figma-23-08",
+  "titre": "Discuter avec un assistant design",
+  "fichier": "img/figma-23-08.jpg",
+  "w": 112,
+  "h": 159,
+  "statut": "project"
+ },
+ {
+  "id": "figma-24-01",
+  "titre": "Compter les espaces créés",
+  "fichier": "img/figma-24-01.jpg",
+  "w": 144,
+  "h": 294,
+  "statut": "project"
+ },
+ {
+  "id": "figma-24-03",
+  "titre": "Compter les exécutions de workflows",
+  "fichier": "img/figma-24-03.jpg",
+  "w": 144,
+  "h": 139,
+  "statut": "project"
+ },
+ {
+  "id": "figma-25-01",
+  "titre": "Éditer un texte avec l’IA",
+  "fichier": "img/figma-25-01.jpg",
+  "w": 233,
+  "h": 152,
+  "statut": "project"
+ },
+ {
+  "id": "figma-25-02",
+  "titre": "Améliorer la qualité d’un contenu",
+  "fichier": "img/figma-25-02.jpg",
+  "w": 233,
+  "h": 152,
+  "statut": "project"
+ },
+ {
+  "id": "figma-25-03",
+  "titre": "Créer des images avec DALL·E",
+  "fichier": "img/figma-25-03.jpg",
+  "w": 152,
+  "h": 218,
+  "statut": "project"
+ },
+ {
+  "id": "figma-25-04",
+  "titre": "Réécrire un passage",
+  "fichier": "img/figma-25-04.jpg",
+  "w": 152,
+  "h": 80,
+  "statut": "project"
+ },
+ {
+  "id": "figma-25-06",
+  "titre": "Structurer un brouillon avec un assistant",
+  "fichier": "img/figma-25-06.jpg",
+  "w": 152,
+  "h": 218,
+  "statut": "project"
+ },
+ {
+  "id": "figma-26-01",
+  "titre": "Définir des rôles sur mesure",
+  "fichier": "img/figma-26-01.jpg",
+  "w": 158,
+  "h": 208,
+  "statut": "project"
+ },
+ {
+  "id": "figma-26-02",
+  "titre": "Autoriser l’adhésion automatique",
+  "fichier": "img/figma-26-02.jpg",
+  "w": 157,
+  "h": 102,
+  "statut": "project"
+ },
+ {
+  "id": "figma-26-04",
+  "titre": "Changer d’organisation",
+  "fichier": "img/figma-26-04.jpg",
+  "w": 156,
+  "h": 208,
+  "statut": "project"
+ },
+ {
+  "id": "figma-27-01",
+  "titre": "Organiser ses tokens et assets",
+  "fichier": "img/figma-27-01.jpg",
+  "w": 184,
+  "h": 167,
+  "statut": "project"
+ },
+ {
+  "id": "figma-27-02",
+  "titre": "Exporter du code de production",
+  "fichier": "img/figma-27-02.jpg",
+  "w": 185,
+  "h": 329,
+  "statut": "project"
+ },
+ {
+  "id": "figma-28-01",
+  "titre": "Prendre en charge plusieurs langages",
+  "fichier": "img/figma-28-01.jpg",
+  "w": 114,
+  "h": 225,
+  "statut": "project"
+ },
+ {
+  "id": "figma-28-04",
+  "titre": "Présenter une interface moderne",
+  "fichier": "img/figma-28-04.jpg",
+  "w": 114,
+  "h": 225,
+  "statut": "project"
+ },
+ {
+  "id": "figma-28-06",
+  "titre": "Choisir une version ou un format",
+  "fichier": "img/figma-28-06.jpg",
+  "w": 232,
+  "h": 117,
+  "statut": "project"
+ },
+ {
+  "id": "figma-29-01",
+  "titre": "Synchroniser e-mails et agenda",
+  "fichier": "img/figma-29-01.jpg",
+  "w": 229,
+  "h": 161,
+  "statut": "project"
+ },
+ {
+  "id": "figma-29-03",
+  "titre": "Utiliser un raccourci clavier",
+  "fichier": "img/figma-29-03.jpg",
+  "w": 150,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-29-04",
+  "titre": "Créer un espace par organisation",
+  "fichier": "img/figma-29-04.jpg",
+  "w": 148,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-29-05",
+  "titre": "Collaborer au sein d’une équipe",
+  "fichier": "img/figma-29-05.jpg",
+  "w": 150,
+  "h": 160,
+  "statut": "project"
+ },
+ {
+  "id": "figma-30-02",
+  "titre": "Styles typographiques",
+  "fichier": "img/figma-30-02.jpg",
+  "w": 112,
+  "h": 124,
+  "statut": "project"
+ },
+ {
+  "id": "figma-30-03",
+  "titre": "Bibliothèque d’icônes",
+  "fichier": "img/figma-30-03.jpg",
+  "w": 112,
+  "h": 124,
+  "statut": "project"
+ },
+ {
+  "id": "figma-30-04",
+  "titre": "Système de grille",
+  "fichier": "img/figma-30-04.jpg",
+  "w": 112,
+  "h": 124,
+  "statut": "project"
+ },
+ {
+  "id": "figma-30-05",
+  "titre": "Styles d’ombre",
+  "fichier": "img/figma-30-05.jpg",
+  "w": 112,
+  "h": 122,
+  "statut": "project"
+ },
+ {
+  "id": "figma-30-06",
+  "titre": "Bibliothèque d’assets",
+  "fichier": "img/figma-30-06.jpg",
+  "w": 112,
+  "h": 122,
+  "statut": "project"
+ },
+ {
+  "id": "figma-30-07",
+  "titre": "Composant accordéon",
+  "fichier": "img/figma-30-07.jpg",
+  "w": 112,
+  "h": 122,
+  "statut": "project"
+ },
+ {
+  "id": "figma-30-08",
+  "titre": "Alertes et notifications",
+  "fichier": "img/figma-30-08.jpg",
+  "w": 112,
+  "h": 122,
+  "statut": "project"
+ },
+ {
+  "id": "figma-31-01",
+  "titre": "Vendre à l’international",
+  "fichier": "img/figma-31-01.jpg",
+  "w": 314,
+  "h": 202,
+  "statut": "project"
+ },
+ {
+  "id": "figma-31-02",
+  "titre": "Gérer le panier et le paiement",
+  "fichier": "img/figma-31-02.jpg",
+  "w": 152,
+  "h": 202,
+  "statut": "project"
+ },
+ {
+  "id": "figma-31-03",
+  "titre": "Vendre sur plusieurs canaux",
+  "fichier": "img/figma-31-03.jpg",
+  "w": 153,
+  "h": 201,
+  "statut": "project"
+ },
+ {
+  "id": "figma-31-04",
+  "titre": "Administrer les commandes",
+  "fichier": "img/figma-31-04.jpg",
+  "w": 314,
+  "h": 201,
+  "statut": "project"
+ },
+ {
+  "id": "figma-32-02",
+  "titre": "Recevoir un retour d’expert",
+  "fichier": "img/figma-32-02.jpg",
+  "w": 227,
+  "h": 212,
+  "statut": "project"
+ },
+ {
+  "id": "figma-32-03",
+  "titre": "Afficher un classement",
+  "fichier": "img/figma-32-03.jpg",
+  "w": 227,
+  "h": 212,
+  "statut": "project"
+ },
+ {
+  "id": "figma-32-04",
+  "titre": "Débloquer des statistiques",
+  "fichier": "img/figma-32-04.jpg",
+  "w": 227,
+  "h": 212,
+  "statut": "project"
+ },
+ {
+  "id": "figma-33-01",
+  "titre": "Parcourir des composants",
+  "fichier": "img/figma-33-01.jpg",
+  "w": 228,
+  "h": 155,
+  "statut": "project"
+ },
+ {
+  "id": "figma-33-02",
+  "titre": "Parcourir des wireframes",
+  "fichier": "img/figma-33-02.jpg",
+  "w": 228,
+  "h": 155,
+  "statut": "project"
+ },
+ {
+  "id": "figma-33-03",
+  "titre": "Parcourir des illustrations vectorielles",
+  "fichier": "img/figma-33-03.jpg",
+  "w": 228,
+  "h": 155,
+  "statut": "project"
+ },
+ {
+  "id": "figma-33-04",
+  "titre": "Accéder à des outils codés",
+  "fichier": "img/figma-33-04.jpg",
+  "w": 228,
+  "h": 155,
+  "statut": "project"
+ },
+ {
+  "id": "figma-34-01",
+  "titre": "Connecter toute sa stack data",
+  "fichier": "img/figma-34-01.jpg",
+  "w": 184,
+  "h": 185,
+  "statut": "project"
+ },
+ {
+  "id": "figma-34-02",
+  "titre": "Connecter des contrôles à ses outils",
+  "fichier": "img/figma-34-02.jpg",
+  "w": 263,
+  "h": 185,
+  "statut": "project"
+ },
+ {
+  "id": "figma-34-03",
+  "titre": "Répondre aux questions métier",
+  "fichier": "img/figma-34-03.jpg",
+  "w": 262,
+  "h": 184,
+  "statut": "project"
+ },
+ {
+  "id": "figma-34-04",
+  "titre": "Interroger directement un entrepôt",
+  "fichier": "img/figma-34-04.jpg",
+  "w": 185,
+  "h": 184,
+  "statut": "project"
+ },
+ {
+  "id": "figma-35-01",
+  "titre": "Accélérer le travail avec l’IA",
+  "fichier": "img/figma-35-01.jpg",
+  "w": 152,
+  "h": 147,
+  "statut": "project"
+ },
+ {
+  "id": "figma-35-02",
+  "titre": "Changer de vue de travail",
+  "fichier": "img/figma-35-02.jpg",
+  "w": 152,
+  "h": 147,
+  "statut": "project"
+ },
+ {
+  "id": "figma-35-04",
+  "titre": "Connecter ses applications",
+  "fichier": "img/figma-35-04.jpg",
+  "w": 157,
+  "h": 148,
+  "statut": "project"
+ },
+ {
+  "id": "figma-35-06",
+  "titre": "Rechercher dans ses outils",
+  "fichier": "img/figma-35-06.jpg",
+  "w": 152,
+  "h": 148,
+  "statut": "project"
+ },
+ {
+  "id": "figma-35-07",
+  "titre": "Organiser son travail quotidien",
+  "fichier": "img/figma-35-07.jpg",
+  "w": 152,
+  "h": 146,
+  "statut": "project"
+ },
+ {
+  "id": "figma-36-01",
+  "titre": "Agir sur plusieurs notifications",
+  "fichier": "img/figma-36-01.jpg",
+  "w": 158,
+  "h": 151,
+  "statut": "project"
+ },
+ {
+  "id": "figma-36-03",
+  "titre": "Intégrer une boîte de réception",
+  "fichier": "img/figma-36-03.jpg",
+  "w": 105,
+  "h": 151,
+  "statut": "project"
+ },
+ {
+  "id": "figma-36-04",
+  "titre": "Régler ses préférences de notification",
+  "fichier": "img/figma-36-04.jpg",
+  "w": 215,
+  "h": 171,
+  "statut": "project"
+ },
+ {
+  "id": "figma-36-05",
+  "titre": "Lire ses notifications dans une boîte dédiée",
+  "fichier": "img/figma-36-05.jpg",
+  "w": 251,
+  "h": 171,
+  "statut": "project"
+ },
+ {
+  "id": "figma-37-01",
+  "titre": "Analyser les données par période",
+  "fichier": "img/figma-37-01.jpg",
+  "w": 274,
+  "h": 159,
+  "statut": "project"
+ },
+ {
+  "id": "figma-37-02",
+  "titre": "Comparer les sources de trafic",
+  "fichier": "img/figma-37-02.jpg",
+  "w": 193,
+  "h": 159,
+  "statut": "project"
+ },
+ {
+  "id": "figma-37-03",
+  "titre": "Configurer des catégories d’analyse",
+  "fichier": "img/figma-37-03.jpg",
+  "w": 193,
+  "h": 158,
+  "statut": "project"
+ },
+ {
+  "id": "figma-38-01",
+  "titre": "Faire ressortir les e-mails prioritaires",
+  "fichier": "img/figma-38-01.jpg",
+  "w": 697,
+  "h": 749,
+  "statut": "project"
+ },
+ {
+  "id": "figma-39-01",
+  "titre": "Prédire le meilleur moment pour répondre",
+  "fichier": "img/figma-39-01.jpg",
+  "w": 838,
+  "h": 868,
+  "statut": "project"
+ },
+ {
+  "id": "figma-40-01",
+  "titre": "Rédiger un e-mail de relance avec l’IA",
+  "fichier": "img/figma-40-01.jpg",
+  "w": 622,
+  "h": 661,
+  "statut": "project"
+ },
+ {
+  "id": "figma-41-01",
+  "titre": "Programmer une relance automatique",
+  "fichier": "img/figma-41-01.jpg",
+  "w": 841,
+  "h": 895,
+  "statut": "project"
+ },
+ {
+  "id": "figma-42-01",
+  "titre": "Convertir une devise avant un virement",
+  "fichier": "img/figma-42-01.jpg",
+  "w": 510,
+  "h": 525,
+  "statut": "project"
+ },
+ {
+  "id": "figma-43-01",
+  "titre": "Présenter les coordonnées d’un compte en dollars",
+  "fichier": "img/figma-43-01.jpg",
+  "w": 522,
+  "h": 536,
+  "statut": "project"
+ },
+ {
+  "id": "figma-44-01",
+  "titre": "Envoyer une demande de compte marchand",
+  "fichier": "img/figma-44-01.jpg",
+  "w": 551,
+  "h": 501,
+  "statut": "project"
+ },
+ {
+  "id": "figma-44-03",
+  "titre": "Commencer à encaisser des paiements",
+  "fichier": "img/figma-44-03.jpg",
+  "w": 601,
+  "h": 501,
+  "statut": "project"
+ },
+ {
+  "id": "figma-45-01",
+  "titre": "Personnaliser le paiement express",
+  "fichier": "img/figma-45-01.jpg",
+  "w": 478,
+  "h": 558,
+  "statut": "project"
+ },
+ {
+  "id": "figma-46-01",
+  "titre": "Augmenter le panier moyen après l’achat",
+  "fichier": "img/figma-46-01.jpg",
+  "w": 478,
+  "h": 554,
+  "statut": "project"
+ },
+ {
+  "id": "figma-47-01",
+  "titre": "Garder la maîtrise de ses abonnés",
+  "fichier": "img/figma-47-01.jpg",
+  "w": 723,
+  "h": 556,
+  "statut": "project"
+ },
+ {
+  "id": "figma-48-01",
+  "titre": "Recevoir une alerte de suivi sur mobile",
+  "fichier": "img/figma-48-01.jpg",
+  "w": 548,
+  "h": 657,
+  "statut": "project"
+ },
+ {
+  "id": "figma-49-01",
+  "titre": "Réduire le risque d’amendes",
+  "fichier": "img/figma-49-01.jpg",
+  "w": 410,
+  "h": 495,
+  "statut": "project"
+ },
+ {
+  "id": "figma-49-02",
+  "titre": "Éviter l’interruption d’une campagne",
+  "fichier": "img/figma-49-02.jpg",
+  "w": 407,
+  "h": 495,
+  "statut": "project"
+ },
+ {
+  "id": "figma-49-03",
+  "titre": "Protéger sa réputation en ligne",
+  "fichier": "img/figma-49-03.jpg",
+  "w": 407,
+  "h": 495,
+  "statut": "project"
+ },
+ {
+  "id": "figma-50-01",
+  "titre": "Rendre visible le stock d’avis sans réponse",
+  "fichier": "img/figma-50-01.jpg",
+  "w": 537,
+  "h": 847,
+  "statut": "project"
+ },
+ {
+  "id": "figma-51-01",
+  "titre": "Matérialiser le coût d’un audit ponctuel",
+  "fichier": "img/figma-51-01.jpg",
+  "w": 545,
+  "h": 847,
+  "statut": "project"
+ },
+ {
+  "id": "figma-52-01",
+  "titre": "Configurer ses intégrations et ses automatisations",
+  "fichier": "img/figma-52-01.jpg",
+  "w": 612,
+  "h": 892,
+  "statut": "project"
+ },
+ {
+  "id": "figma-53-01",
+  "titre": "Montrer la dispersion des avis entre établissements",
+  "fichier": "img/figma-53-01.jpg",
+  "w": 815,
+  "h": 1291,
+  "statut": "project"
+ },
+ {
+  "id": "figma-54-01",
+  "titre": "Connecter ses fiches d’établissement",
+  "fichier": "img/figma-54-01.jpg",
+  "w": 562,
+  "h": 950,
+  "statut": "project"
+ },
+ {
+  "id": "figma-54-02",
+  "titre": "Analyser un avis et générer une réponse",
+  "fichier": "img/figma-54-02.jpg",
+  "w": 574,
+  "h": 950,
+  "statut": "project"
+ },
+ {
+  "id": "figma-54-03",
+  "titre": "Valider puis publier une réponse",
+  "fichier": "img/figma-54-03.jpg",
+  "w": 587,
+  "h": 950,
+  "statut": "project"
+ },
+ {
+  "id": "figma-55-01",
+  "titre": "Gérer ses biens depuis une interface guidée",
+  "fichier": "img/figma-55-01.jpg",
+  "w": 305,
+  "h": 398,
+  "statut": "project"
+ },
+ {
+  "id": "figma-55-02",
+  "titre": "Comparer les tarifs de gestion locative",
+  "fichier": "img/figma-55-02.jpg",
+  "w": 308,
+  "h": 398,
+  "statut": "project"
+ },
+ {
+  "id": "figma-56-01",
+  "titre": "Visualiser les heures gagnées par l’automatisation",
+  "fichier": "img/figma-56-01.jpg",
+  "w": 416,
+  "h": 354,
+  "statut": "project"
+ },
+ {
+  "id": "figma-56-02",
+  "titre": "Éviter les erreurs administratives",
+  "fichier": "img/figma-56-02.jpg",
+  "w": 513,
+  "h": 354,
+  "statut": "project"
+ },
+ {
+  "id": "figma-57-01",
+  "titre": "Ajouter son premier bien immobilier",
+  "fichier": "img/figma-57-01.jpg",
+  "w": 597,
+  "h": 910,
+  "statut": "project"
+ },
+ {
+  "id": "figma-57-02",
+  "titre": "Découvrir les fonctions d’un espace locatif",
+  "fichier": "img/figma-57-02.jpg",
+  "w": 591,
+  "h": 910,
+  "statut": "project"
+ },
+ {
+  "id": "figma-58-01",
+  "titre": "Valider une réponse générée en un clic",
+  "fichier": "img/figma-58-01.jpg",
+  "w": 539,
+  "h": 816,
+  "statut": "project"
+ },
+ {
+  "id": "figma-58-02",
+  "titre": "Détecter les sujets qui reviennent dans les avis",
+  "fichier": "img/figma-58-02.jpg",
+  "w": 539,
+  "h": 813,
+  "statut": "project"
+ },
+ {
+  "id": "figma-59-01",
+  "titre": "Comparer sa note à celle des concurrents",
+  "fichier": "img/figma-59-01.jpg",
+  "w": 541,
+  "h": 815,
+  "statut": "project"
+ },
+ {
+  "id": "figma-60-01",
+  "titre": "Piloter ses fiches Google depuis un seul espace",
+  "fichier": "img/figma-60-01.jpg",
+  "w": 515,
+  "h": 820,
+  "statut": "project"
+ },
+ {
+  "id": "figma-60-02",
+  "titre": "Traiter un avis négatif dès son arrivée",
+  "fichier": "img/figma-60-02.jpg",
+  "w": 515,
+  "h": 816,
+  "statut": "project"
+ }
+]

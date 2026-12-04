@@ -1,0 +1,1211 @@
+<meta charset="utf-8">
+<title>Gagnez du temps · 3 variantes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : une colonne de lecture, en-tête de la carte bento, onglets, cartes à filets fins sur sable (comme la DA). */
+:root{
+  --bg:#F5F3F0; --surface:#FFFFFF; --sunk:#EFEBE7; --line:#E2DCD5;
+  --fg:#1D1B19; --muted:#7D766E; --accent:#3745F1; --accent-soft:#E4E6FD;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171614; --surface:#211F1C; --sunk:#1B1A18; --line:#35322E;
+  --fg:#EFEBE6; --muted:#A39B92; --accent:#8C95FF; --accent-soft:#272A4A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#171614; --surface:#211F1C; --sunk:#1B1A18; --line:#35322E;
+  --fg:#EFEBE6; --muted:#A39B92; --accent:#8C95FF; --accent-soft:#272A4A; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+header{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:28px}
+h1{font-size:28px;line-height:1.2;margin:0;font-weight:600;text-wrap:balance}
+header p{margin:0;color:var(--muted);max-width:60ch;font-size:16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{font-family:var(--mono);font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted);background:var(--bg)}
+.chip.on{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+nav{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{font:inherit;font-size:14px;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);padding:10px 14px;cursor:pointer;white-space:nowrap}
+nav button[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--fg);font-weight:600}
+nav button:focus-visible,.ref button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.panel{display:flex;flex-direction:column;gap:22px}
+.concept{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.concept h2{margin:0;font-size:22px;font-weight:600}
+.concept .one{font-size:17px;margin:0;max-width:70ch}
+.concept .test{margin:0;color:var(--muted);font-size:14px;border-left:2px solid var(--line);padding-left:12px}
+h3{font-size:13px;font-family:var(--mono);font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:6px 0 0}
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.ref{border:1px solid var(--line);background:var(--surface);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.ref button{border:0;padding:0;background:var(--sunk);cursor:zoom-in;display:block;aspect-ratio:4/3;width:100%}
+.ref img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.ref .txt{padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:13.5px}
+.ref .id{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.ref .take b{color:var(--fg)} .ref .leave{color:var(--muted)}
+.ref .full{font-size:12px;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-align:left;font-family:var(--mono);aspect-ratio:auto;width:auto}
+.doc{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:24px;min-width:0}
+.doc>*:first-child{margin-top:0}
+.doc p,.doc li{max-width:75ch}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0 18px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:600;background:var(--sunk);font-size:12px}
+td{font-variant-numeric:tabular-nums}
+.doc h1{font-size:22px} .doc h2{font-size:18px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.cmp td:first-child,.cmp th:first-child{color:var(--muted);font-weight:500;width:150px}
+.cmp tr.reco td{background:var(--accent-soft)}
+details{border:1px solid var(--line);background:var(--surface);border-radius:14px}
+summary{cursor:pointer;padding:18px 24px;font-weight:600}
+details .doc{border:0;border-top:1px solid var(--line);border-radius:0 0 14px 14px}
+.lb{position:fixed;inset:0;background:rgba(20,18,16,.86);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));z-index:20;cursor:zoom-out}
+.lb img{max-height:100%;max-width:100%;border-radius:8px;background:#fff}
+.lb span{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:calc(18px + env(safe-area-inset-left,0px));color:#fff;font-family:var(--mono);font-size:12px}
+@media (max-width:600px){h1{font-size:23px} header,.concept,.doc{padding:18px}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Brief d'illustration · bento 569 × 597 · fond sable</div>
+    <h1>Gagnez du temps au quotidien</h1>
+    <p>Automatisez les tâches répétitives et concentrez-vous sur ce qui compte vraiment pour votre activité.</p>
+    <div class="meta"><span class="chip">53 références « project » regardées</span><span class="chip">7 idées notées</span><span class="chip on">Recommandée : A</span></div>
+  </header>
+
+  <nav role="tablist" aria-label="Variantes">
+    <button role="tab" id="t-a" aria-controls="p-a" aria-selected="true">A · La semaine libérée</button>
+    <button role="tab" id="t-b" aria-controls="p-b" aria-selected="false">B · La règle écrite une fois</button>
+    <button role="tab" id="t-c" aria-controls="p-c" aria-selected="false">C · Le tableur qui se remplit seul</button>
+    <button role="tab" id="t-cmp" aria-controls="p-cmp" aria-selected="false">Comparer</button>
+  </nav>
+
+  <!-- A -->
+  <section class="panel" role="tabpanel" id="p-a" aria-labelledby="t-a">
+    <div class="concept">
+      <div class="meta"><span class="chip on">Recommandée</span><span class="chip">Calme ↔ bruit</span><span class="chip">Transformer</span><span class="chip">20 / 22</span></div>
+      <h2>La semaine libérée</h2>
+      <p class="one">Une semaine d'agenda où les mêmes corvées, répétées chaque jour, sont passées en fantômes, et où un seul bloc net « Rendez-vous client » sort vers l'avant.</p>
+      <p class="test">En regardant seulement l'image, on comprend que les tâches qui revenaient tous les jours ne prennent plus de place, et qu'il reste du temps pour le rendez-vous qui compte.</p>
+    </div>
+    <h3>Références utilisées</h3>
+    <div class="refs">
+      <div class="ref"><button data-full="refs/bgef4759a8.jpg" data-id="bgef4759a8"><img src="refs/bgef4759a8-case.jpg" alt="Agenda en vue semaine, fond sombre, avec une barre de tâche en cours"></button>
+        <div class="txt"><span class="id">bgef4759a8 · cases du bas, agenda</span>
+        <span class="take"><b>Repris :</b> la vue semaine en colonnes avec des événements en barres, le haut fondu, une barre en pointillés « en cours », la carte qui déborde de la grille.</span>
+        <span class="leave">Laissé : le fond sombre et violet, la liste à cocher, le panneau de réglages, l'éclair.</span></div></div>
+      <div class="ref"><button data-full="refs/bg9b396b2d.jpg" data-id="bg9b396b2d"><img src="refs/bg9b396b2d-case.jpg" alt="Une carte nette au centre, ses voisines identiques plus pâles"></button>
+        <div class="txt"><span class="id">bg9b396b2d · case « Cashback »</span>
+        <span class="take"><b>Repris :</b> un seul élément net, ses répétitions au-dessus et en dessous plus pâles, des tirets qui prolongent leurs bords.</span>
+        <span class="leave">Laissé : le halo bleu, le fond sombre, le gros texte.</span></div></div>
+      <div class="ref"><button data-full="refs/bg72cab160.jpg" data-id="bg72cab160"><img src="refs/bg72cab160-case.jpg" alt="Trois lignes, celle du milieu plus grande et décalée vers l'avant"></button>
+        <div class="txt"><span class="id">bg72cab160 · case « Cron job monitoring »</span>
+        <span class="take"><b>Repris :</b> la ligne du milieu plus grande et sortie vers l'avant, les autres plus petites, pâles, coupées par le bord.</span>
+        <span class="leave">Laissé : le fond sombre, l'icône verte.</span></div></div>
+    </div>
+    <h3>Fiche de construction</h3>
+    <div class="doc tbl"><p><strong>Composition</strong> : point focal (62 %, 64 %) sur le bloc « Rendez-vous client ». Le bas du socle descend en fondu vers le sable sur 80 px. Le bloc sorti flotte entier, ombre plus forte. Les colonnes ne sont pas coupées ; le haut de la carte agenda est net. Trois plans : socle (beige), agenda (blanc), bloc sorti (blanc, plus haut, plus ombré). Un seul accent : le filet bleu #3745F1 du bloc.</p>
+<p><strong>Fiche de construction</strong> (du fond vers l'avant)</p>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Élément</th>
+<th>Contenu exact</th>
+<th>Position (x, y)</th>
+<th>Taille</th>
+<th>Opacité / fondu</th>
+<th>Matériau de la DA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Fond</td>
+<td>—</td>
+<td>0, 0</td>
+<td>569 × 597</td>
+<td>100 %</td>
+<td>sable #F5F3F0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Socle / cuvette</td>
+<td>—</td>
+<td>36, 74</td>
+<td>497 × 440, rayon 22</td>
+<td>bas en fondu vers le sable sur les 80 derniers px</td>
+<td>cadre double beige #EDE8E2, biseau (6002-360)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Carte agenda</td>
+<td>—</td>
+<td>52, 90</td>
+<td>465 × 400, rayon 14</td>
+<td>100 %</td>
+<td>carte blanche épaisse, ombre douce en couches</td>
+</tr>
+<tr>
+<td>2</td>
+<td>En-tête des jours</td>
+<td>« Lun. 17 », « Mar. 18 », « Mer. 19 », « Jeu. 20 », « Ven. 21 » : chiffre 16 px Inter semi-gras noir #1D1B19, jour 10 px gris #8C857D au-dessus</td>
+<td>colonnes de 89 px à partir de x 64, y 108</td>
+<td>—</td>
+<td>100 %</td>
+<td>texte réel court (R13 : jours en grand)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Filets de colonnes</td>
+<td>—</td>
+<td>entre chaque colonne, de y 150 à y 474</td>
+<td>1 px</td>
+<td>100 %</td>
+<td>#EFEBE7</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Barres fantômes, rang 1</td>
+<td>« Saisir les commandes » sur lun. et mar. ; lignes squelette sur mer., jeu., ven.</td>
+<td>dans chaque colonne, y 162</td>
+<td>79 × 40, rayon 8</td>
+<td>55 % ; contour pointillé 1 px #D9D3CB, pas de fond ; texte 10 px #A9A29A</td>
+<td>lignes squelette</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Barres fantômes, rang 2</td>
+<td>« Relancer les factures » sur lun. et mar. ; squelette ensuite</td>
+<td>y 214</td>
+<td>79 × 40</td>
+<td>55 %, même style</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Barres fantômes, rang 3</td>
+<td>squelette seule, sur lun., mer., ven.</td>
+<td>y 266</td>
+<td>79 × 40</td>
+<td>40 %</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Petite coche dans chaque barre fantôme</td>
+<td>coche fine</td>
+<td>coin haut-droit de chaque barre</td>
+<td>pastille 12 px</td>
+<td>gris #CFC8C0 (pas de bleu, pour garder un seul accent)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Emplacement vide du rendez-vous dans la grille</td>
+<td>rectangle pointillé, sans texte</td>
+<td>colonne jeudi, x 332, y 330</td>
+<td>79 × 110</td>
+<td>40 %</td>
+<td>pointillé #D9D3CB</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bloc sorti « Rendez-vous client »</td>
+<td>ligne forte « Rendez-vous client » 15 px semi-gras ; ligne grise « Jeu. 14 h – 16 h » 11 px ; 2 photos d'avatars rondes 22 px en bas à gauche</td>
+<td>300, 318 (déborde sur la colonne vendredi)</td>
+<td>196 × 128, rayon 14</td>
+<td>100 %, ombre plus forte que l'agenda</td>
+<td>carte blanche épaisse, filet vertical bleu #3745F1 de 3 px à gauche (seul accent)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Fine liaison entre l'emplacement et le bloc</td>
+<td>—</td>
+<td>du coin de l'emplacement pointillé au bloc</td>
+<td>1 px</td>
+<td>40 %</td>
+<td>aucune flèche (R15) ; on peut la supprimer si le décalage se lit seul</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Textes exacts</strong> : Lun. 17 · Mar. 18 · Mer. 19 · Jeu. 20 · Ven. 21 · Saisir les commandes · Relancer les factures · Rendez-vous client · Jeu. 14 h – 16 h</p>
+<p><strong>Ce qui est nouveau</strong> : la plus proche est 6002-360 (liste + ligne sortie + socle). Ici, ce n'est pas une liste mais une semaine ; la répétition se lit en largeur (le même geste chaque jour) ; ce qui sort n'est pas un ticket mais du temps rendu. Pas de chrono, contrairement à 6018-264.</p>
+<p><strong>Test des 3 secondes</strong> : « En regardant seulement l'image, on comprend que les tâches qui revenaient tous les jours ne prennent plus de place, et qu'il reste du temps pour le rendez-vous qui compte. »</p></div>
+  </section>
+
+  <!-- B -->
+  <section class="panel" role="tabpanel" id="p-b" aria-labelledby="t-b" hidden>
+    <div class="concept">
+      <div class="meta"><span class="chip">Cascade de résultats</span><span class="chip">Montrer le résultat</span><span class="chip">20 / 22</span></div>
+      <h2>La règle écrite une fois</h2>
+      <p class="one">Une carte « Chaque lundi, 9 h · Relancer les factures impayées » et, sous elle, les lundis déjà faits qui s'empilent et s'estompent.</p>
+      <p class="test">En regardant seulement l'image, on comprend qu'on a écrit la tâche une fois et qu'elle s'est faite toute seule chaque lundi depuis.</p>
+    </div>
+    <h3>Références utilisées</h3>
+    <div class="refs">
+      <div class="ref"><button data-full="refs/bgfd2acfd5.jpg" data-id="bgfd2acfd5"><img src="refs/bgfd2acfd5-case.jpg" alt="Carte blanche avec une puce mono If Monday 9 AM"></button>
+        <div class="txt"><span class="id">bgfd2acfd5 · case « Robust alerting »</span>
+        <span class="take"><b>Repris :</b> la condition écrite comme un objet, puce en police mono sur fond chaud dans une carte blanche plate, avec le petit trait qui y entre.</span>
+        <span class="leave">Laissé : l'anglais, l'orange, la carte presque vide.</span></div></div>
+      <div class="ref"><button data-full="refs/bg1820874f.jpg" data-id="bg1820874f"><img src="refs/bg1820874f-case.jpg" alt="Dernière exécution nette, la précédente plus pâle en dessous"></button>
+        <div class="txt"><span class="id">bg1820874f · case « Workflow Runs »</span>
+        <span class="take"><b>Repris :</b> la dernière exécution nette avec sa coche, la précédente décalée et plus pâle : l'historique qui s'estompe.</span>
+        <span class="leave">Laissé : le fond sombre, les grands chiffres, les crédits.</span></div></div>
+      <div class="ref"><button data-full="refs/be60bc9f4b.jpg" data-id="be60bc9f4b"><img src="refs/be60bc9f4b-case.jpg" alt="Pilule Auto Follow-Ups On et séquence cochée"></button>
+        <div class="txt"><span class="id">be60bc9f4b · case « Automated Follow-Ups »</span>
+        <span class="take"><b>Repris :</b> la pilule avec l'interrupteur « On », la colonne de lignes cochées à droite, la netteté claire.</span>
+        <span class="leave">Laissé : les jours numérotés, le graphique, l'avion bleu, le fond pastel.</span></div></div>
+    </div>
+    <h3>Fiche de construction</h3>
+    <div class="doc tbl"><p><strong>Composition</strong> : lecture verticale (format carré, R7). Point focal (50 %, 30 %) sur la carte de règle. Les exécutions descendent en fondu vers le sable, la dernière coupée par le bas de l'illustration. Tout est centré sur un axe vertical. Trois plans : la règle (nette, ombre la plus forte), la première exécution (nette mais plus petite), les suivantes (de plus en plus pâles). Un seul accent : l'interrupteur bleu.</p>
+<p><strong>Fiche de construction</strong> (du fond vers l'avant)</p>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Élément</th>
+<th>Contenu exact</th>
+<th>Position (x, y)</th>
+<th>Taille</th>
+<th>Opacité / fondu</th>
+<th>Matériau de la DA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Fond</td>
+<td>—</td>
+<td>0, 0</td>
+<td>569 × 597</td>
+<td>100 %</td>
+<td>sable #F5F3F0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Lignes fines sous la carte (option R23)</td>
+<td>8 lignes de 1 px en éventail, sans texte</td>
+<td>partent du bas de la carte de règle vers le bas</td>
+<td>—</td>
+<td>25 %</td>
+<td>lignes fines #D9D3CB</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Exécution 4</td>
+<td>squelette seule + pastille coche</td>
+<td>centrée, y 520</td>
+<td>300 × 46</td>
+<td>25 %, coupée par le bas</td>
+<td>carte blanche, ombre très légère</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Exécution 3</td>
+<td>« Lundi 3 nov. » 12 px gris ; squelette à droite ; coche</td>
+<td>centrée, y 462</td>
+<td>336 × 50</td>
+<td>45 %</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Exécution 2</td>
+<td>« Lundi 10 nov. » 12 px ; ligne grise « 9 h 00 » ; coche</td>
+<td>centrée, y 400</td>
+<td>372 × 54</td>
+<td>70 %</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Exécution 1 (la dernière)</td>
+<td>ligne forte « Lundi 17 nov. · 9 h 00 » 13 px ; ligne grise « 6 relances envoyées » 11 px ; pastille coche gris foncé #3A3633 à droite</td>
+<td>centrée, y 332</td>
+<td>408 × 58, rayon 12</td>
+<td>100 %</td>
+<td>carte blanche épaisse</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Câble</td>
+<td>—</td>
+<td>du bas de la carte de règle (y 288) au haut de l'exécution 1 (y 332)</td>
+<td>1 px + reflet blanc, rond de 5 px au bout</td>
+<td>100 %</td>
+<td>câble DA, pas de flèche (R15)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Carte de règle</td>
+<td>puce mono « Chaque lundi, 9 h » (DM Mono 12 px, fond sable #EFEBE7, rayon 6) ; titre « Relancer les factures impayées » 15 px semi-gras ; en bas, deux tuiles d'outils 26 px : Gmail et Google Sheets</td>
+<td>centrée, x 72, y 112</td>
+<td>425 × 176, rayon 16</td>
+<td>100 %, ombre la plus forte</td>
+<td>carte blanche épaisse posée sur un cadre double beige #EDE8E2 de 8 px</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Interrupteur</td>
+<td>« Actif » 11 px gris + interrupteur bleu #3745F1 allumé</td>
+<td>coin haut-droit de la carte de règle</td>
+<td>34 × 20</td>
+<td>100 %</td>
+<td>seul accent</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Textes exacts</strong> : Chaque lundi, 9 h · Relancer les factures impayées · Actif · Lundi 17 nov. · 9 h 00 · 6 relances envoyées · Lundi 10 nov. · Lundi 3 nov.
+(« 6 relances » est un exemple de contenu, pas une preuve de résultat ; on peut le remplacer par une squelette si on préfère.)</p>
+<p><strong>Ce qui est nouveau</strong> : aucune illustration de la Section 1 ne montre une consigne et ses répétitions. La plus proche par la forme est 6018-218 (cascade décalée de messages) : ici la cascade descend sous un objet qui la produit, et c'est le temps (les lundis) qui s'empile, pas des canaux.</p>
+<p><strong>Test des 3 secondes</strong> : « En regardant seulement l'image, on comprend qu'on a écrit la tâche une fois et qu'elle s'est faite toute seule chaque lundi depuis. »</p></div>
+  </section>
+
+  <!-- C -->
+  <section class="panel" role="tabpanel" id="p-c" aria-labelledby="t-c" hidden>
+    <div class="concept">
+      <div class="meta"><span class="chip">Action en cours</span><span class="chip">Agir</span><span class="chip">19 / 22</span></div>
+      <h2>Le tableur qui se remplit seul</h2>
+      <p class="one">Un onglet « Commandes · novembre » où la ligne en cours se remplit sous le curseur de l'agent, pendant que personne ne tape.</p>
+      <p class="test">En regardant seulement l'image, on comprend que le tableau se remplit tout seul, ligne après ligne, sans que personne tape.</p>
+    </div>
+    <h3>Références utilisées</h3>
+    <div class="refs">
+      <div class="ref"><button data-full="refs/bg0f28cfe7.jpg" data-id="bg0f28cfe7"><img src="refs/bg0f28cfe7-case.jpg" alt="Tableau avec curseurs nommés posés dans des cellules"></button>
+        <div class="txt"><span class="id">bg0f28cfe7 · case « Multi-users »</span>
+        <span class="take"><b>Repris :</b> un tableau simple avec un curseur posé dans une cellule, son étiquette qui dépasse sur la cellule voisine.</span>
+        <span class="leave">Laissé : le fond sombre, les deux curseurs « User 1 / User 2 » (ici un seul, l'agent).</span></div></div>
+      <div class="ref"><button data-full="refs/bg4d8cd962.jpg" data-id="bg4d8cd962"><img src="refs/bg4d8cd962-case.jpg" alt="Tableau de paie avec statuts et notification qui déborde"></button>
+        <div class="txt"><span class="id">bg4d8cd962 · case « Payroll »</span>
+        <span class="take"><b>Repris :</b> les lignes identiques avec un statut à droite, et un élément qui déborde du tableau.</span>
+        <span class="leave">Laissé : le fond sombre, les pilules colorées, la notification de récap (R11).</span></div></div>
+      <div class="ref"><button data-full="refs/bgee5767ea.jpg" data-id="bgee5767ea"><img src="refs/bgee5767ea-case.jpg" alt="Tuile Excel et fiche blanche aux lignes libellé et squelette"></button>
+        <div class="txt"><span class="id">bgee5767ea · case « Upload monthly payroll »</span>
+        <span class="take"><b>Repris :</b> le tableur posé comme une tuile, la fiche blanche nette aux lignes « libellé + squelette » sur fond clair.</span>
+        <span class="leave">Laissé : la flèche (R15), le portrait, la mise en page à deux objets.</span></div></div>
+    </div>
+    <h3>Fiche de construction</h3>
+    <div class="doc tbl"><p><strong>Composition</strong> : point focal (58 %, 52 %) sur la cellule en cours. L'onglet de navigateur est coupé par le bord droit (il paraît plus grand que la carte). Le bas du tableau descend en fondu. Plans : onglet (blanc), ligne en cours légèrement surélevée (blanche, ombre), curseur de l'agent devant. Un seul accent : le curseur avec la pastille de marque (bleu).</p>
+<p><strong>Fiche de construction</strong> (du fond vers l'avant)</p>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Élément</th>
+<th>Contenu exact</th>
+<th>Position (x, y)</th>
+<th>Taille</th>
+<th>Opacité / fondu</th>
+<th>Matériau de la DA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Fond</td>
+<td>—</td>
+<td>0, 0</td>
+<td>569 × 597</td>
+<td>100 %</td>
+<td>sable #F5F3F0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Onglet de navigateur</td>
+<td>barre d'onglet : 3 pastilles grises, un onglet « Commandes · novembre » avec tuile Google Sheets 14 px</td>
+<td>48, 70</td>
+<td>560 × 470 (coupé à droite à x 569), rayon 14</td>
+<td>bas en fondu vers le sable sur 90 px</td>
+<td>carte blanche épaisse, fond d'appli simplifié (R2 : pas de menus, pas de barre d'outils)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>En-têtes de colonnes</td>
+<td>« Commande » · « Client » · « Montant » · « Statut » 10 px gris #8C857D</td>
+<td>y 132</td>
+<td>—</td>
+<td>100 %</td>
+<td>texte réel court</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Lignes faites (×3)</td>
+<td>« #2318 · L. Martin · 84,50 € · Saisie » ; « #2319 · A. Roux · 212,00 € · Saisie » ; « #2320 · S. Petit · 46,90 € · Saisie » ; 11 px, statut en gris avec petite coche</td>
+<td>y 160, 196, 232</td>
+<td>hauteur 36 chacune</td>
+<td>60 % (le fait est en retrait)</td>
+<td>lignes de tableau, filets #EFEBE7</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Ligne en cours</td>
+<td>« #2321 » · « C. Lefèvre » · « 129,00 € » (cellule en cours, le texte s'arrête au curseur texte) · « Statut » vide</td>
+<td>40 → 569, y 266</td>
+<td>hauteur 44, rayon 10</td>
+<td>100 %, légèrement surélevée (ombre douce), déborde de 8 px à gauche de l'onglet (O14)</td>
+<td>ligne sortie de la DA (6002-4968)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Cellule en cours</td>
+<td>cadre de sélection 1,5 px #3745F1 autour de « 129,00 € »</td>
+<td>x 330, y 270</td>
+<td>96 × 36</td>
+<td>100 %</td>
+<td>poignées de sélection sans poignées (simple contour)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Lignes vides (×4)</td>
+<td>squelettes très pâles</td>
+<td>y 322, 358, 394, 430</td>
+<td>hauteur 36</td>
+<td>35 % → 10 % (fondu)</td>
+<td>lignes squelette</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Curseur de l'agent</td>
+<td>flèche noire posée sur le coin bas-droit de la cellule (R17) ; étiquette : pastille de marque 18 px + « Saisie auto » 11 px, à droite et en dessous</td>
+<td>422, 302</td>
+<td>flèche 18 px ; étiquette 112 × 26</td>
+<td>100 %</td>
+<td>curseur avec étiquette ; pastille de marque à la place du prénom</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Textes exacts</strong> : Commandes · novembre · Commande · Client · Montant · Statut · #2318 · L. Martin · 84,50 € · #2319 · A. Roux · 212,00 € · #2320 · S. Petit · 46,90 € · Saisie · #2321 · C. Lefèvre · 129,00 € · Saisie auto</p>
+<p><strong>Ce qui est nouveau</strong> : aucune illustration de la Section 1 ne montre un tableur ni un curseur d'agent qui travaille seul. Proche par l'esprit de E1 (agents qui travaillent sur un onglet) : ici un seul curseur, une seule tâche répétitive, et la répétition se lit dans les lignes.</p>
+<p><strong>Test des 3 secondes</strong> : « En regardant seulement l'image, on comprend que le tableau se remplit tout seul, ligne après ligne, sans que personne tape. »</p></div>
+  </section>
+
+  <!-- Comparer -->
+  <section class="panel" role="tabpanel" id="p-cmp" aria-labelledby="t-cmp" hidden>
+    <div class="doc tbl">
+      <table class="cmp">
+        <thead><tr><th></th><th>A · La semaine libérée</th><th>B · La règle écrite une fois</th><th>C · Le tableur qui se remplit seul</th></tr></thead>
+        <tbody>
+          <tr><td>Objet central</td><td>Semaine d'agenda sur socle</td><td>Carte de règle</td><td>Onglet de tableur</td></tr>
+          <tr><td>Moment-preuve</td><td>Juste après : la semaine libérée</td><td>Juste avant, et ses effets</td><td>Pendant : la ligne se remplit</td></tr>
+          <tr><td>Contraste</td><td>12 corvées grises → 1 bloc net</td><td>Écrit une fois → fait chaque lundi</td><td>Rempli au-dessus, vide en dessous, personne au clavier</td></tr>
+          <tr><td>Mécanique</td><td>Calme ↔ bruit</td><td>Cascade de résultats</td><td>Action en cours</td></tr>
+          <tr><td>Famille</td><td>Transformer</td><td>Montrer le résultat</td><td>Agir</td></tr>
+          <tr><td>Seul accent</td><td>Filet bleu du bloc</td><td>Interrupteur bleu « Actif »</td><td>Curseur de l'agent</td></tr>
+          <tr><td>Dit « ce qui compte »</td><td>Oui</td><td>Non</td><td>Non</td></tr>
+          <tr><td>Références</td><td>bgef4759a8, bg9b396b2d, bg72cab160</td><td>bgfd2acfd5, bg1820874f, be60bc9f4b</td><td>bg0f28cfe7, bg4d8cd962, bgee5767ea</td></tr>
+          <tr><td>Réserve</td><td>Agenda déjà vu dans d'autres projets (E6)</td><td>Montre surtout « automatisé »</td><td>Proche de E1 (agents sur un onglet)</td></tr>
+          <tr class="reco"><td>Note</td><td><b>20 / 22 · recommandée</b></td><td>20 / 22</td><td>19 / 22</td></tr>
+        </tbody>
+      </table>
+      <p>A et B ont la même note. A est recommandée parce que c'est la seule qui montre les deux moitiés de la phrase : les corvées s'effacent, et le temps va à ce qui compte. Si l'agenda paraît trop vu, B la remplace.</p>
+    </div>
+  </section>
+
+  <details>
+    <summary>Brief complet (bénéfice, 7 idées notées, 3 fiches, contrôle, règles qui ont gêné)</summary>
+    <div class="doc tbl"><h1>Brief d'illustration : Gagnez du temps au quotidien</h1>
+<p><strong>Copie</strong> : Gagnez du temps au quotidien · Automatisez les tâches répétitives et concentrez-vous sur ce qui compte vraiment pour votre activité.
+<strong>Format</strong> : bento 569 × 597 (par défaut, pas d'emplacements.md) · <strong>Fond</strong> : sable #F5F3F0
+<strong>Références</strong> : uniquement les images <code>project</code> de la banque (53 regardées en planches, 12 ouvertes en grand). Les dossiers <code>sorties/</code> n'ont pas été lus.</p>
+<p>Le lecteur se projette : sa journée sans les petites corvées qui reviennent tous les jours (relancer les factures, recopier les commandes, renvoyer les mêmes emails).
+Ce que ça lui rapporte : du temps libre dans sa semaine, pour ses clients et ses projets.</p>
+<h2>1. Du bénéfice au concept</h2>
+<ol>
+<li><strong>Changement</strong> : avant, chaque jour, il refait les mêmes tâches à la main (recopier les commandes dans le tableur, relancer les factures, envoyer les confirmations). Elles grignotent toutes ses journées. Après, elles se font seules et ses journées gardent de la place pour ce qui compte (un rendez-vous client, un projet).</li>
+<li><strong>Piège du mot-clé (interdit)</strong> : une horloge, un chronomètre (6018-264 en a déjà un), un sablier, un éclair, un engrenage, une liste de tâches toutes cochées, un compteur « 6 h gagnées ».</li>
+<li><strong>Moments-preuve possibles</strong> :</li>
+<li>juste avant : le client décrit la tâche une seule fois (« chaque lundi, 9 h ») ;</li>
+<li>pendant : la tâche se fait pendant que personne ne touche à rien (le tableur qui se remplit seul) ;</li>
+<li>juste après : sa semaine, où les corvées ne prennent plus de place et où le rendez-vous important est net.</li>
+<li><strong>Contrastes</strong> : beaucoup de petites tâches grises répétées → un seul bloc qui compte ; écrit une fois → fait chaque semaine ; vide → rempli sans personne.</li>
+<li><strong>Mécaniques</strong> : calme ↔ bruit (Transformer), la cascade de résultats (Montrer le résultat), l'action en cours (Agir).</li>
+<li><strong>Phrase-concept (recommandée)</strong> : <em>Objet central</em> : une semaine d'agenda. <em>On voit</em> : les mêmes tâches répétées chaque jour, passées en fantômes pointillés, et un seul bloc net « Rendez-vous client » sorti vers l'avant. <em>Le contraste</em> : douze petites corvées grises → un bloc qui compte. <em>Ça prouve</em> : les tâches du quotidien ne mangent plus la semaine, le temps va à ce qui compte.</li>
+</ol>
+<h2>2. Les idées cherchées</h2>
+<p>Grille sur 22 (✱ = critère éliminatoire). Colonnes : 1 bénéfice ✱ · 2 piège ✱ · 3 contraste ✱ · 4 lisible 3 s ✱ · 5 objet central ✱ · 6 spécifique · 7 sobriété · 8 même main · 9 interdits ✱ · 10 différente · 11 faisable.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Phrase-concept</th>
+<th>Mécanique (famille)</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+<th>11</th>
+<th>/22</th>
+<th>Pourquoi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>La semaine libérée</strong> : semaine d'agenda, les tâches répétées chaque jour en fantômes, un seul bloc net « Rendez-vous client » sorti vers l'avant</td>
+<td>Calme ↔ bruit (Transformer)</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td><strong>20</strong></td>
+<td>Dit les deux moitiés de la phrase (les corvées s'effacent, il reste ce qui compte). Réserve : l'agenda a déjà servi dans d'autres projets (E6)</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>La règle écrite une fois</strong> : une carte « Chaque lundi, 9 h · Relancer les factures impayées », et sous elle les lundis déjà faits qui s'empilent et s'estompent</td>
+<td>Cascade de résultats (Montrer le résultat)</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td><strong>20</strong></td>
+<td>Très sobre et neuve. On lit « automatisé » avant « temps gagné » (critère 1), et il faut lire « Chaque lundi » pour tout comprendre (critère 4)</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Le tableur qui se remplit seul</strong> : un onglet « Commandes · novembre », les lignes du haut déjà remplies, la ligne en cours remplie par la pastille de marque, personne au clavier</td>
+<td>Action en cours (Agir)</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td><strong>19</strong></td>
+<td>Le geste « ça se fait sans moi » se voit tout de suite. Réserves : proche de E1 (agents sur un onglet), « ce qui compte » absent</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Le tri du matin</strong> : demandes en vrac en haut, pastille de marque au milieu, en bas les répétitives cochées en gris et une seule carte « À vous »</td>
+<td>Tri (Transformer)</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td><strong>16</strong></td>
+<td>Trop proche de 6002-360 (liste triée + ligne sortie) : risque de piège A. Trop d'éléments pour un bénéfice « rapide » (R4)</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Un clic « Automatiser »</strong> sur la carte « Recopier les commandes », ses quatre répétitions (lun., mar., mer., jeu.) en fantômes derrière</td>
+<td>Compression + clic décisif (Agir)</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td><strong>20</strong> → écartée</td>
+<td>C'est la mécanique de l'exemple du skill (« ne pas reprendre son idée ailleurs ») et elle double l'idée 1 (des fantômes répétés derrière un élément net)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Un chronomètre ou une horloge « temps gagné »</td>
+<td>Symbole</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td><strong>10</strong> ✱</td>
+<td>Piège du mot-clé, et 6018-264 a déjà un chrono</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Une pilule « 6 h 40 rendues cette semaine » sur une courbe</td>
+<td>Symbole typographique</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td><strong>11</strong> ✱</td>
+<td>Tag de récap (R11), chiffre inventé, pilule sombre flottante (R16)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix</strong> : n°1, n°2, n°3 (trois familles, trois objets : une semaine, une carte de règle, un tableur).
+<strong>Recommandée</strong> : n°1, parce que c'est la seule où l'on voit en un regard à la fois les corvées qui s'effacent et le temps qui va à ce qui compte.</p>
+<h2>3. Plan des 3 variantes</h2>
+<table>
+<thead>
+<tr>
+<th>Variante</th>
+<th>Moment-preuve</th>
+<th>Contraste</th>
+<th>Mécanique</th>
+<th>Famille</th>
+<th>Objet central</th>
+<th>Accent</th>
+<th>Curseur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · La semaine libérée</td>
+<td>juste après</td>
+<td>12 corvées grises → 1 bloc net</td>
+<td>calme ↔ bruit</td>
+<td>Transformer</td>
+<td>semaine d'agenda sur socle</td>
+<td>filet bleu du bloc « Rendez-vous client »</td>
+<td>non</td>
+</tr>
+<tr>
+<td>B · La règle écrite une fois</td>
+<td>juste avant + ses effets</td>
+<td>écrit une fois → fait chaque lundi</td>
+<td>cascade de résultats</td>
+<td>Montrer le résultat</td>
+<td>carte de règle</td>
+<td>interrupteur bleu « Actif »</td>
+<td>non</td>
+</tr>
+<tr>
+<td>C · Le tableur qui se remplit seul</td>
+<td>pendant</td>
+<td>rempli ↔ vide, sans personne</td>
+<td>action en cours</td>
+<td>Agir</td>
+<td>onglet de tableur</td>
+<td>curseur de l'agent (pastille de marque)</td>
+<td>oui, l'agent</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Variante A · La semaine libérée</h2>
+<p><strong>Phrase-concept</strong> : <em>Objet central</em> : une semaine d'agenda (lundi → vendredi) posée sur un socle. <em>On voit</em> : à la même hauteur chaque jour, les mêmes barres « Saisir les commandes » et « Relancer les factures », passées en fantômes pointillés ; un seul bloc blanc épais « Rendez-vous client » sorti vers l'avant, jeudi. <em>Le contraste</em> : douze petites corvées grises → un bloc net. <em>Ça prouve</em> : les tâches répétitives ne prennent plus de place dans la semaine ; le temps va à ce qui compte.</p>
+<p><strong>Références de la banque</strong></p>
+<table>
+<thead>
+<tr>
+<th>id (case)</th>
+<th>Ce qu'on reprend</th>
+<th>Ce qu'on laisse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bgef4759a8 (2 cases du bas, agenda)</td>
+<td>La vue semaine en colonnes avec des événements en barres, le haut coupé et fondu, une barre « en cours » en hachures/pointillés (« Meet with Oguz »), la carte qui déborde de la grille par-dessus les colonnes</td>
+<td>Le fond sombre et violet, la liste de tâches à cocher, le panneau de réglages (Estimate, Deadline), l'éclair</td>
+</tr>
+<tr>
+<td>bg9b396b2d (case « Cashback »)</td>
+<td>Un seul élément net au centre, ses voisins identiques au-dessus et en dessous, plus pâles, avec des tirets qui prolongent leurs bords : la répétition estompée autour du seul qui compte</td>
+<td>Le halo bleu, le fond sombre, le texte en gros</td>
+</tr>
+<tr>
+<td>bg72cab160 (case « Cron job monitoring »)</td>
+<td>La ligne du milieu plus grande et décalée vers l'avant, les deux autres plus petites et pâles, coupées par le bord droit</td>
+<td>Le fond sombre, l'icône verte de pouls</td>
+</tr>
+</tbody>
+</table>
+<p>Si l'agenda vous semble déjà trop vu (E6), c'est la variante à remplacer par B.</p>
+<p><strong>Composition</strong> : point focal (62 %, 64 %) sur le bloc « Rendez-vous client ». Le bas du socle descend en fondu vers le sable sur 80 px. Le bloc sorti flotte entier, ombre plus forte. Les colonnes ne sont pas coupées ; le haut de la carte agenda est net. Trois plans : socle (beige), agenda (blanc), bloc sorti (blanc, plus haut, plus ombré). Un seul accent : le filet bleu #3745F1 du bloc.</p>
+<p><strong>Fiche de construction</strong> (du fond vers l'avant)</p>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Élément</th>
+<th>Contenu exact</th>
+<th>Position (x, y)</th>
+<th>Taille</th>
+<th>Opacité / fondu</th>
+<th>Matériau de la DA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Fond</td>
+<td>—</td>
+<td>0, 0</td>
+<td>569 × 597</td>
+<td>100 %</td>
+<td>sable #F5F3F0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Socle / cuvette</td>
+<td>—</td>
+<td>36, 74</td>
+<td>497 × 440, rayon 22</td>
+<td>bas en fondu vers le sable sur les 80 derniers px</td>
+<td>cadre double beige #EDE8E2, biseau (6002-360)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Carte agenda</td>
+<td>—</td>
+<td>52, 90</td>
+<td>465 × 400, rayon 14</td>
+<td>100 %</td>
+<td>carte blanche épaisse, ombre douce en couches</td>
+</tr>
+<tr>
+<td>2</td>
+<td>En-tête des jours</td>
+<td>« Lun. 17 », « Mar. 18 », « Mer. 19 », « Jeu. 20 », « Ven. 21 » : chiffre 16 px Inter semi-gras noir #1D1B19, jour 10 px gris #8C857D au-dessus</td>
+<td>colonnes de 89 px à partir de x 64, y 108</td>
+<td>—</td>
+<td>100 %</td>
+<td>texte réel court (R13 : jours en grand)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Filets de colonnes</td>
+<td>—</td>
+<td>entre chaque colonne, de y 150 à y 474</td>
+<td>1 px</td>
+<td>100 %</td>
+<td>#EFEBE7</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Barres fantômes, rang 1</td>
+<td>« Saisir les commandes » sur lun. et mar. ; lignes squelette sur mer., jeu., ven.</td>
+<td>dans chaque colonne, y 162</td>
+<td>79 × 40, rayon 8</td>
+<td>55 % ; contour pointillé 1 px #D9D3CB, pas de fond ; texte 10 px #A9A29A</td>
+<td>lignes squelette</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Barres fantômes, rang 2</td>
+<td>« Relancer les factures » sur lun. et mar. ; squelette ensuite</td>
+<td>y 214</td>
+<td>79 × 40</td>
+<td>55 %, même style</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Barres fantômes, rang 3</td>
+<td>squelette seule, sur lun., mer., ven.</td>
+<td>y 266</td>
+<td>79 × 40</td>
+<td>40 %</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Petite coche dans chaque barre fantôme</td>
+<td>coche fine</td>
+<td>coin haut-droit de chaque barre</td>
+<td>pastille 12 px</td>
+<td>gris #CFC8C0 (pas de bleu, pour garder un seul accent)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Emplacement vide du rendez-vous dans la grille</td>
+<td>rectangle pointillé, sans texte</td>
+<td>colonne jeudi, x 332, y 330</td>
+<td>79 × 110</td>
+<td>40 %</td>
+<td>pointillé #D9D3CB</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bloc sorti « Rendez-vous client »</td>
+<td>ligne forte « Rendez-vous client » 15 px semi-gras ; ligne grise « Jeu. 14 h – 16 h » 11 px ; 2 photos d'avatars rondes 22 px en bas à gauche</td>
+<td>300, 318 (déborde sur la colonne vendredi)</td>
+<td>196 × 128, rayon 14</td>
+<td>100 %, ombre plus forte que l'agenda</td>
+<td>carte blanche épaisse, filet vertical bleu #3745F1 de 3 px à gauche (seul accent)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Fine liaison entre l'emplacement et le bloc</td>
+<td>—</td>
+<td>du coin de l'emplacement pointillé au bloc</td>
+<td>1 px</td>
+<td>40 %</td>
+<td>aucune flèche (R15) ; on peut la supprimer si le décalage se lit seul</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Textes exacts</strong> : Lun. 17 · Mar. 18 · Mer. 19 · Jeu. 20 · Ven. 21 · Saisir les commandes · Relancer les factures · Rendez-vous client · Jeu. 14 h – 16 h</p>
+<p><strong>Ce qui est nouveau</strong> : la plus proche est 6002-360 (liste + ligne sortie + socle). Ici, ce n'est pas une liste mais une semaine ; la répétition se lit en largeur (le même geste chaque jour) ; ce qui sort n'est pas un ticket mais du temps rendu. Pas de chrono, contrairement à 6018-264.</p>
+<p><strong>Test des 3 secondes</strong> : « En regardant seulement l'image, on comprend que les tâches qui revenaient tous les jours ne prennent plus de place, et qu'il reste du temps pour le rendez-vous qui compte. »</p>
+<h2>5. Variante B · La règle écrite une fois</h2>
+<p><strong>Phrase-concept</strong> : <em>Objet central</em> : une carte de règle « Chaque lundi, 9 h · Relancer les factures impayées », avec un interrupteur « Actif ». <em>On voit</em> : sous elle, reliée par un seul câble court, une pile d'exécutions passées (« Lundi 17 nov. », « Lundi 10 nov. », « Lundi 3 nov. »…), chacune cochée, de plus en plus petite et pâle vers le bas. <em>Le contraste</em> : écrit une fois → fait tous les lundis sans vous. <em>Ça prouve</em> : on décrit la corvée une fois, elle ne revient plus jamais sur votre bureau.</p>
+<p><strong>Références de la banque</strong></p>
+<table>
+<thead>
+<tr>
+<th>id (case)</th>
+<th>Ce qu'on reprend</th>
+<th>Ce qu'on laisse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bgfd2acfd5 (case « Robust alerting »)</td>
+<td>La condition écrite comme un objet : une puce en police mono sur fond chaud (« If "Monday, 9 AM" ») posée dans une carte blanche très plate, et le petit trait qui y entre</td>
+<td>L'anglais, le orange, la coche orange ; la carte quasi vide (chez nous elle porte la tâche)</td>
+</tr>
+<tr>
+<td>bg1820874f (case « Workflow Runs »)</td>
+<td>La dernière exécution nette avec sa coche (« Run #6,700,490 »), la précédente juste en dessous, décalée, plus pâle : l'historique qui s'estompe</td>
+<td>Le fond sombre, les grands chiffres, les crédits</td>
+</tr>
+<tr>
+<td>be60bc9f4b (case « Automated Follow-Ups »)</td>
+<td>Le haut de la carte en pilule avec l'interrupteur « On », la colonne de lignes avec coche à droite, la clarté claire et nette</td>
+<td>Les jours numérotés « Day 1 / 3 / 7 » (ici une seule tâche répétée), le graphique « More replies », l'avion bleu, le fond pastel</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong> : lecture verticale (format carré, R7). Point focal (50 %, 30 %) sur la carte de règle. Les exécutions descendent en fondu vers le sable, la dernière coupée par le bas de l'illustration. Tout est centré sur un axe vertical. Trois plans : la règle (nette, ombre la plus forte), la première exécution (nette mais plus petite), les suivantes (de plus en plus pâles). Un seul accent : l'interrupteur bleu.</p>
+<p><strong>Fiche de construction</strong> (du fond vers l'avant)</p>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Élément</th>
+<th>Contenu exact</th>
+<th>Position (x, y)</th>
+<th>Taille</th>
+<th>Opacité / fondu</th>
+<th>Matériau de la DA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Fond</td>
+<td>—</td>
+<td>0, 0</td>
+<td>569 × 597</td>
+<td>100 %</td>
+<td>sable #F5F3F0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Lignes fines sous la carte (option R23)</td>
+<td>8 lignes de 1 px en éventail, sans texte</td>
+<td>partent du bas de la carte de règle vers le bas</td>
+<td>—</td>
+<td>25 %</td>
+<td>lignes fines #D9D3CB</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Exécution 4</td>
+<td>squelette seule + pastille coche</td>
+<td>centrée, y 520</td>
+<td>300 × 46</td>
+<td>25 %, coupée par le bas</td>
+<td>carte blanche, ombre très légère</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Exécution 3</td>
+<td>« Lundi 3 nov. » 12 px gris ; squelette à droite ; coche</td>
+<td>centrée, y 462</td>
+<td>336 × 50</td>
+<td>45 %</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Exécution 2</td>
+<td>« Lundi 10 nov. » 12 px ; ligne grise « 9 h 00 » ; coche</td>
+<td>centrée, y 400</td>
+<td>372 × 54</td>
+<td>70 %</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Exécution 1 (la dernière)</td>
+<td>ligne forte « Lundi 17 nov. · 9 h 00 » 13 px ; ligne grise « 6 relances envoyées » 11 px ; pastille coche gris foncé #3A3633 à droite</td>
+<td>centrée, y 332</td>
+<td>408 × 58, rayon 12</td>
+<td>100 %</td>
+<td>carte blanche épaisse</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Câble</td>
+<td>—</td>
+<td>du bas de la carte de règle (y 288) au haut de l'exécution 1 (y 332)</td>
+<td>1 px + reflet blanc, rond de 5 px au bout</td>
+<td>100 %</td>
+<td>câble DA, pas de flèche (R15)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Carte de règle</td>
+<td>puce mono « Chaque lundi, 9 h » (DM Mono 12 px, fond sable #EFEBE7, rayon 6) ; titre « Relancer les factures impayées » 15 px semi-gras ; en bas, deux tuiles d'outils 26 px : Gmail et Google Sheets</td>
+<td>centrée, x 72, y 112</td>
+<td>425 × 176, rayon 16</td>
+<td>100 %, ombre la plus forte</td>
+<td>carte blanche épaisse posée sur un cadre double beige #EDE8E2 de 8 px</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Interrupteur</td>
+<td>« Actif » 11 px gris + interrupteur bleu #3745F1 allumé</td>
+<td>coin haut-droit de la carte de règle</td>
+<td>34 × 20</td>
+<td>100 %</td>
+<td>seul accent</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Textes exacts</strong> : Chaque lundi, 9 h · Relancer les factures impayées · Actif · Lundi 17 nov. · 9 h 00 · 6 relances envoyées · Lundi 10 nov. · Lundi 3 nov.
+(« 6 relances » est un exemple de contenu, pas une preuve de résultat ; on peut le remplacer par une squelette si on préfère.)</p>
+<p><strong>Ce qui est nouveau</strong> : aucune illustration de la Section 1 ne montre une consigne et ses répétitions. La plus proche par la forme est 6018-218 (cascade décalée de messages) : ici la cascade descend sous un objet qui la produit, et c'est le temps (les lundis) qui s'empile, pas des canaux.</p>
+<p><strong>Test des 3 secondes</strong> : « En regardant seulement l'image, on comprend qu'on a écrit la tâche une fois et qu'elle s'est faite toute seule chaque lundi depuis. »</p>
+<h2>6. Variante C · Le tableur qui se remplit seul</h2>
+<p><strong>Phrase-concept</strong> : <em>Objet central</em> : un onglet de navigateur ouvert sur un tableur « Commandes · novembre ». <em>On voit</em> : les lignes du haut remplies, la ligne en cours en train d'être remplie par un curseur portant la pastille de marque, les lignes du bas encore vides ; aucun curseur humain. <em>Le contraste</em> : rempli au-dessus, vide en dessous, et personne au clavier. <em>Ça prouve</em> : la saisie répétitive se fait pendant que vous êtes ailleurs.</p>
+<p><strong>Références de la banque</strong></p>
+<table>
+<thead>
+<tr>
+<th>id (case)</th>
+<th>Ce qu'on reprend</th>
+<th>Ce qu'on laisse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bg0f28cfe7 (case « Multi-users »)</td>
+<td>Un tableau simple à colonnes avec un curseur posé dans une cellule, l'étiquette du curseur qui dépasse sur la cellule voisine</td>
+<td>Le fond sombre, les deux curseurs rouge et bleu « User 1 / User 2 » (ici un seul, l'agent)</td>
+</tr>
+<tr>
+<td>bg4d8cd962 (case « Payroll »)</td>
+<td>Le tableau aux lignes identiques avec un statut à droite (« Processing » / « Completed »), et la notification « Payroll Success » qui déborde en haut à gauche du tableau</td>
+<td>Le fond sombre, les pilules jaune et verte, les avatars ; la notification (ici pas de tag de récap, R11)</td>
+</tr>
+<tr>
+<td>bgee5767ea (case « Upload monthly payroll »)</td>
+<td>Le tableur posé comme une tuile (logo Excel), et une fiche blanche nette aux lignes « libellé + squelette » sur fond clair</td>
+<td>La flèche (R15), le portrait, la mise en page à deux objets</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Composition</strong> : point focal (58 %, 52 %) sur la cellule en cours. L'onglet de navigateur est coupé par le bord droit (il paraît plus grand que la carte). Le bas du tableau descend en fondu. Plans : onglet (blanc), ligne en cours légèrement surélevée (blanche, ombre), curseur de l'agent devant. Un seul accent : le curseur avec la pastille de marque (bleu).</p>
+<p><strong>Fiche de construction</strong> (du fond vers l'avant)</p>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Élément</th>
+<th>Contenu exact</th>
+<th>Position (x, y)</th>
+<th>Taille</th>
+<th>Opacité / fondu</th>
+<th>Matériau de la DA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Fond</td>
+<td>—</td>
+<td>0, 0</td>
+<td>569 × 597</td>
+<td>100 %</td>
+<td>sable #F5F3F0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Onglet de navigateur</td>
+<td>barre d'onglet : 3 pastilles grises, un onglet « Commandes · novembre » avec tuile Google Sheets 14 px</td>
+<td>48, 70</td>
+<td>560 × 470 (coupé à droite à x 569), rayon 14</td>
+<td>bas en fondu vers le sable sur 90 px</td>
+<td>carte blanche épaisse, fond d'appli simplifié (R2 : pas de menus, pas de barre d'outils)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>En-têtes de colonnes</td>
+<td>« Commande » · « Client » · « Montant » · « Statut » 10 px gris #8C857D</td>
+<td>y 132</td>
+<td>—</td>
+<td>100 %</td>
+<td>texte réel court</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Lignes faites (×3)</td>
+<td>« #2318 · L. Martin · 84,50 € · Saisie » ; « #2319 · A. Roux · 212,00 € · Saisie » ; « #2320 · S. Petit · 46,90 € · Saisie » ; 11 px, statut en gris avec petite coche</td>
+<td>y 160, 196, 232</td>
+<td>hauteur 36 chacune</td>
+<td>60 % (le fait est en retrait)</td>
+<td>lignes de tableau, filets #EFEBE7</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Ligne en cours</td>
+<td>« #2321 » · « C. Lefèvre » · « 129,00 € » (cellule en cours, le texte s'arrête au curseur texte) · « Statut » vide</td>
+<td>40 → 569, y 266</td>
+<td>hauteur 44, rayon 10</td>
+<td>100 %, légèrement surélevée (ombre douce), déborde de 8 px à gauche de l'onglet (O14)</td>
+<td>ligne sortie de la DA (6002-4968)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Cellule en cours</td>
+<td>cadre de sélection 1,5 px #3745F1 autour de « 129,00 € »</td>
+<td>x 330, y 270</td>
+<td>96 × 36</td>
+<td>100 %</td>
+<td>poignées de sélection sans poignées (simple contour)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Lignes vides (×4)</td>
+<td>squelettes très pâles</td>
+<td>y 322, 358, 394, 430</td>
+<td>hauteur 36</td>
+<td>35 % → 10 % (fondu)</td>
+<td>lignes squelette</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Curseur de l'agent</td>
+<td>flèche noire posée sur le coin bas-droit de la cellule (R17) ; étiquette : pastille de marque 18 px + « Saisie auto » 11 px, à droite et en dessous</td>
+<td>422, 302</td>
+<td>flèche 18 px ; étiquette 112 × 26</td>
+<td>100 %</td>
+<td>curseur avec étiquette ; pastille de marque à la place du prénom</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Textes exacts</strong> : Commandes · novembre · Commande · Client · Montant · Statut · #2318 · L. Martin · 84,50 € · #2319 · A. Roux · 212,00 € · #2320 · S. Petit · 46,90 € · Saisie · #2321 · C. Lefèvre · 129,00 € · Saisie auto</p>
+<p><strong>Ce qui est nouveau</strong> : aucune illustration de la Section 1 ne montre un tableur ni un curseur d'agent qui travaille seul. Proche par l'esprit de E1 (agents qui travaillent sur un onglet) : ici un seul curseur, une seule tâche répétitive, et la répétition se lit dans les lignes.</p>
+<p><strong>Test des 3 secondes</strong> : « En regardant seulement l'image, on comprend que le tableau se remplit tout seul, ligne après ligne, sans que personne tape. »</p>
+<h2>7. Contrôle</h2>
+<table>
+<thead>
+<tr>
+<th>Point</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ni la phrase, ni l'image du mot-clé (pas d'horloge)</td>
+<td>oui</td>
+<td>oui</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Le contraste se voit sans lire</td>
+<td>oui (gris répétés / un bloc net)</td>
+<td>oui (une carte / une pile qui s'estompe)</td>
+<td>oui (rempli / vide)</td>
+</tr>
+<tr>
+<td>Objet central riche, une seule chose allumée</td>
+<td>semaine, filet bleu</td>
+<td>carte de règle, interrupteur bleu</td>
+<td>tableur, curseur de l'agent</td>
+</tr>
+<tr>
+<td>Aucun chiffre de résultat, logo client ou preuve inventés</td>
+<td>oui</td>
+<td>« 6 relances » = exemple de contenu, remplaçable</td>
+<td>montants d'exemple, pas de logo client</td>
+</tr>
+<tr>
+<td>Pas une illustration de la Section 1 avec d'autres textes</td>
+<td>oui</td>
+<td>oui</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Interdits DA (halo, étoile, flèche, sombre, tag récap)</td>
+<td>aucun</td>
+<td>aucun</td>
+<td>aucun</td>
+</tr>
+<tr>
+<td>L'illustrateur n'a rien à inventer</td>
+<td>positions, tailles, textes donnés</td>
+<td>idem</td>
+<td>idem</td>
+</tr>
+</tbody>
+</table>
+<h2>8. Règles qui ont gêné</h2>
+<ul>
+<li><strong>R4, contre-exception « gagner du temps → on n'en met pas plusieurs »</strong> : elle pousserait à n'avoir qu'un objet. Or ici le problème, c'est justement le <em>nombre</em> de tâches répétées. A et B montrent donc la répétition, mais en fantômes et en fondu (ce que R4 autorise pour l'arrière-plan). Si Louis lit la contre-exception de façon stricte, A et B tombent ; C reste.</li>
+<li><strong>E6 « un calendrier n'est pas toujours la meilleure idée »</strong> : A est un agenda. Je le recommande quand même, parce que la semaine est le seul objet qui montre en un regard « tous les jours » et « ce qui compte ». Remplaçant direct : B.</li>
+</ul></div>
+  </details>
+</div>
+
+<div class="lb" id="lb" hidden><span id="lb-id"></span><img id="lb-img" alt=""></div>
+
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function show(id){tabs.forEach(t=>{const on=t.id===id;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on});}
+tabs.forEach(t=>t.addEventListener('click',()=>show(t.id)));
+const lb=document.getElementById('lb'),li=document.getElementById('lb-img'),lid=document.getElementById('lb-id');
+document.querySelectorAll('.ref button[data-full]').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;li.alt=b.dataset.id;lid.textContent=b.dataset.id+' · image entière · cliquer pour fermer';lb.hidden=false}));
+lb.addEventListener('click',()=>{lb.hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
+</script>

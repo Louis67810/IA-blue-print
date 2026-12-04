@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 398" width="568" height="398"><defs><clipPath id="c"><rect width="568" height="398"/></clipPath></defs><rect width="568" height="398" fill="#EFEBE7"/><g clip-path="url(#c)">
+<g opacity="1"><rect x="56" y="43" width="540" height="400" rx="18" fill="#000" opacity=".05"/><rect x="56" y="40" width="540" height="400" rx="18" fill="#fff" stroke="#D9D3CB"/></g>
+<text x="80" y="76" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B17" text-anchor="start" opacity="1">Mardi 14 octobre · 18:30</text>
+<line x1="56" y1="96" x2="596" y2="96" stroke="#D9D3CB" stroke-width="1.2" opacity="1"/>
+<circle cx="88" cy="126" r="6" fill="#fff" stroke="#8C857D" opacity="1"/>
+<text x="100" y="131" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#8C857D" text-anchor="start" opacity="1">Ce soir</text>
+<rect x="80" y="150" width="182" height="96" rx="12" fill="#FAF9F7" stroke="#CFC7BD" stroke-width="1" opacity="1" stroke-dasharray="5 4"/>
+<text x="171" y="203" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#8C857D" text-anchor="middle" opacity="1">Rien à finir</text>
+<rect x="286" y="114" width="118" height="24" rx="12" fill="#D6E0F5" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="300" cy="126" r="5" fill="#3745F1" stroke="none" opacity="1"/>
+<text x="311" y="131" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3745F1" text-anchor="start" opacity="1">Prêt à relire</text>
+<g opacity="1"><rect x="286" y="153" width="262" height="100" rx="12" fill="#000" opacity=".05"/><rect x="286" y="150" width="262" height="100" rx="12" fill="#fff" stroke="#D9D3CB"/></g>
+<text x="302" y="178" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B17" text-anchor="start" opacity="1">Devis · Cuisine Bernard</text>
+<text x="302" y="198" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#8C857D" text-anchor="start" opacity="1">2 480,00 € · 6 postes</text>
+<circle cx="318" cy="226" r="10" fill="#F6DCC4" stroke="none" opacity="1"/>
+<rect x="338" y="222" width="90" height="8" rx="4.0" fill="#E4DFD9" opacity="1"/>
+<g opacity="1"><rect x="286" y="265" width="262" height="84" rx="12" fill="#000" opacity=".05"/><rect x="286" y="262" width="262" height="84" rx="12" fill="#fff" stroke="#D9D3CB"/></g>
+<text x="302" y="290" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B17" text-anchor="start" opacity="1">Saisies d’octobre</text>
+<text x="302" y="310" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#8C857D" text-anchor="start" opacity="1">14 tickets</text>
+<g opacity="1"><rect x="286" y="361" width="262" height="84" rx="12" fill="#000" opacity=".05"/><rect x="286" y="358" width="262" height="84" rx="12" fill="#fff" stroke="#D9D3CB"/></g>
+<text x="302" y="386" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B17" text-anchor="start" opacity="1">Factures fournisseurs</text>
+<text x="302" y="406" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#8C857D" text-anchor="start" opacity="1">Rangées dans Octobre</text>
+<rect x="280" y="144" width="274" height="112" rx="16" fill="none" stroke="#3745F1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<defs><linearGradient id="fd360" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFEBE7" stop-opacity="0"/><stop offset="1" stop-color="#EFEBE7" stop-opacity="1"/></linearGradient></defs><rect x="0" y="360" width="568" height="38" fill="url(#fd360)"/>
+</g></svg>

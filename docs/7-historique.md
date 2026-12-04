@@ -1,0 +1,26 @@
+# Historique des décisions
+
+Pour savoir pourquoi les choses sont ainsi, et ne pas refaire une erreur déjà refusée. Dates de 2026.
+
+| Date | Décision | Raison |
+|---|---|---|
+| 20/10 | Visuels LinkedIn produits dans Figma, plus en HTML | cloner les vrais composants donne le vrai style |
+| 06/11 | Moteur d'illustration HTML (`illustration-systeme`) | séparer ce qui fait la qualité et le style |
+| 10/11 | `posts-x`, d'après 14 posts mesurés | comprendre ce qui dépasse la moyenne d'un auteur |
+| 14/11 | Textes, puis structure, puis illustrations ; plusieurs agents au lieu d'un seul | un agent unique donnait des pages plates |
+| 14/11 | Refus des illustrations faites en clonant des pièces existantes | c'étaient des copies modifiées, pas des idées nouvelles |
+| 14/11 | Illustrer le bénéfice, pas la fonction | les premiers briefs étaient trop « interface » |
+| 15/11 | Banque de composants Figma et `illustrateur` | donner les matériaux du style sans donner les compositions |
+| 16/11 | `mise-en-page` et ses quelque 55 structures avec pour et contre | varier les pages |
+| 16/11 | `rendu-iso`, dérivé d'Anatomy | montrer le métier d'un client sur son site |
+| 28/11 | Une conversation neuve par rôle | ne pas influencer un rôle avec le travail d'un autre |
+| 28/11 | Méthode « du bénéfice au concept » dans les briefs | les illustrations montraient encore des mots-clés |
+| 29/11 | Plus aucun objet symbolique ; une seule référence suivie de près ; penser à la largeur | résultats vagues ou tassés |
+| 30/11 | Outils de textures (tuiles, lumière) sans étirement | chaque agent les redessinait, mal |
+| 01/12 | 28 sections « bon pour ce projet », décrites par leur structure | partir des choix de Louis |
+| 02/12 | Étapes séparables | une section dont la copie existe n'a pas besoin de toute la chaîne |
+| 02/12 | `aiguilleur` réécrit sans protocole | la première version faisait passer toutes les demandes par les mêmes étapes |
+| 03/12 | Une fiche entrée / sortie / quand / pas quand par skill ; `illustrateur` accepte une image | choisir un skill par ce qu'il accepte et rend, pas par sa place dans une chaîne |
+| 03/12 | Bleu de marque `#3745F1` → `#4FB4F2`, relevé dans la banque Figma | modification de Louis |
+| 03/12 | Six illustrations Délesto dessinées depuis les briefs | premier essai complet avec les nouveaux composants |
+| 04/12 | Création de ce dépôt | qu'une autre IA puisse comprendre et améliorer l'ensemble |

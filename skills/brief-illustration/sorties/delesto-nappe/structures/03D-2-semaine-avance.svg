@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 398" width="568" height="398"><defs><clipPath id="c"><rect width="568" height="398"/></clipPath></defs><rect width="568" height="398" fill="#EFEBE7"/><g clip-path="url(#c)">
+<circle cx="70" cy="58" r="18" fill="#D9CFC4" stroke="none" opacity="1"/>
+<g opacity="1"><rect x="98" y="37" width="340" height="48" rx="14" fill="#000" opacity=".05"/><rect x="98" y="34" width="340" height="48" rx="14" fill="#fff" stroke="#D9D3CB"/></g>
+<text x="118" y="63" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B17" text-anchor="start" opacity="1">Absent jusqu’au 18 août</text>
+<line x1="70" y1="82" x2="70" y2="330" stroke="#D9D3CB" stroke-width="1.2" opacity="1"/>
+<circle cx="70" cy="128" r="11" fill="#fff" stroke="#D9D3CB" opacity="1"/>
+<path d="M64 128 l4 4 l8 -8" stroke="#3745F1" stroke-width="1.2" fill="none" opacity="1"/>
+<text x="96" y="133" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="1">Facture F-052 envoyée</text>
+<rect x="436" y="116" width="52" height="24" rx="12" fill="#F5F3F0" stroke="none" stroke-width="1" opacity="1"/>
+<text x="462" y="133" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#8C857D" text-anchor="middle" opacity="1">Lun.</text>
+<circle cx="70" cy="190" r="11" fill="#fff" stroke="#D9D3CB" opacity="1"/>
+<path d="M64 190 l4 4 l8 -8" stroke="#3745F1" stroke-width="1.2" fill="none" opacity="1"/>
+<text x="96" y="195" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="1">Rendez-vous Roux confirmé</text>
+<rect x="436" y="178" width="52" height="24" rx="12" fill="#F5F3F0" stroke="none" stroke-width="1" opacity="1"/>
+<text x="462" y="195" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#8C857D" text-anchor="middle" opacity="1">Mar.</text>
+<circle cx="70" cy="252" r="11" fill="#fff" stroke="#D9D3CB" opacity="1"/>
+<path d="M64 252 l4 4 l8 -8" stroke="#3745F1" stroke-width="1.2" fill="none" opacity="1"/>
+<text x="96" y="257" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="1">Tickets d’août saisis</text>
+<rect x="436" y="240" width="52" height="24" rx="12" fill="#F5F3F0" stroke="none" stroke-width="1" opacity="1"/>
+<text x="462" y="257" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#8C857D" text-anchor="middle" opacity="1">Mer.</text>
+<circle cx="70" cy="314" r="11" fill="#fff" stroke="#D9D3CB" opacity="0.4"/>
+<path d="M64 314 l4 4 l8 -8" stroke="#8C857D" stroke-width="1.2" fill="none" opacity="0.4"/>
+<text x="96" y="319" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#1F1B17" text-anchor="start" opacity="0.4">Commande Point P passée</text>
+<rect x="436" y="302" width="52" height="24" rx="12" fill="#F5F3F0" stroke="none" stroke-width="1" opacity="0.4"/>
+<text x="462" y="319" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#8C857D" text-anchor="middle" opacity="0.4">Jeu.</text>
+<rect x="50" y="108" width="452" height="170" rx="14" fill="none" stroke="#3745F1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<defs><linearGradient id="fd310" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFEBE7" stop-opacity="0"/><stop offset="1" stop-color="#EFEBE7" stop-opacity="1"/></linearGradient></defs><rect x="0" y="310" width="568" height="88" fill="url(#fd310)"/>
+</g></svg>
