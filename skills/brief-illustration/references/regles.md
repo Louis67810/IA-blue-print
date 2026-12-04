@@ -155,3 +155,35 @@ Louis : ces effets sont bons **dans une partie des illustrations**, jamais à ch
 
 ### Refusé par Louis
 - **O22, textures de fond** (trame de points, ondes, nid d'abeille) : NON. On s'en tient à la DA : fond sable uni. Les lignes fines sous l'objet (R23) ne sont pas une texture de fond.
+
+
+---
+
+## [NOUVEAU · série 5, 04/12/2026] Retours de Louis après les illustrations Délesto
+Louis a corrigé lui-même les six illustrations Délesto dans Figma, puis a dit ce qu'il voulait retenir. Ce sont des tendances avec leur nuance (R10) : chaque retour est écrit avec son **contre-exemple** dans `exemples.md` (E36 à E41). Pour le dessin, voir aussi `../illustrateur/SKILL.md` (« Retours de Louis du 04/12 »).
+
+### R24. Un document, pas un ticket de caisse
+Une facture, un devis, un reçu se montrent comme un **document** (feuille blanche épaisse, coin corné ou bas déchiré en petits triangles), jamais comme un **ticket de caisse** (bande étroite, bas dentelé fin, lignes de produits). Le ticket fait pauvre et bon marché : il enlève de la **valeur perçue** à ce qu'on vend.
+- On peut très bien représenter des factures. C'est la forme « rouleau de caisse » qui est refusée.
+- Quand une page est montrée, **garder le coin de la page** (coin corné) tel qu'il est dans la banque, plutôt que d'essayer de le recréer à la main. Le bas déchiré en triangles est la variante validée quand le document doit paraître « arraché », « sorti de la pile ».
+- Remplace la ligne « un ticket de caisse réaliste » des anciens briefs : un ticket n'est plus une option, même simplifié.
+
+### R25. Pas de case dans une case
+Si un cadre ne contient qu'un autre cadre, et ne le sépare d'aucun autre élément, **le cadre extérieur n'existe pas**. L'ombre, le rayon et le fond se posent sur le cadre intérieur, celui qui porte les vrais éléments.
+- Exemple de Louis : le client choisit son créneau. Une carte « Créneau » entourée d'une carte « Réservation » qui ne contient rien d'autre n'a aucun sens : une seule carte, avec l'ombre sur elle.
+- Un cadre extérieur n'est justifié que s'il **regroupe plusieurs choses** (ou sépare l'objet de son contexte). Dans le brief, chaque case dit ce qu'elle contient ; si la réponse est « une autre case », on fusionne.
+- Ne pas confondre avec les cartes **empilées** (R7) ou le cadre double de la banque (6110:754), qui sont des objets, pas des cases vides.
+
+### R26. Les liens passent dessous, ombres comprises (à écrire dans le brief)
+Les traits qui relient les objets sont **sous tout** : sous les cartes **et sous leurs ombres**. On ne doit jamais voir l'ombre d'une carte posée sur un trait. Le brief donne l'ordre des couches du fond vers l'avant : contexte flou, **liens**, puis objets (avec leurs ombres), puis curseurs et infobulles.
+
+### R27. Le bon téléphone au bon moment
+Louis a réuni dans Figma une banque de téléphones de tous types (écran verrouillé, application ouverte, notification, conversation, flou…). Le brief **choisit le type de téléphone qui correspond au contexte** : écran verrouillé pour une notification isolée, application ouverte pour une action, téléphone estompé pour un décor, etc., et nomme la pièce.
+- **Section « processus » avec plusieurs illustrations** : utiliser le téléphone **le plus réaliste** pour la première, puis **le même modèle** partout dans la section. Dans une même section, un seul style de téléphone (changer de téléphone d'une étape à l'autre se voit comme une erreur de cohérence).
+- Dans une page où le téléphone est un décor flou, un téléphone simple suffit.
+
+### R28. Lumière : permise dans un processus
+Pour les sections « processus » (étapes), on peut utiliser **le système des lumières** (barres de lumière de `illustration-systeme/motifs/TEXTURES.md`) sous le contenu, pour relier visuellement les étapes ou pour poser le décor. Cela ne contredit pas l'interdit de la lueur au milieu d'une illustration : la lumière est un **décor de section**, jamais un halo sur un objet.
+
+### R29. Plus de micro-couleurs
+Pour ajouter du détail sans ajouter d'éléments : de **petites touches de couleur** (pastille d'état, coche, point de statut, surlignage, avatar pastel, trait fin). Plus qu'avant. **Nuance avec R20** : les grandes surfaces restent neutres ; c'est le **nombre de petites touches** qui augmente, pas la taille des aplats.

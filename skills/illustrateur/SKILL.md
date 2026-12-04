@@ -52,6 +52,15 @@ Ce qui demande du jugement :
 5. Faire une capture, la mettre à côté de 3 illustrations de `da/` (et de l'image de départ s'il y en a une : même structure, aucun reste de son style), et vérifier : même style ? composition différente de toutes ? info clé lisible en 2 secondes ? rien de pauvre ? aucune règle enfreinte ?
 6. Corriger (2 tours au plus), puis montrer la capture à Louis.
 
+## Retours de Louis du 04/12 (après les six illustrations Délesto)
+Règles et contre-exemples complets : `../brief-illustration/references/regles.md` (R24 à R29) et `exemples.md` (E36 à E41).
+- **Pages et documents** : reprendre le papier à coin corné de la banque, sans le redessiner (découpe et pli de même taille, sinon le pli dépasse). Pas de ticket de caisse : une facture est un document, au besoin à bas déchiré en petits triangles.
+- **Ordre des couches** : liens et traits tout au fond, **sous les cartes et sous leurs ombres**. Poser les liens avant les cartes et vérifier qu'aucune ombre ne recouvre un trait.
+- **Pas de case dans une case** : si un cadre ne contient qu'un cadre, supprimer le cadre extérieur et mettre l'ombre, le rayon et le fond sur l'intérieur. Vérifier dans l'arbre des calques avant de livrer.
+- **Téléphones** : la banque de téléphones de Louis (Figma, à ouvrir et regarder) sert à choisir le bon type selon le contexte. Dans une section processus, le plus réaliste, le même pour toutes les étapes.
+- **Lumières** : pour un processus, le système des lumières (`../illustration-systeme/motifs/TEXTURES.md`), sous le contenu.
+- **Micro-couleurs** : plus de petites touches (statuts, coches, avatars, surlignages) pour le détail ; les grandes surfaces restent neutres.
+
 ## Interdits
 - Cloner une illustration entière de la Section 1, ou en reconstruire une.
 - Inventer des ombres ou des couleurs : uniquement les styles DA/… et les pièces de la banque.

@@ -41,7 +41,7 @@ Page Figma « Illustrations · Délesto · variantes (03/12) » (6241:163). Cadr
 
 ### Pièces qui manquent dans la banque
 - **Document papier à coin corné** (fait 4 fois : B1, A1) et **document penché** derrière.
-- **Ticket de caisse** à bas dentelé.
+- ~~Ticket de caisse à bas dentelé~~ **retiré le 04/12** : Louis ne veut pas de ticket (valeur perçue trop basse). Remplacé par un **document à bas déchiré en petits triangles**, à ajouter à la banque avec le papier à coin corné (voir R24).
 - **Pastille d'état** bleu pâle avec rond bleu et coche (« Payée », « Prêt à relire »).
 - **Boutons pilule** noir actif et blanc bordé sans menu ; **coche** ; **tuile d'icône vide** (aujourd'hui il faut masquer le logo Facebook puis poser l'icône par-dessus).
 - **Bleu pâle accordé au nouveau bleu** : DA/Pastel · bleu (#D6E0F5) tire vers l'ancien indigo et jure avec #4FB4F2. Utilisé à la place : DA/Bleu à 20 % (A3) et son équivalent opaque #E0F2FD (B1). Style à créer par Louis.

@@ -74,3 +74,16 @@ Louis a d'abord demandé si j'avais compris ses retours. Réponse honnête : en 
 | 29/11 : s'inspirer plus d'une illustration au lieu d'en fusionner deux | Une seule référence par variante, reprise franchement | `SKILL.md` « La banque » ; `gabarit-brief.md` ; `regles.md` |
 | 29/11 : la largeur n'est pas assez prise en compte | La largeur change l'illustration : choisir et adapter selon le format ; peu d'emplacements sont très larges | `SKILL.md` « La largeur change l'illustration », critère 11 ; `gabarit-brief.md` |
 | 29/11 (précision) : « référence unique » = une image qui colle parfaitement et dont on s'inspire à fond ; la sortie doit montrer une structure, pas seulement l'image de référence | Choisir l'image qui colle puis la suivre de près ; un schéma de structure par variante, montré à côté de la vignette | `SKILL.md` « La banque », déroulé, « Où écrire » ; `gabarit-brief.md` |
+
+
+## Série 5 : retours après les illustrations Délesto (04/12/2026)
+Louis a corrigé les illustrations dans Figma (Figwright) puis dicté ses retours. Ils nourrissent les contre-exemples de `exemples.md`.
+| # | Ce que Louis a dit (résumé) | Règle écrite | Où |
+|---|---|---|---|
+| 39 | Pas de factures en ticket de caisse (valeur perçue). Préférer des documents, comme celui généré avec le bas déchiré en triangles. | **R24**, E36 | `regles.md`, `exemples.md` |
+| 40 | Pour les structures avec des pages, garder le coin de la page plutôt que le recréer. | **R24**, E37 | idem, `../illustrateur/SKILL.md` |
+| 41 | Les traits qui relient passent sous tout, ombres comprises. | **R26**, E39 | idem |
+| 42 | Pas de case dans une case : si un cadre ne contient qu'un cadre, il disparaît et l'ombre va sur l'intérieur. | **R25**, E38 | idem |
+| 43 | Utiliser la banque de téléphones et comprendre le contexte pour choisir le bon ; en processus, le plus réaliste, le même partout. | **R27**, E40 | idem |
+| 44 | Pour les processus, on peut utiliser le système des lumières. | **R28** | idem |
+| 45 | Plus de micro-couleurs pour ajouter du détail. | **R29**, E41 | idem |

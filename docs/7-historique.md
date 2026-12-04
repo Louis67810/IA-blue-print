@@ -24,3 +24,4 @@ Pour savoir pourquoi les choses sont ainsi, et ne pas refaire une erreur déjà 
 | 03/12 | Bleu de marque `#3745F1` → `#4FB4F2`, relevé dans la banque Figma | modification de Louis |
 | 03/12 | Six illustrations Délesto dessinées depuis les briefs | premier essai complet avec les nouveaux composants |
 | 04/12 | Création de ce dépôt | qu'une autre IA puisse comprendre et améliorer l'ensemble |
+| 04/12 | Retours de Louis sur Délesto : documents plutôt que tickets, pas de case dans une case, liens sous les ombres, bon téléphone selon le contexte, lumières pour les processus, plus de micro-couleurs | corrections faites par Louis dans Figma, écrites en R24 à R29 avec contre-exemples E36 à E41 |

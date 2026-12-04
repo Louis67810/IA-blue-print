@@ -57,7 +57,7 @@ Constats faits en travaillant, au 04/12/2026. Ceux marqués **Louis décide** at
 
 **Dessin**
 - Dernières illustrations Délesto : sur C1, remettre jeudi avant vendredi ; sur D1, retirer les cartes empilées sous la notification, qui font croire qu'il y en a d'autres.
-- Pièces à créer dans la banque Figma : papier à coin corné, ticket de caisse, pastille d'état (« Payée »), boutons simples noir et blanc, coche, tuile d'icône vide, photo ronde seule.
+- Pièces à créer dans la banque Figma : papier à coin corné et document à bas déchiré en triangles (pas de ticket de caisse, R24), pastille d'état (« Payée »), boutons simples noir et blanc, coche, tuile d'icône vide, photo ronde seule.
 - Curseur nommé : largeur fixe de 60 px, à passer en largeur automatique. L'étiquette est une pilule, alors que Louis avait demandé un rectangle de rayon 8.
 - Style `DA/Pastel · bleu` (`#D6E0F5`) : accordé à l'ancien indigo, il jure avec le nouveau bleu. **Louis décide.**
 - Dessiner depuis une image n'a jamais été essayé en vrai.

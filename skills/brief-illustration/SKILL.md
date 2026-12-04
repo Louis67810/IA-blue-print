@@ -90,6 +90,10 @@ Richesse et sobriété vont ensemble : **peu d'objets, mais l'objet central est 
 - [ ] Aucun objet symbolique (R9).
 - [ ] Une seule référence par variante, sans fusion.
 - [ ] La composition est pensée pour la largeur de l'emplacement : rien de tassé, pas de côté vide.
+- [ ] Documents en vrais documents (coin corné ou bas déchiré), jamais en ticket de caisse (R24).
+- [ ] Aucune case qui ne contient qu'une autre case (R25) ; l'ordre des couches met les liens sous tout, ombres comprises (R26).
+- [ ] Si un téléphone apparaît : le type est choisi dans la banque selon le contexte, le même dans toute une section processus (R27).
+- [ ] Quelques micro-couleurs pour le détail, sans grand aplat (R29).
 - [ ] L'illustrateur n'a rien à inventer.
 
 ## Où écrire

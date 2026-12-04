@@ -141,3 +141,32 @@ Pour chaque retour de Louis : ce que j'avais fait (à éviter), ce qui est maint
 **À faire** : en choisir un seulement quand il sert l'idée (lignes fines sous un objet isolé ; contour en écho autour de l'objet principal).
 **Pourquoi** : Louis valide ces effets comme possibilités (R23).
 **Nuance** : les lignes fines « en bonne quantité » sont bien, sans abus.
+
+
+## E36. Facture : un document, pas un ticket (série 5, R24)
+**À éviter** : un ticket de caisse, bande étroite, bas dentelé fin, lignes de produits (Délesto : la pièce « ticket de caisse » que l'illustrateur disait manquer).
+**À faire** : une facture comme document (feuille épaisse à coin corné, ou bas déchiré en petits triangles), éventuellement une pile de documents légèrement penchés.
+**Pourquoi** : le ticket fait pauvre, la valeur perçue baisse. Un document fait « dossier sérieux ».
+**Nuance** : on peut représenter des factures ; c'est la forme ticket qui est refusée. Le coin de la page se reprend de la banque, on ne le recrée pas.
+
+## E37. Page : garder le coin (série 5, R24)
+**À éviter** : redessiner une feuille à la main (rectangle + triangle de pli) : la découpe et le pli n'ont pas la même taille, le pli dépasse (fait 4 fois dans Délesto).
+**À faire** : la pièce « papier à coin corné » de la banque, redimensionnée sans toucher au coin.
+
+## E38. Une carte dans une carte (série 5, R25)
+**À éviter** : une carte « Réservation » qui contient seulement la carte « Créneau », chacune avec son ombre.
+**À faire** : une seule carte « Créneau » portant l'ombre et le rayon ; la case extérieure disparaît.
+**Pourquoi** : une case qui ne sépare rien n'a aucun sens et épaissit l'ombre.
+**Nuance** : une case qui regroupe plusieurs éléments reste normale.
+
+## E39. L'ombre sur le trait (série 5, R26)
+**À éviter** : un lien tracé au-dessus de l'ombre d'une carte, ou une ombre qui se pose sur le trait.
+**À faire** : liens au fond, cartes et ombres au-dessus ; le brief écrit l'ordre des couches.
+
+## E40. Un téléphone qui change d'une étape à l'autre (série 5, R27)
+**À éviter** : un téléphone verrouillé simple à l'étape 1, un autre modèle à l'étape 2, un troisième à l'étape 3 ; ou le même téléphone vide quel que soit le contexte.
+**À faire** : choisir dans la banque de téléphones le type qui convient (verrouillé, app ouverte, flou) ; dans une section processus, le plus réaliste, le même partout.
+
+## E41. Peu de couleur partout (série 5, R29)
+**À éviter** : une illustration entièrement blanche et sable où rien n'accroche, ou au contraire de grands aplats pastel.
+**À faire** : les mêmes grandes surfaces neutres, avec plusieurs petites touches (statut, coche, avatar, surlignage).

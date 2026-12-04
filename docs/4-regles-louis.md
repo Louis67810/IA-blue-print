@@ -19,6 +19,11 @@ Règles : [regles.md](../skills/brief-illustration/references/regles.md) · exem
 | du vrai vocabulaire du métier | des étiquettes de récap par réflexe (« 3 clics », « ×3 ») |
 | le mécanisme réel | un objet symbolique : cadenas, bouclier, ampoule, fusée, étoile IA, avion de papier |
 | les ombres douces de la DA | lueurs, verre coloré, fond sombre, texture inventée |
+| un document (coin corné ou bas déchiré en triangles) | un ticket de caisse : valeur perçue trop basse |
+| une seule carte portant l'ombre | une case qui ne contient qu'une autre case |
+| liens au fond, sous les cartes et leurs ombres | une ombre posée sur un trait |
+| le bon téléphone de la banque, le même dans toute une section processus | un téléphone différent à chaque étape |
+| plusieurs micro-couleurs pour le détail | de grands aplats colorés |
 
 ## Pages
 Règles : [contenu.md](../skills/mise-en-page/references/contenu.md) et [grille-et-items.md](../skills/mise-en-page/references/grille-et-items.md)
