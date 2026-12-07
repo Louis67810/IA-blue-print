@@ -1,21 +1,103 @@
 # Banque de composants · DA du site de base
 
 Figma : page **« Banque · composants (15/11) »** (6110:17). Images de la page : `references/banque/*.jpg` (6110-834 = mode d'emploi, 6110-18 à 6110-22 = sections 1 à 5, 6175-385 à 6175-388 = sections 6 à 9).
-**64 composants** en 9 sections : 1 Contenants, 2 Liens et lignes, 3 Objets en relief, 4 Interface, 5 Appareils et curseurs, 6 Notifications et messages, 7 Contrôles et indicateurs, 8 Cartes et graphiques, 9 Logos, avatars et fonds. Les sections 6 à 9 et 3 liens de la section 2 ont été ajoutés par Louis le 25/11 puis rangés.
+**61 composants** en 9 sections, plus des **pièces à cloner** (téléphones réalistes, boutons, papier corné…) : 1 Contenants, 2 Liens et lignes, 3 Objets en relief, 4 Interface, 5 Appareils et curseurs, 6 Notifications et messages, 7 Contrôles et indicateurs, 8 Cartes et graphiques, 9 Logos, avatars et fonds. Les sections 6 à 9 et 3 liens de la section 2 ont été ajoutés par Louis le 25/11 puis rangés.
 Toutes les pièces viennent des vraies illustrations de la Section 1 (page Design, 6002:4), détachées une par une. Ce sont des **matériaux**, pas des illustrations.
 
+## Modifié par Louis, relevé le 04/12/2026
+- **Retiré** : « Poignées de sélection » (6110:776). Le composant n'existe plus. Ne pas le refaire ; un brief qui le demande : montrer le choix par le curseur nommé ou par l'élément mis en avant.
+- **Ajouté** : téléphones réalistes, boutons, tuile vide, page à coin corné, pilule blanche (« Pièces à cloner », plus bas).
+- Les 61 autres composants n'ont pas bougé.
+- **Trois illustrations corrigées par Louis** à côté des miennes, à regarder avant de dessiner : `banque/corrections-louis-04-12.jpg` (A1 6244:88, B1 6244:325, C1 6244:388). Ce qu'elles montrent : une seule carte au lieu d'une carte dans une cuvette ; la pilule détachée de l'objet ; les vrais boutons de la banque ; une petite tuile plate et discrète dans un document.
+
 ## Modifié par Louis, relevé le 03/12/2026
-**Figma fait foi.** Les ids n'ont pas changé, les composants si. Toujours `create_instance` depuis la page en direct, jamais recopier une pièce d'une illustration déjà faite : les anciennes gardent l'ancien bleu.
+**Figma fait foi.** Les ids n'ont pas changé, les composants si. Toujours `create_instance` depuis la page en direct, jamais recopier une pièce d'une illustration déjà faite : les anciennes gardent l'ancien bleu. Seule exception : les « Pièces à cloner » listées plus bas.
 - **Le bleu de marque passe de l'indigo #3745F1 au bleu ciel #4FB4F2** : style DA/Bleu, pastille de marque (6110:767), avatar d'agent (6110:772), pilule de statut (6110:773), bouton à menu (6110:777), anneau (6110:779), pilule de relais (6175:427), marque seule (6175:441), avec leurs ombres.
 - **Courbe montante (6175:433)** : la zone sous la courbe est hachurée.
 - Un brief écrit avant le 03/12 peut encore citer #3745F1 : lire « DA/Bleu ».
 
 ## Règle d'usage
 - On compose une illustration **nouvelle** avec ces pièces, d'après un brief (`brief-illustration`). Jamais une pièce seule, jamais une illustration de la Section 1 reconstruite.
-- Poser une pièce = `create_instance` du composant (id ci-dessous), puis la placer, la redimensionner et réécrire ses textes.
+- Poser une pièce = `create_instance` du composant (id ci-dessous), ou `clone_node` pour les « Pièces à cloner », puis la placer, la redimensionner et réécrire ses textes.
 - Ce qui n'est pas dans la banque se fabrique avec les **styles DA/…** (ci-dessous), jamais avec des valeurs inventées.
 
-## Composants · sections 1 à 5 (33)
+## Tags et pastille d'icône, ajoutés par Louis le 05/12/2026
+Page « Illustrations · 3 nouveaux briefs (04/12) » (6261:549), section **« tag » (6264:216)**. Image : `banque/6264-216.png`. Ce sont des cadres en auto-layout : `clone_node`, puis réécrire le texte (la largeur suit). **Règle R30 : tout état et toute coche viennent d'ici, on n'en refait jamais.**
+
+Tous font 18 px de haut, rayon plein, texte de 9 px. Fond = la couleur à 20 %, texte et icône dans la couleur pleine.
+| Couleur | Texte seul | Point | Coche | Autre | Quand |
+|---|---|---|---|---|---|
+| **Gris** (fond #F3F0ED, texte #595959) | 6264:308 | 6264:332 | 6264:237 | **6264:241 rond qui tourne** | **le plus courant**. Rond qui tourne : en attente, relancé, en cours, occupé. Coche grise : fait, sans importance particulière |
+| **Bleu** (#01A3E3) | 6264:220 | 6264:233 | 6264:225 | | **validé** : payé, confirmé, signé. Rare |
+| Violet (#9747FF) | 6264:222 | 6264:282 | 6264:266 | | très rare, pour distinguer une catégorie |
+| Orange (#C8892A) | 6264:401 | 6264:289 | 6264:285 | | très rare |
+| Vert (#2AC44B) | 6264:306 | 6264:296 | 6264:292 | | très rare |
+
+- Le bleu des tags (#01A3E3) n'est pas exactement DA/Bleu (#4FB4F2) : garder celui du tag.
+- Le texte est en Inter Tight : si `set_text` refuse, créer un texte Inter Tight Medium 9 dans le tag et supprimer l'ancien.
+- La pilule blanche à pastille (6245:461, plus bas) reste pour un état **posé hors de toute interface**, à côté d'un objet. Dans une liste, un tableau ou une carte : un tag.
+
+### Pastille d'icône plate (R31)
+**Modèle vide prêt à cloner : 6267:724** (page « Illustrations · Nodal · 3 briefs (05/12) », 6265:447) : la pastille de Louis sans icône, centrée, taille fixe. Cloner, redimensionner (26, 22, 18 ou 14 px selon la place), puis `import_svg` de l'icône Heroicons outline dedans (environ la moitié de la taille : 14 px dans 26, 10 dans 18, 8 dans 14). Sert aussi pour les **agents, outils et services** : jamais de rond pastel avec la marque (E45).
+
+| Id | Pièce | Taille | Usage |
+|---|---|---|---|
+| 6264:409 | rond sable #F3F0ED, sans ombre, icône 16 px #333333 | 32 × 32 | **toute icône qui est un détail dans une interface, un document, une liste, un calcul**. Remplacer l'icône par une icône **Heroicons au trait** (outline, jamais solid), même gris pour toutes |
+
+L'icône d'exemple (enveloppe) vient de svgrepo. Les Heroicons ne sont pas encore dans le fichier : en attendant, importer le SVG outline avec `import_svg`, trait 1,5, couleur #333333, 16 px. Les tuiles bombées (6110:778, 6245:449 + 450) restent pour une icône qui est le sujet de l'illustration.
+
+## Pièces à cloner, relevées le 04/12/2026
+Ajoutées ou choisies par Louis. Ce sont de **simples cadres, pas des composants** : `clone_node`, puis déplacer la copie dans l'illustration. `create_instance` ne marche pas dessus. Ne jamais modifier l'original. Images : `banque/telephones-et-papier.jpg`, `banque/6245-419.jpg`, `banque/6110-21.jpg`.
+
+### Téléphones réalistes (R27)
+Même iPhone à bord métal pour les quatre premiers, 243 × 500, écran blanc. Le 6110:784 reste le téléphone **simple**, pour un décor ou un fond.
+| Id | Page | Écran | Quand |
+|---|---|---|---|
+| 6251:386 | Banque, fiche 6248:139 | e-mail ouvert | **modèle par défaut** : une action ou un message lu dans une application |
+| 6248:257 | Banque | scène 378 × 371 : le même téléphone, une pilule « génère une réponse », un téléphone pâle de chaque côté, fondu bas | voir comment Louis pose le téléphone. À étudier, pas à copier entière |
+| 4001:2256 | Design (1:8) | conversation avec bulles | un échange en cours. Bulles encore en ancien bleu : passer en DA/Bleu |
+| 4001:2402 | Design (1:8) | assistant avec réponses rapides | le client choisit une réponse. « Message… » encore en ancien bleu |
+| 4001:52028 | Design (1:8) | écran verrouillé **sombre**, pile de notifications, 360 × 742 | une notification isolée. Fond sombre : demander à Louis, ou garder la structure avec un fond clair |
+
+- **Vider l'écran du 6251:386** : le contenu est dans le cadre « Frame 2147240096 ». Masquer « Open Mail icons Top », « Title Message » et « Sender » ; garder l'heure, l'encoche et les icônes d'état.
+- **Fondre le bas** : le téléphone sort du cadre, puis un dégradé de transparent vers la **couleur exacte du fond** (modèle 6255:445, réglé sur #F7F5F3).
+- Textes d'exemple en anglais : réécrire en français, en Inter Tight Medium.
+- Dans une section « processus », le même téléphone à toutes les étapes.
+
+### Boutons (section « CTA » 6245:419)
+| Id | Pièce | Taille | Usage |
+|---|---|---|---|
+| 6245:425 | Bouton noir à chevron | 144 × 51 | l'action à faire. Le curseur se pose sur son coin bas-droit (R17) |
+| 6245:423 | Bouton noir | 102 × 47 | l'action, sans chevron |
+| 6245:421 | Bouton sable | 108 × 47 | l'autre choix, à côté du noir |
+
+Auto-layout : la largeur suit le texte. « Send message », « Join Waitlist » et « Contact us » sont des exemples : toujours les remplacer par le texte du brief.
+
+### Page à coin corné (R24)
+| Id | Page | Pièce | Usage |
+|---|---|---|---|
+| 4001:1503 | Design (1:8) | **coin soulevé réaliste**, 122 × 124, coin en bas à droite : pli, ombre portée sur la page, grain léger | la page est l'objet central. C'est celui que Louis a posé sur la facture B1 |
+| 6244:309 | Délesto variantes (6241:163) | le même, déjà tourné pour un coin **en haut à droite** | le plus simple à cloner. Poser à **(droite − 118,3 ; haut + 116)** |
+| 6244:113 | Délesto variantes | document entier à pli plat (papier 6244:114 + pli 6244:115, 30 × 30) | petites pages ou pages secondaires. Louis l'a gardé tel quel sur A1 |
+
+- Le coin soulevé cache l'angle de la page avec une forme « Rectangle 34624508 » (6244:310, #F7F5F3). **La mettre à la couleur du fond réel**, sinon un carré clair apparaît : c'est visible sur B1, dont le fond est #EFEBE7.
+- Pli plat : la découpe du papier et le pli ont la même taille.
+- **Corrigé le 05/12** : le pli de 4001:1503 et 6244:309 était décalé d'environ 3 px vers l'intérieur, une bande blanche de papier restait entre le pli et le bord. Le pli doit toucher exactement le bord droit et le bord du haut (ou du bas). 4001:1503 est maintenant à (59 ; 9,7) dans sa feuille. Toujours vérifier en capture ×6 qu'il ne reste pas de liseré blanc.
+
+### Pilule blanche à pastille
+| Id | Page | Taille | Usage |
+|---|---|---|---|
+| 6245:461 | Délesto variantes | 173 × 37 | état ou résultat : « Prêt à relire · 18:30 ». Pastille bleue ronde à gauche, texte Inter Medium 14, ombre bleue douce dessous |
+
+Louis l'a mise à la place de ma pilule bleu pâle sur B1 et de la pilule de statut sur A1. Posée **à côté** de l'objet, sans le chevaucher. Son icône est une étoile ✦, que `regles.md` interdit : tant que Louis n'a pas tranché, mettre une coche (« Payée ») ou la marque à la place.
+
+### Tuiles d'icône (fiche 6110:629)
+| Id | Pièce | Taille | Usage |
+|---|---|---|---|
+| 6245:449 + 6245:450 | plaque sable + pastille blanche | 48 × 48, 34 × 34 | la tuile **vide** : cloner les deux, puis poser l'icône (exemple : 6245:451, violet #5B4BD8, trait 1,7). **[06/12] Pas pour les éléments importants qu'on relie : là, le composant complet 6110:778, logo masqué, icône en couleur par-dessus (R37).** |
+| 6245:466 | petite tuile blanche seule | 36 × 36 | instance de 6110:778 dont le logo est masqué |
+
+## Composants · sections 1 à 5 (32)
 | Id | Composant | Taille | Vient de | Usage |
 |---|---|---|---|---|
 | 6110:754 | DA / Contenant / Cadre double | 307 × 356 | 6002:360 | Fenêtre d'interface posée dans un cadre beige. Contenu à poser dans « Intérieur blanc » (remplit le cadre quand on l'agrandit). |
@@ -41,23 +123,22 @@ Toutes les pièces viennent des vraies illustrations de la Section 1 (page Desig
 | 6110:773 | DA / Interface / Pilule de statut IA | 286 × 42 | 6018:264 | « L'agent prépare… » : marque + texte + chargement. |
 | 6110:774 | DA / Interface / Étiquette d'état | 114 × 29 | 6002:4539 | Petite étiquette avec icône (« Problème »). Pas de majuscules par réflexe. |
 | 6110:775 | DA / Interface / Infobulle sombre | 144 × 231 | 6002:4539 | Pilule sombre à 2 zones + tige + point. Toujours accrochée à un point (R16). Textes d'exemple en anglais : à réécrire. |
-| 6110:776 | DA / Interface / Poignées de sélection | 274 × 42 | 6019:186 | Cadre fin à 4 poignées : « cet élément est choisi ». |
 | 6110:777 | DA / Interface / Bouton bleu à menu | 220 × 38 | 6019:186 | Action principale ; le curseur se pose sur son coin bas-droit (R17). |
 | 6110:779 | DA / Interface / Anneau de pourcentage | 28 × 28 | 6019:6 | Anneau fin + chiffre précis à côté. |
 | 6110:780 | DA / Interface / Courbe et zone | 570 × 200 | 6002:4539 | Courbe fine + aplat dégradé + infobulle sur un point. Couleur de la courbe à adapter. |
 | 6110:781 | DA / Interface / Rangée squelette | 240 × 32 | nouveau | Rond + ligne forte + ligne grise. |
 | 6110:782 | DA / Interface / Ligne forte | 120 × 8 | nouveau | Remplace un titre secondaire. |
 | 6110:783 | DA / Interface / Ligne grise | 176 × 6 | nouveau | Remplace un texte secondaire. |
-| 6110:784 | DA / Appareil / Téléphone | 569 × 442 | 4001:52083 | Téléphone vide (barre d'état, encoche, écran blanc). Contenu idéalisé dedans. |
+| 6110:784 | DA / Appareil / Téléphone | 569 × 442 | 4001:52083 | Téléphone **de style DA** (bord beige, écran blanc). C'est lui dès qu'une autre illustration DA est visible à l'écran (R33). L'iPhone réaliste seulement quand il est seul à l'écran. |
 | 6110:785 | DA / Appareil / Fenêtre de navigateur | 520 × 360 | nouveau | 3 points + 1 onglet ; contenu dans « Contenu ». |
 | 6110:786 | DA / Curseur / Curseur nommé | 81 × 46 | 6019:186, corrigé | Flèche + étiquette **rectangle à coins arrondis (rayon 8)**, pas une pilule. Couleur : DA/Vert curseur, un pastel, DA/Bleu. |
 
-## Composants · ajoutés le 25/11 (31)
+## Composants · ajoutés le 25/11 (29)
 | Id | Composant | Taille | Vient de | Usage |
 |---|---|---|---|---|
 | 6175:442 | DA / Lien / Faisceau d'arcs | 375 × 130 | 4001:52274 | Arcs bleus très pâles qui partent d'un point : « ça se diffuse partout ». Rare. |
-| 6175:443 | DA / Lien / Câble avec segment actif | 37 × 78 | 6002:4539 | Câble gris dont un segment est bleu : le flux en cours. |
-| 6175:444 | DA / Lien / Connexion active verte | 1 × 57 | 6018:98 | Trait vert lumineux. C'est une lueur : seulement avec l'accord de Louis. |
+| 6175:443 | DA / Lien / Câble avec segment actif | 37 × 78 | 6002:4539 | Câble gris dont un segment est bleu : le flux en cours. Permis sur les liens (R35), sera animé plus tard. |
+| 6175:444 | DA / Lien / Connexion active verte | 1 × 57 | 6018:98 | Trait vert lumineux. Seulement avec l'accord de Louis, une seule par illustration, avec un arc vert sur la tuile (6110:771). Connexion très forte (R36). |
 | 6175:418 | DA / Notification / Notification d'alerte | 196 × 45 | 6002:786 | Tuile rouge à icône + titre + action en gris + bouton fermer sombre. Une seule par illustration. Textes anglais à réécrire. |
 | 6175:419 | DA / Notification / Message de canal | 303 × 46 | 6018:218 | Logo du canal dans une tuile + nom + message. |
 | 6175:420 | DA / Notification / Message de canal bordé | 252 × 46 | 6018:218 | Variante avec liseré ; plusieurs en cascade décalée = plusieurs canaux. |
@@ -90,12 +171,21 @@ Les pièces qui contiennent plusieurs éléments (bulles de langue, logos, avata
 ## Styles (panneau de droite de Figma)
 - **Ombres** : DA/Ombre · carte flottante, · rangée, · pilule, · pastille de marque, · jointure, · curseur, · étiquette ; DA/Relief · socle, · creux.
 - **Couleurs** : DA/Sable · fond (#F7F5F3), · creux (#F3F0ED), · foncé (#EFEBE7) ; DA/Trait (#D6D0C8) ; DA/Câble (#CECBCA) ; DA/Squelette (#ECE7E1) ; DA/Encre (#1A1A1A) ; DA/Texte (#595959) ; DA/Texte secondaire (#707070) ; DA/Bleu (**#4FB4F2**, bleu ciel ; l'ancien #3745F1 est abandonné) ; DA/Vert curseur (#22B45E) ; DA/Pastel · orange, bleu, violet, rose ; DA/Rouge pâle.
-- **Textes** : DA/Texte · titre de ligne (Inter Semi Bold 14), · secondaire (Inter Medium 11), · micro (9,5), · chiffre clé (Inter Semi Bold 34), · étiquette mono (DM Mono Medium 10).
+- **Textes** : **police Inter Tight Medium (R32), pas les styles DA/Texte qui sont en Inter** ; garder leurs tailles. DA/Texte · titre de ligne (Inter Semi Bold 14), · secondaire (Inter Medium 11), · micro (9,5), · chiffre clé (Inter Semi Bold 34), · étiquette mono (DM Mono Medium 10).
+
+## Pièces ajoutées par Louis le 07/12 (page 6279:212, ligne v4)
+| Pièce | Id à cloner | Usage |
+|---|---|---|
+| Rond blanc d'icône | `6295:411` (04-B v4) | 38 × 38, blanc, rayon 100, auto-layout padding 10, ombres beiges en couches ; icône Heroicons au trait en couleur 18 px dedans. Pour les éléments séparés et importants (agents, outils branchés). Remplacer l'icône après le clone. |
+| Tuile de fonction | `6295:501` (04-D v4) | groupe : tuile 6110:778 à 54 px + icône au trait couleur 20 px. Pour les fonctions rangées dans une liste. |
+| Tracé « un vers plusieurs » | `6295:425` (04-B v4) | vecteur, trait 1 px #CECBCA, coins arrondis 7 px. SVG : `<svg width="250" height="74" viewBox="0 0 250 74" fill="none"><path d="M0.5 74V65C0.5 61.134 3.63401 58 7.5 58H45M249 74V65C249 61.134 245.866 58 242 58H205M205 58V74M205 58H125M45 58V74M45 58H125M125 58V0" stroke="#CECBCA"/></svg>`. Cloner et redimensionner, ou adapter les x des descentes et `import_svg`. |
+| Panneau de menu | `6295:522` (06-A v4) | cadre pleine hauteur, fond #EEE7DF à 50 %, qui porte les lignes du menu. |
 
 ## Pièges Figma connus
-- Les textes clonés de la base sont souvent en « Inter Tight » : ils ne se modifient pas. Recréer le texte en Inter (même place), supprimer l'ancien.
+- **Poser une image locale** (référence sous l'illustration) : `import_image` ne lit ni `localhost` ni les fichiers ; une URL https publique marche. Sinon, passer l'image en base64 **par bandes** : la réduire (≈ 240 px), la découper en bandes de 30 px (≤ 2 000 caractères chacune), les poser l'une sous l'autre dans un cadre, puis vérifier en capture (une bande abîmée se refait en deux). Une seule image de 7 000 caractères ou plus arrive abîmée.
+- **Inter Tight se charge bien** (vérifié le 05/12 : `create_text` puis `set_text_properties` en Inter Tight Medium, puis `set_text`). Si un texte cloné refuse `set_text`, créer un nouveau texte en Inter Tight Medium à la même place et supprimer l'ancien. Ne plus repasser en Inter.
 - Les pièces clonées ont souvent des contraintes « Scale » : passer les enfants en Min avant d'agrandir un parent.
 - Faire les modifications en petits lots (5 à 10 opérations) et vérifier par capture : un lot qui « expire » peut quand même avoir été appliqué.
 
 ## Pas encore dans la banque
-Relevé par l'illustrateur (`journal.md`) : coche ; bouton bleu et bouton blanc sans menu ; étiquette pastel sans icône ; infobulle à une seule zone ; couleurs de curseur orange (#DA7D36) et rose (#E5689E). Et aussi : document de notes surligné, calendrier en semaine, graphique en barres. En attendant, les fabriquer avec les styles DA/… et le noter dans `journal.md`.
+Relevé par l'illustrateur (`journal.md`) : bouton bleu sans menu ; icônes Heroicons au trait dans le fichier ; **document à bas déchiré en petits triangles** (R24) ; écran verrouillé clair ; photo ronde seule ; étiquette pastel sans icône ; infobulle à une seule zone ; couleurs de curseur orange (#DA7D36) et rose (#E5689E). Et aussi : document de notes surligné, calendrier en semaine, graphique en barres. En attendant, les fabriquer avec les styles DA/… et le noter dans `journal.md`.

@@ -22,7 +22,7 @@ Puis pause : Louis valide avant la phase B.
 ## 3. Forme de l'idée → familles de layouts
 | Forme de l'idée | Layouts à comparer |
 |---|---|
-| une promesse + une action | L01, L02, L03, L05 |
+| une promesse + une action | R2 (hero corrigé par Louis), L02, L03, L05 (L01 retirée le 07/12) |
 | plusieurs bénéfices de même poids | L10, L11, L12, L14, L16, L17 |
 | un ensemble cohérent (une plateforme et ses points forts) | L15, L22 |
 | une fonctionnalité détaillée | L20, L21, L25, L26 |

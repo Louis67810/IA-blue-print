@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="398" viewBox="0 0 568 398" font-family="Inter Tight, Inter, sans-serif">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F5F3" stop-opacity="0"/><stop offset="1" stop-color="#F7F5F3"/></linearGradient></defs>
+<rect width="568" height="398" fill="#F7F5F3"/>
+<rect x="24" y="28" width="520" height="400" rx="16" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<text x="44" y="52" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Lun</text>
+<text x="44" y="74" font-size="20" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">14</text>
+<text x="148" y="52" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Mar</text>
+<text x="148" y="74" font-size="20" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">15</text>
+<text x="252" y="52" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Mer</text>
+<text x="252" y="74" font-size="20" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">16</text>
+<text x="356" y="52" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Jeu</text>
+<text x="356" y="74" font-size="20" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">17</text>
+<text x="460" y="52" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Ven</text>
+<text x="460" y="74" font-size="20" fill="#1A1A1A" font-weight="600" text-anchor="start" opacity="1">18</text>
+<polyline points="140,44 140,398" fill="none" stroke="#ECE7E1" stroke-width="1.5" opacity="1"/>
+<polyline points="244,44 244,398" fill="none" stroke="#ECE7E1" stroke-width="1.5" opacity="1"/>
+<polyline points="348,44 348,398" fill="none" stroke="#ECE7E1" stroke-width="1.5" opacity="1"/>
+<polyline points="452,44 452,398" fill="none" stroke="#ECE7E1" stroke-width="1.5" opacity="1"/>
+<rect x="44" y="110" width="92" height="30" rx="8" fill="#F3F0ED"/><text x="52" y="129" font-size="9.5" fill="#595959" font-weight="500" text-anchor="start" opacity="1">Point équipe</text>
+<rect x="148" y="150" width="92" height="30" rx="8" fill="#F3F0ED"/><circle cx="159" cy="165" r="7" fill="#F6DCC4" stroke="#FFF" stroke-width="2"/><circle cx="159" cy="165" r="2.4499999999999997" fill="#4FB4F2"/>
+<text x="170" y="169" font-size="9.5" fill="#595959" font-weight="500" text-anchor="start" opacity="1">Relance devis</text>
+<rect x="252" y="134" width="92" height="30" rx="8" fill="#D6E0F5"/><circle cx="263" cy="149" r="7" fill="#D6E0F5" stroke="#FFF" stroke-width="2"/><circle cx="263" cy="149" r="2.4499999999999997" fill="#4FB4F2"/>
+<text x="274" y="153" font-size="9.5" fill="#595959" font-weight="500" text-anchor="start" opacity="1">TVA préparée</text>
+<rect x="356" y="104" width="92" height="30" rx="8" fill="#F3F0ED"/><text x="364" y="123" font-size="9.5" fill="#595959" font-weight="500" text-anchor="start" opacity="1">RDV Atelier Morel</text>
+<rect x="460" y="110" width="92" height="30" rx="8" fill="#FFF" stroke="#1A1A1A" stroke-opacity="0.3"/><text x="468" y="129" font-size="9.5" fill="#595959" font-weight="500" text-anchor="start" opacity="1">Échéance TVA</text>
+<polyline points="344,149 360,149 360,230 330,230" fill="none" stroke="#CECBCA" stroke-width="1.5" opacity="1"/>
+<circle cx="344" cy="149" r="3" fill="#FFF" stroke="#CECBCA"/>
+<rect x="24" y="330" width="520" height="68" fill="url(#f)"/>
+<g transform="rotate(-2 437 263)"><rect x="324" y="150" width="226" height="226" rx="18" fill="none" stroke="#4FB4F2" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="330" y="156" width="214" height="214" rx="6" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<path d="M520,156 l24,24 l-24,0 z" fill="#EFEBE7"/><text x="350" y="182" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start" opacity="1">Déclaration de TVA</text>
+<text x="350" y="198" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Novembre 2026</text>
+<rect x="466" y="190" width="51.800000000000004" height="18" rx="9" fill="#F3F0ED"/><text x="473" y="202.5" font-size="9" fill="#595959" font-weight="500" text-anchor="start" opacity="1">✓ Prête</text>
+<text x="350" y="236" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">TVA collectée</text>
+<text x="524" y="236" font-size="11" fill="#1A1A1A" font-weight="500" text-anchor="end" opacity="1">18 412,00 €</text>
+<text x="350" y="264" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">TVA déductible</text>
+<text x="524" y="264" font-size="11" fill="#1A1A1A" font-weight="500" text-anchor="end" opacity="1">6 927,40 €</text>
+<polyline points="350,280 524,280" fill="none" stroke="#D6D0C8" stroke-width="1.5" opacity="1"/>
+<text x="350" y="304" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">À payer</text>
+<text x="524" y="304" font-size="13" fill="#1A1A1A" font-weight="500" text-anchor="end" opacity="1">11 484,60 €</text>
+<circle cx="359" cy="342" r="9" fill="#D6E0F5" stroke="#FFF" stroke-width="2"/><circle cx="359" cy="342" r="3.15" fill="#4FB4F2"/>
+<text x="374" y="346" font-size="10" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Agent Compta</text>
+</g><text x="560" y="390" font-size="9" fill="#B0A89E" font-weight="500" text-anchor="end" opacity="1">04-D · A (recommandée) · réf. bg0dee0715</text>
+</svg>

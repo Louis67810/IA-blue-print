@@ -12,12 +12,12 @@
 | # | Section | Idée (le lecteur retient…) | Forme | Layout | Densité |
 |---|---|---|---|---|---|
 | 01 | Navigation | – | – | L80 | – |
-| 02 | Hero | … | promesse + action | L01 | riche |
+| 02 | Hero | … | promesse + action | R2 | riche |
 | … | | | | | |
 
 ## 02 · Hero
 **Le lecteur retient** : …
-**Layout** : L01, parce que …
+**Layout** : R2, parce que …
 **Textes exacts**
 - Badge : …
 - Titre : … / … (coupure de ligne)

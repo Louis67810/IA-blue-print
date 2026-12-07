@@ -62,3 +62,70 @@ Page Figma « Illustrations · Délesto · variantes (03/12) » (6241:163). Cadr
 - D1 : vrai composant Téléphone (écran 369 au lieu de 400), encoche et barre d'état masquées ; « 23 tâches réglées » plus lisible que les 45 % prévus, fondu dès y 322 ; carte squelette ajoutée dessous.
 - A1 : documents agrandis ; marque à la place du rond bleu dans la pilule ; tuiles à coche.
 - A2 : tuile 176 × 234, coches neutres devant chaque ligne.
+
+## 04/12/2026 · Relevé de la banque après les retours de Louis
+Rien de dessiné : seulement lu dans Figma et comparé aux images du 03/12.
+- **Trouvées** parmi les pièces qui manquaient : page à coin corné, boutons noir et sable, tuile vide, pilule d'état. **Manquent encore** : document à bas déchiré en triangles, coche, photo ronde seule, écran verrouillé clair, bleu pâle accordé, curseur rose.
+- Les nouvelles pièces sont des cadres, pas des composants : `clone_node`.
+- La fiche « Tuile d'icône » 6245:440 est vide.
+- Sur B1 corrigée, l'angle du coin soulevé laisse un carré clair (#F7F5F3 sur #EFEBE7). Sur C1 corrigée, les boutons portent encore les textes d'exemple anglais.
+- Pas encore essayé : cloner le téléphone réaliste et le coin soulevé dans une nouvelle illustration.
+
+## 04/12/2026 · Trois nouveaux briefs : C1 (téléphone), B1 (facture payée), B (temps rendu)
+Page Figma « Illustrations · 3 nouveaux briefs (04/12) » (6261:549). Cadres : C1 6261:550, B1 6261:551 (568 × 398), piste B 6261:552 (569 × 597). Captures 2x : `sorties/nouveaux-briefs-04-12/`. Pas encore vues par Louis.
+
+### Ce qui a marché
+- **Téléphone réaliste 6251:386 cloné et agrandi à 1,2** (291 px de large) : le bord métal reste net. Ses calques sont en contrainte Min : agrandir chaque calque, puis sa position, puis les rayons (44,2 / 40,5 / 40,4). Supprimer les trois groupes du mail, garder réseau, batterie et encoche. Écran redessiné en conversation, textes de 12 px lisibles.
+- **Coin soulevé 6244:309 avec une feuille derrière** : le cache (« Rectangle 34624508 ») se voit toujours, même à la bonne couleur. Mieux : découper vraiment le papier (tracé à coin coupé), puis supprimer le cache et le rectangle de grain. Garder le pli et son ombre. Pour une page dont l'angle est en (droite, haut), poser la pièce en (droite − 121, haut + 119). **Corrigé le 05/12 : (droite − 118,3, haut + 116)**, sinon un liseré blanc reste au bord.
+- **Ordre des ombres (B1)** : la ligne sortie passe au-dessus de la notification, sinon l'ombre de la notification la grise à moitié. Ombre « rangée » sur la ligne : « carte flottante » salit les lignes dessous.
+- Câble au fond, deux jointures posées par-dessus, à cheval sur les bords : le trait ne passe sur aucune carte.
+
+### Pièges
+- **Boutons de la banque** : texte en Inter Tight, police non chargeable. Créer un texte Inter dans le bouton, supprimer l'ancien ; la largeur suit.
+- **Pastille de marque 6110:767** : l'instance arrive debout. La tourner de 90°.
+- Avatars détachés : redimensionner le cadre avant la photo (contrainte Scale), sinon la photo devient minuscule.
+- Un lot (`batch`) qui échoue annule tout le lot : sortir les textes du lot.
+
+### Pièces qui manquent
+Coche, pastille d'état (« Payée », « Relancée », « Occupé »), bulles de conversation, tuile d'initiales, icônes au trait (horloge, enveloppe, calendrier, retour), papier découpé prêt pour le coin soulevé. Couleurs sans style : bleu pâle #E0F2FD, orange #DA7D36, et les teintes foncées des initiales et des icônes.
+
+### Écarts aux briefs
+- **C1** : téléphone réaliste au lieu du simple (R27) ; créneaux avec les boutons noir et sable de la banque au lieu de la pastille bleue, le bleu passe sur la bulle de réponse ; « Ven. 14 h » entier au lieu de coupé ; carte « Vous » nette au lieu de 50 % et floue ; câble court ajouté entre la carte et le téléphone ; pilule Délesto à 100 % ; champ « Message » ajouté dans le fondu.
+- **B1** : pas de trait entre la notification et la ligne (il passerait sur le tableau, R26), le lien se lit par le numéro et la coche bleue ; titre « Factures en retard » gardé (présent dans la fiche, retiré du schéma) ; tout remonté d'environ 50 px ; pastels et points orange (R29) ; texte « Payée » noir, pas bleu.
+- **Piste B** : signes « × », « × », « = » ajoutés à droite pour que le calcul se lise ; pastille de marque au lieu de l'avatar de 28 px ; la tige s'arrête au bas de la feuille au lieu de monter jusqu'à la ligne (R26) ; feuille arrière opaque et penchée au lieu de 40 % ; chiffre clé en 30 px.
+### Retour de Louis du 05/12
+- Les pastilles « Payée », « Relancée », « Occupé » et les coches refaites à la main sont refusées : Louis a fait les tags (section 6264:216). Il a retiré la pastille « Payée » d'une copie de B1 (6264:335) pour y poser un tag.
+- Les tuiles bombées colorées du calcul « Temps rendu » sont trop chargées : pastille plate 6264:409 avec icône Heroicons au trait.
+- Règles R30, R31 ; pièces dans `references/banque.md`.
+- Police : Inter Tight (comme le site modèle), Medium presque partout ; trop de Bold et de SemiBold dans les trois illustrations du 04/12. R32. Inter Tight se charge sans problème avec `set_text_properties`.
+
+## 05/12/2026 · Nodal (agents IA) : 04-B A, 04-D A, 06-A A
+Page Figma « Illustrations · Nodal · 3 briefs (05/12) » (6265:447). Cadres : 04-B 6265:448, 04-D 6265:449 (568 × 398), 06-A 6265:450 (760 × 460). Captures 2x : `sorties/nodal-05-12/`. Pas encore vues par Louis.
+
+### Ce qui a marché
+- **Tags de la banque clonés** (6264:225, 237, 241, 308, 332) puis `reparent_nodes` dans la carte : `set_text` passe sans souci, la largeur suit. Aucun état refait à la main.
+- **Pastille plate 6264:409 avec initiales** (« AM ») : supprimer l'icône, créer un texte Inter Tight Medium 11, puis remettre la pastille en taille fixe 32 × 32 (en auto-layout elle se tasse à la largeur du texte).
+- **La carte = le cadre importé** : `import_svg` crée un cadre ; lui donner fond blanc, rayon et ombre DA, et supprimer le rectangle de fond importé. Pas de case dans une case, et l'ombre du cadre n'est pas coupée par son propre clip.
+- **Avatar d'agent fait à la main** : rond pastel DA + contour blanc + DA/Ombre · pastille de marque + instance « Marque seule » 6175:441 réduite (12 px dans un rond de 28, 7 à 8 px dans un rond de 18-20). Plus grand, la marque écrase la couleur de l'agent.
+- **Coin corné 6244:309** sur une page à angle coupé (tracé : coupe de 44 px en haut à droite), cache et grain supprimés, posé à (droite − 121, haut + 119) : la recette du 04/12 marche du premier coup.
+- **Fondu** = cadre SVG à dégradé transparent → #F7F5F3 (plein à 75-80 %), posé au-dessus de la carte coupée mais **sous** l'objet focal quand celui-ci doit rester entier (04-D).
+
+### Pièces qui manquent
+- **Avatar d'agent** : 6110:772 montre maintenant une photo d'homme ; il faut un vrai « avatar d'agent » (rond pastel + marque) à 3 tailles (18, 28, 56).
+- **Barre de calendrier** (événement en vue semaine) et **carte-semaine** : faites en SVG.
+- **Mini-pastille d'agent** pour signer une ligne (rond pastel 20 px + marque).
+- Bouton noir et bouton sable en version compacte (40 px de haut, texte 13-14) : ceux de la banque (47 px, texte 15) dominent dans une petite carte.
+
+### Pièges
+- `batch` n'accepte ni `apply_style_to_node` ni `set_position` (utiliser `move_nodes`). Un lot de 10 `set_text_properties` a **expiré mais s'est appliqué à moitié** : rester à 5 opérations et revérifier.
+- `import_svg` met les textes en **Inter Tight Regular** même avec `font-weight="500"` : repasser chaque texte en Medium.
+- Le tag gris (#F3F0ED) **disparaît sur une ligne en creux sable** (même couleur). Sur 06-A, j'ai retiré le fond de la ligne Compta.
+- Les enfants importés sont en contrainte Scale : passer en Min avant de redimensionner le cadre (sinon la puce s'étire).
+
+### Écarts au brief
+- **04-B** : puces d'agents en largeur ajustée au texte (96 à 108 px au lieu de 120) et ombre « rangée » au lieu de « pilule » (trop lourde pour de petites puces) ; mini-avatars à marque (20 px) au lieu des pastilles pastel de 10 px, pour qu'on relie chaque ligne à son agent ; filets fins entre les lignes.
+- **04-D** : déclaration posée à x 336, y 170 (200 × 210) au lieu de 330, 156, pour ne pas mordre sur la barre de mercredi, et **pas tournée** de −2° (la jointure et le câble restent justes) ; tag « Prête » à gauche sous le titre ; câble qui part du bas de la barre de mercredi ; deux barres vides discrètes ajoutées lundi et mardi pour ne pas laisser le bas gauche vide ; barre de vendredi raccourcie à 76 px pour rester dans la carte.
+- **06-A** : fond de la ligne Compta retiré (le tag « À valider » s'y perdait) ; colonne « En ce moment » décalée de 18 px ; carte de validation descendue de 36 px (y 80) pour être face à la ligne Compta ; boutons de la banque à largeur égale (121 px) au lieu de 92 × 40.
+### Retour de Louis du 05/12 (illustrations Nodal)
+- Les agents (Ventes, Compta, Planning, Relances, Support, Veille) avaient des ronds pastel avec la marque dedans : pièce inventée, refusée. Remplacés dans 04-B, 04-D et 06-A par la pastille 6264:409 avec une icône Heroicons au trait (sac, calculatrice, calendrier, enveloppe, bulle, loupe). Anciens avatars masqués, pas supprimés. Modèle vide : 6267:724.
+- Coin corné pas tout à fait dans le coin (liseré blanc entre le pli et le bord) : 4001:1503 et 6244:309 décalés de 3 px, 04-D aussi. Nouvelle position pour 6244:309 : (droite − 118,3, haut + 116).

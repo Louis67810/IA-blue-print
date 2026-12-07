@@ -104,7 +104,9 @@ Chaque emplacement est listé dans `emplacements.md` (voir `gabarits/emplacement
 
 ## 6. Décors (motifs, lumières) : à ne pas confondre avec les illustrations
 
-`anatomie/` les marque « ✦ décor » : bandes hachurées, motifs pixel aux angles (488 × 466 hors cadre), rubans de l'appel final, lueurs. Ils se **clonent** (voir `illustration-systeme/motifs/` et `../illustration-systeme/pages/grille.md` §4 pour les nœuds : motif de tuiles 6053:404, ombre de store 6073:185, halo 6058:1691, grain 6072:147). Ils ne passent pas par le brief d'illustration.
+`anatomie/` les marque « ✦ décor » : bandes hachurées, motifs pixel aux angles (488 × 466 hors cadre), rubans de l'appel final, lueurs. Ils se **clonent** (voir `illustration-systeme/motifs/` et `../illustration-systeme/pages/grille.md` §4 pour les nœuds : motif de tuiles 6053:404, ombre de store 6073:185, halo 6058:1691, grain 6072:147).
+
+**[07/12] Tuiles bleues et barres de lumière : jamais en clonant 6053:404 ni un ancien cadre.** Seulement avec les sources et la méthode de `../illustration-systeme/motifs/TEXTURES.md` (6228:168 / 6230:5296 pour les tuiles, 6225:583 / 6225:581 pour la lumière), à la taille exacte de la zone. Exemples posés par Louis : R2 (6182:27) et R8 (6182:33). Ils ne passent pas par le brief d'illustration.
 
 ## 7. Pièges Figwright (rappel)
 - Textes clonés en Switzer / Inter Tight : non modifiables → `create_text` en Inter au même endroit, styler, supprimer l'ancien, `reorder_nodes` si auto-layout.

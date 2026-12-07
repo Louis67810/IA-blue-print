@@ -24,11 +24,22 @@ Chaque variante a son brief écrit **et son schéma de structure** (`structures/
 
 ## 4. Variante <A / B / C> : <nom>
 **Phrase-concept** : …
-**Référence de la banque** (une seule) :
-| id (case) | Proportions de la case | Ce qu'on reprend (structure, composition, hiérarchie) | Ce qu'on adapte à la largeur | Ce qu'on laisse |
+**Référence** (une seule illustration, prise dans la Nappe ; à défaut une case recadrée d'une grille, jamais la grille entière ni la Section 1) :
+`references/banque-nappe/img/<id>.jpg` (ou `sorties/<projet>/references/<case>.jpg` si recadrée), plus le lien du site d'origine quand il est connu, pour pouvoir la poser sous l'illustration.
+| id (illustration) | Proportions de la case | Ce qu'on reprend (structure, composition, hiérarchie) | Ce qu'on adapte à la largeur | Ce qu'on laisse |
+
+**De l'image à notre illustration** (retour de Louis du 06/12 : l'illustration doit **suivre la structure de la référence de près**, on doit la reconnaître ; la référence choisie d'abord, l'idée posée dedans ensuite, jamais l'inverse) :
+| Dans la référence (ce qu'on voit, où, quelle taille) | On garde ? (utile à l'idée ? va avec la DA ?) | Devient chez nous (contenu + pièce de la DA) | Comment le représenter (garder la place, la taille relative, l'état) |
+|---|---|---|---|
+| ex. : 3 rangées empilées, celle du milieu sortie, plus large, icône verte | oui : c'est la structure | 3 tâches de Nodal, « Déclaration de TVA » sortie, tuile d'icône 6110:778 icône verte | même empilement, même décalage, les deux autres estompées comme dans l'image |
+| ex. : la cloche en relief collée au bout de la ligne sortie | non tel quel : décor de l'image ; son rôle (l'agent) passe en rond blanc d'icône **dans** la pilule | — | — |
+
+On suit la structure, mais **pas chaque élément** (R45) : un élément gardé doit servir l'idée et se dire avec une pièce de la DA. Icônes selon leur place (R41), liens d'un vers plusieurs en un seul tracé arrondi (R42), tags à la taille de la carte (R43).
+Puis : **ce qu'on enlève** de l'image (et pourquoi), **ce qu'on ajoute** qui n'y est pas (le moins possible, et pourquoi). Si on ajoute plus de deux choses, c'est que la référence ne colle pas : en choisir une autre.
+
 **Composition** : point focal (x %, y %) · ce qui descend en fondu · ce qui flotte entier · ce qui est coupé par le bord · profondeur (plans et opacités) · un seul accent.
 **Fiche de construction** (du fond vers l'avant, une ligne par élément) :
-| Plan | Élément | Contenu exact | Position (x, y) | Taille | Opacité / fondu | Matériau de la DA |
+| Plan | Élément | Contenu exact | Position (x, y) | Taille | Opacité / fondu | Matériau de la DA (pièce de `vocabulaire-da.md` : nom + id + rôle/couleur ; jamais d'ombres ni de rayons) |
 **Structure** : `structures/<variante>.svg`
 **Textes exacts** : <liste>
 **Ce qui est nouveau** : illustration de la Section 1 la plus proche et en quoi ça diffère.

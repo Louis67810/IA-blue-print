@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Inter Tight, Inter, sans-serif">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F5F3" stop-opacity="0"/><stop offset="1" stop-color="#F7F5F3"/></linearGradient></defs>
+<rect width="760" height="460" fill="#F7F5F3"/>
+<g opacity="1"><rect x="420" y="80" width="360" height="60" rx="12" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<circle cx="448" cy="110" r="14" fill="#F3F0ED"/><text x="472" y="107" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Relance 7 · Garage Petit</text>
+<text x="472" y="123" font-size="10" fill="#707070" font-weight="500" text-anchor="start" opacity="1">il y a 4 min</text>
+<rect x="660" y="101" width="62.6" height="18" rx="9" fill="#F3F0ED"/><text x="667" y="113.5" font-size="9" fill="#595959" font-weight="500" text-anchor="start" opacity="1">✓ Envoyée</text>
+</g><g opacity="0.8"><rect x="420" y="156" width="360" height="60" rx="12" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<circle cx="448" cy="186" r="14" fill="#F3F0ED"/><text x="472" y="183" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Relance 8 · Mme Lenoir</text>
+<text x="472" y="199" font-size="10" fill="#707070" font-weight="500" text-anchor="start" opacity="1">—</text>
+<rect x="660" y="177" width="68.0" height="18" rx="9" fill="#F3F0ED"/><text x="667" y="189.5" font-size="9" fill="#595959" font-weight="500" text-anchor="start" opacity="1">◌ En cours</text>
+</g><g opacity="0.5"><rect x="420" y="232" width="360" height="60" rx="12" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<circle cx="448" cy="262" r="14" fill="#F3F0ED"/><text x="472" y="259" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Relance 9 · Atelier Morel</text>
+<text x="472" y="275" font-size="10" fill="#707070" font-weight="500" text-anchor="start" opacity="1">—</text>
+<rect x="660" y="253" width="68.0" height="18" rx="9" fill="#F3F0ED"/><text x="667" y="265.5" font-size="9" fill="#595959" font-weight="500" text-anchor="start" opacity="1">En attente</text>
+</g><rect x="420" y="308" width="360" height="60" rx="12" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="0.25"/>
+<rect x="400" y="380" width="360" height="80" fill="url(#f)"/>
+<rect x="70" y="70" width="290" height="44" rx="22" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<circle cx="92" cy="92" r="12" fill="#F6DCC4" stroke="#FFF" stroke-width="2"/><circle cx="92" cy="92" r="4.199999999999999" fill="#4FB4F2"/>
+<text x="112" y="96" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Relances</text>
+<rect x="180" y="83" width="68.0" height="18" rx="9" fill="#F3F0ED"/><text x="187" y="95.5" font-size="9" fill="#595959" font-weight="500" text-anchor="start" opacity="1">◌ En cours</text>
+<rect x="318" y="80" width="30" height="24" rx="8" fill="#EFEBE7"/><text x="333" y="97" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="middle" opacity="1">···</text>
+<rect x="120" y="126" width="250" height="200" rx="12" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<circle cx="150" cy="156" r="12" fill="#F3F0ED"/><text x="172" y="160" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Voir le journal</text>
+<circle cx="150" cy="200" r="12" fill="#F3F0ED"/><text x="172" y="204" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Corriger une étape</text>
+<rect x="128" y="224" width="234" height="40" rx="8" fill="#F3F0ED"/><rect x="122" y="218" width="246" height="52" rx="18" fill="none" stroke="#4FB4F2" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="150" cy="244" r="12" fill="#F3F0ED"/><text x="172" y="248" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Mettre en pause</text>
+<circle cx="150" cy="296" r="12" fill="#F3F0ED"/><text x="172" y="300" font-size="12" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Arrêter l'agent</text>
+<polyline points="136,282 354,282" fill="none" stroke="#D6D0C8" stroke-width="1.5" opacity="1"/>
+<path d="M300,232 l0,16 l4,-4 l4,8 l3,-1 l-4,-8 l6,0 z" fill="#1A1A1A"/><rect x="312" y="248" width="34" height="20" rx="6" fill="#22B45E"/><text x="317" y="262" font-size="11" fill="#FFF" font-weight="500" text-anchor="start" opacity="1">Vous</text>
+<text x="752" y="452" font-size="9" fill="#B0A89E" font-weight="500" text-anchor="end" opacity="1">06-A · C · réf. bg15371cdc</text>
+</svg>

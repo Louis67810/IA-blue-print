@@ -3,20 +3,26 @@
 Une fiche par layout : titre, idée, pour / contre, source, puis **la vraie section** (copie du template, de la landing Escale corrigée par Louis, ou de sa banque « Bon Layout »). Les fiches « (N) » n'ont pas encore de référence visuelle.
 Les fiches détaillées (structure, contenu, illustrations) sont dans `layouts.md` ; l'anatomie pièce par pièce dans `anatomie/<type>.md` ; les images de la page dans `apercus/banque-sections/`.
 
+**[07/12] Louis a retravaillé la page** (relu le 07/12) :
+- **retirées** : R3 Parcours, R4 La veille au soir, R5 Le parrain, L01 Hero centré + démo dessous, L72 Équipe. Ne plus les prendre, même si `layouts.md` ou une ancienne page les cite. Pour un hero, prendre **R2** (6182:27, copie à jour au-dessus de la page : 6201:1895) ;
+- **R8 · Appel final** (6182:33) a changé : titre centré sur 2 lignes, surtitre, texte, 2 boutons, **tuiles bleues + lumière sur les deux côtés** (faites avec les outils de textures, jamais étirées) ;
+- **ajoutée** dans la famille B, à côté de L15 : `image 7` (6182:6122) = texte à gauche (badge, grand titre, texte, **liste d'avantages en 2 colonnes à icônes**, 2 boutons) et une grande case illustrée à droite. C'est la version de référence de L15 ;
+- en dehors des familles : les sources des textures (6228:168, 6229:1446, 6230:5296) et les essais de tuiles / lumière (6229:2723, 4001, 4012, 4015) : ce sont des outils, pas des sections.
+
 **Ordre de priorité** : la famille R (Escale, corrigée par Louis) fait foi. Sauf R4 : sa structure est bonne, mais pas son fond sombre (pas de section sombre au milieu).
 
 | Famille | Code | Fiche Figma | Section(s) de référence |
 |---|---|---|---|
 | R · Landing Escale corrigée par Louis (fait foi) | R1 · 01 · Navigation | 6182:26 | 6058:805 |
 | R · Landing Escale corrigée par Louis (fait foi) | R2 · 02 · Hero (corrigé par Louis) | 6182:27 | 6072:8 |
-| R · Landing Escale corrigée par Louis (fait foi) | R3 · 03 · Parcours | 6182:28 | 6058:1011 |
-| R · Landing Escale corrigée par Louis (fait foi) | R4 · 04 · La veille au soir (sombre) | 6182:29 | 6058:1130 |
-| R · Landing Escale corrigée par Louis (fait foi) | R5 · 05 · Le parrain | 6182:30 | 6058:1210 |
+| R · Landing Escale corrigée par Louis (fait foi) | ~~R3 · 03 · Parcours~~ **retirée par Louis (07/12), ne plus prendre** | 6182:28 | 6058:1011 |
+| R · Landing Escale corrigée par Louis (fait foi) | ~~R4 · 04 · La veille au soir (sombre)~~ **retirée par Louis (07/12), ne plus prendre** | 6182:29 | 6058:1130 |
+| R · Landing Escale corrigée par Louis (fait foi) | ~~R5 · 05 · Le parrain~~ **retirée par Louis (07/12), ne plus prendre** | 6182:30 | 6058:1210 |
 | R · Landing Escale corrigée par Louis (fait foi) | R6 · 06 · Démo (formulaire + preuve) | 6182:31 | 6058:1685 |
 | R · Landing Escale corrigée par Louis (fait foi) | R7 · 07 · FAQ | 6182:32 | 6058:1391 |
 | R · Landing Escale corrigée par Louis (fait foi) | R8 · 08 · Appel final | 6182:33 | 6058:1439 |
 | R · Landing Escale corrigée par Louis (fait foi) | R9 · 09 · Pied de page (sombre) | 6182:34 | 6058:1493 |
-| A. Heros | L01 · Hero centré + démo dessous | 6182:35 | 6001:63 |
+| A. Heros | ~~L01 · Hero centré + démo dessous~~ **retirée par Louis (07/12), ne plus prendre** | 6182:35 | 6001:63 |
 | A. Heros | L02 · Hero centré + bandeau de preuve | 6182:36 | 6086:208 |
 | A. Heros | L03 · Hero avec formulaire court | 6182:37 | 4001:44873 |
 | A. Heros | L04 · Hero « page intérieure » avec grande photo cadrée | 6182:38 | 4001:49008 |
@@ -57,7 +63,7 @@ Les fiches détaillées (structure, contenu, illustrations) sont dans `layouts.m
 | G. Offres, conversion | L64 · Appel final avec aperçu produit (N) | 6182:73 | — |
 | H. Histoire, contenu | L70 · Frise verticale | 6182:74 | 4001:50134 |
 | H. Histoire, contenu | L71 · Culture : carte indigo + photos inclinées | 6182:75 | 4001:50364 |
-| H. Histoire, contenu | L72 · Équipe : 3 cartes portrait | 6182:76 | 6029:13168 |
+| H. Histoire, contenu | ~~L72 · Équipe : 3 cartes portrait~~ **retirée par Louis (07/12), ne plus prendre** | 6182:76 | 6029:13168 |
 | H. Histoire, contenu | L73 · Présence mondiale : 2 cartes plan + adresse | 6182:77 | 4001:50324 |
 | H. Histoire, contenu | L74 · Blog : 3 cartes article / liste d'articles | 6182:78 | 6027:608, 4001:30377, 4001:30233 |
 | H. Histoire, contenu | L75 · Article / texte légal en colonne 794 | 6182:79 | 4001:33395, 4001:37167 |

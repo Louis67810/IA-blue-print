@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Inter Tight, Inter, sans-serif">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F5F3" stop-opacity="0"/><stop offset="1" stop-color="#F7F5F3"/></linearGradient></defs>
+<rect width="760" height="460" fill="#F7F5F3"/>
+<rect x="110" y="54" width="690" height="440" rx="16" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<circle cx="148" cy="90" r="14" fill="#F6DCC4" stroke="#FFF" stroke-width="2"/><circle cx="148" cy="90" r="4.8999999999999995" fill="#4FB4F2"/>
+<text x="170" y="88" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start" opacity="1">Relances</text>
+<text x="170" y="103" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Journal · aujourd'hui</text>
+<g opacity="0.6"><text x="134" y="152" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">09:12</text>
+<circle cx="196" cy="148" r="14" fill="#F3F0ED"/><text x="222" y="152" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Relance envoyée à Atelier Morel</text>
+</g><g opacity="0.7"><text x="134" y="192" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">09:14</text>
+<circle cx="196" cy="188" r="14" fill="#F3F0ED"/><text x="222" y="192" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Relance envoyée à Garage Petit</text>
+</g><g opacity="0.85"><text x="134" y="232" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">09:15</text>
+<circle cx="196" cy="228" r="14" fill="#F3F0ED"/><text x="222" y="232" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Tableau des devis mis à jour</text>
+</g><rect x="130" y="256" width="660" height="64" fill="#F6DCC4"/><rect x="130" y="256" width="2" height="64" fill="#C8892A"/><rect x="124" y="250" width="672" height="76" rx="18" fill="none" stroke="#4FB4F2" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="140" y="280" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">09:16</text>
+<circle cx="196" cy="276" r="14" fill="#F3F0ED"/><text x="222" y="280" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">À Mme Lenoir :</text>
+<text x="222" y="300" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">« Sans réponse de votre part d'ici vendredi, nous annulerons le devis. »</text>
+<rect x="190" y="312" width="250" height="40" rx="10" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<text x="206" y="337" font-size="13" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Corriger</text>
+<polyline points="276,318 276,346" fill="none" stroke="#D6D0C8" stroke-width="1.5" opacity="1"/>
+<text x="300" y="337" font-size="13" fill="#333" font-weight="500" text-anchor="middle" opacity="1">⏸</text>
+<text x="345" y="337" font-size="13" fill="#333" font-weight="500" text-anchor="middle" opacity="1">✓</text>
+<text x="390" y="337" font-size="13" fill="#333" font-weight="500" text-anchor="middle" opacity="1">✕</text>
+<path d="M262,336 l0,16 l4,-4 l4,8 l3,-1 l-4,-8 l6,0 z" fill="#1A1A1A"/><rect x="274" y="352" width="34" height="20" rx="6" fill="#22B45E"/><text x="279" y="366" font-size="11" fill="#FFF" font-weight="500" text-anchor="start" opacity="1">Vous</text>
+<rect x="110" y="400" width="650" height="60" fill="url(#f)"/>
+<text x="752" y="452" font-size="9" fill="#B0A89E" font-weight="500" text-anchor="end" opacity="1">06-A · B · réf. bgcdd0fd14</text>
+</svg>

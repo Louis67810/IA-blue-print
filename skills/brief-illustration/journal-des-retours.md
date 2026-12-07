@@ -82,8 +82,26 @@ Louis a corrigé les illustrations dans Figma (Figwright) puis dicté ses retour
 |---|---|---|---|
 | 39 | Pas de factures en ticket de caisse (valeur perçue). Préférer des documents, comme celui généré avec le bas déchiré en triangles. | **R24**, E36 | `regles.md`, `exemples.md` |
 | 40 | Pour les structures avec des pages, garder le coin de la page plutôt que le recréer. | **R24**, E37 | idem, `../illustrateur/SKILL.md` |
-| 41 | Les traits qui relient passent sous tout, ombres comprises. | **R26**, E39 | idem |
+| 41 | Les traits qui relient sont tout au fond ; une ombre peut passer dessus (précisé le 04/12). | **R26**, E39 | idem |
 | 42 | Pas de case dans une case : si un cadre ne contient qu'un cadre, il disparaît et l'ombre va sur l'intérieur. | **R25**, E38 | idem |
 | 43 | Utiliser la banque de téléphones et comprendre le contexte pour choisir le bon ; en processus, le plus réaliste, le même partout. | **R27**, E40 | idem |
 | 44 | Pour les processus, on peut utiliser le système des lumières. | **R28** | idem |
 | 45 | Plus de micro-couleurs pour ajouter du détail. | **R29**, E41 | idem |
+
+| 46 | Tous les tags et coches viennent de la section « tag » de Louis, jamais refaits. Gris le plus souvent (rond qui tourne pour en attente, relancé, occupé), bleu seulement pour validé, vert / violet / orange rares. | **R30**, E42 | `regles.md`, `exemples.md`, `../illustrateur/references/banque.md` |
+| 47 | Icône détail dans une interface : pastille ronde plate grise, icône Heroicons au trait. Tuiles bombées réservées aux icônes qui sont un sujet. | **R31**, E43, nuance de R21 | idem |
+
+| 48 | Police Inter Tight ; pas trop de Bold et de SemiBold dans les illustrations. | **R32**, E44 | `regles.md`, `exemples.md`, `da.md`, `../illustrateur/` |
+
+| 49 | Icônes des agents inventées (rond pastel + logo) : refusées. Toujours la pastille plate de Louis avec une icône Heroicons au trait, et que ça reste comme ça. | **R31** (complétée), E45 | `regles.md`, `exemples.md`, `../illustrateur/` |
+| 50 | Jointures au-dessus des icônes plates, puis retiré par Louis : la jointure reste toujours en dessous (cartes, tuiles, icônes plates). | **R38** | `regles.md`, `../illustrateur/SKILL.md` |
+| 51 | Les éléments importants reliés : la tuile d'icône (fiche 6110:629), icône en couleur, une couleur par élément. | **R37**, E46 | `regles.md`, `exemples.md`, `../illustrateur/` |
+| 52 | La double bordure peut se mettre seule sur l'élément le plus important qui a une ombre. | **R39**, E48 | idem |
+| 53 | Téléphone DA : le cadre blanc intérieur n'est pas là de base, seulement pour poser une interface. | **R40**, E47 | idem |
+| 54 | Le rond blanc au bout d'un lien peut aussi aller sur les câbles actifs, quand ça correspond. | **R35** (complétée) | `regles.md`, `../illustrateur/SKILL.md` |
+| 55 | Le rédacteur prenait des grilles bento entières (et pour les v3, des illustrations de la Section 1) au lieu d'une illustration précise de la Nappe : « il cherche pas une image à reproduire ». | Banque par défaut = Nappe ; une seule illustration par variante ; jamais une grille entière ni la Section 1 ; E49 | `SKILL.md` (La banque, contrôle), `gabarit-brief.md`, `exemples.md`, `../illustrateur/SKILL.md` |
+| 56 | Les illustrations ne ressemblent pas du tout à leur référence : l'illustrateur doit avoir l'image comme inspiration, et le brief dire quoi garder, quoi enlever, comment représenter, pour suivre la structure de l'image de beaucoup plus près. | Tableau « De l'image à notre illustration » ; la référence commande la composition ; contrôle côte à côte ; E50 | `gabarit-brief.md`, `SKILL.md`, `../illustrateur/SKILL.md`, `exemples.md` |
+| 57 | Louis a corrigé les 3 v4 Nodal dans Figma (07/12). Icônes : rond blanc pour les éléments séparés importants, tuile 6110:778 pour les fonctions d'une liste, pastille plate grise et icône grise dans une carte. | **R41**, E51, E52 | `regles.md`, `exemples.md`, `../illustrateur/` |
+| 58 | Liens d'un vers plusieurs : un seul tracé SVG aux coins arrondis ; le câble actif posé sur ce tracé, pas au milieu. | **R42**, E51 | idem |
+| 59 | Les tags s'adaptent à la taille de la carte, pas de taille fixe. | **R43**, E52 | idem |
+| 60 | 06-A : séparer l'onglet du contenu (fond du menu), la case sortie emporte son interrupteur, aligner le tag sur l'aperçu. Plus largement : la v4 reprend tous les éléments de la référence ; se demander pour chacun s'il est utile et comment le représenter dans le style. | **R44**, **R45**, E53 ; colonne « on garde ? » dans le gabarit | `regles.md`, `exemples.md`, `gabarit-brief.md`, `SKILL.md`, `../illustrateur/SKILL.md` |

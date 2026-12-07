@@ -30,18 +30,25 @@ Et surtout : une illustration montre **le bénéfice que le lecteur se projette*
 | `references/methode/analyse-references.md` | comment lire une référence : ce qu'elle montre, sa mécanique, pourquoi c'est mieux qu'une interface | toujours, avant de chercher |
 | `references/methode/mecaniques.md` | catalogue des mécaniques, par familles, et les pièges | pendant la recherche d'idées |
 | `references/methode/exemple-raisonnement.md` | un raisonnement complet | avant de commencer |
-| `references/banque/` | la banque d'images de Louis (`index.json` avec les statuts, `img/`) | pour chercher les références |
+| `references/banque-nappe/` | **la banque par défaut** : les 173 illustrations découpées une par une dans la Nappe de Louis (`index.json`, `img/figma-NN-NN.jpg`) | pour chercher les références, toujours en premier |
+| `references/banque/` | l'ancienne banque : surtout des grilles bento entières | en secours seulement, si rien ne colle dans la Nappe ; on y choisit alors **une case**, jamais la grille |
+| `references/plateforme-references.md` | la page « Références · Ruff » : les images que Louis a **retirées** (à ne plus prendre) et le compteur d'**utilisations** à tenir | avant de choisir une image de la Nappe ou une section, puis après avoir livré les briefs |
 | `references/da.md`, `references/da/*.jpg` | la DA du site de base (`6002-4.jpg` = vue d'ensemble) | avant d'écrire la fiche |
+| `references/vocabulaire-da.md` | **le vocabulaire de la DA** : toutes les pièces de base, leur importance, quand les poser, où mettre la couleur, comment les mélanger | avant d'écrire la fiche, puis au contrôle |
 | `references/regles.md`, `references/exemples.md` | les retours de Louis sur le style et le contenu | avant d'écrire la fiche, puis au contrôle |
 | `gabarit-brief.md` | la forme exacte d'un brief | pour écrire |
 | `journal-des-retours.md` | chaque retour de Louis → la règle écrite | quand il donne un retour |
 
 ## La banque
-1. **Par défaut, seulement les images « bon pour ce projet »** (statut `project`). Les autres si Louis le demande.
-2. **Les regarder toutes** : planches contact (PIL, vignettes numérotées avec l'id), puis ouvrir **en grand** celles qui comptent. Les résumés écrits (`banque.md`) ne remplacent jamais l'image.
-3. Une image est souvent un bento : regarder **case par case**. Pour chaque case utile, noter comme dans `analyse-references.md` : le bénéfice qu'elle illustre, ce qu'on voit, sa **mécanique**, pourquoi ça marche, et sa construction (composition, hiérarchie, densité, profondeur).
-4. La banque sert à **penser** (quelles mécaniques, quels moments) puis à **construire**. Pour chaque variante, trouver **l'image qui colle parfaitement** (même bénéfice ou même mécanique, proportions proches), puis **s'en inspirer à fond** : sa structure, sa composition, sa hiérarchie, ses rapports de taille, sa profondeur. On voit d'où vient la variante. **Ne pas mélanger plusieurs images** pour en faire une. Trois variantes = trois images différentes. Si aucune ne colle parfaitement, le dire. On prend la structure, jamais le style.
-5. Si rien ne colle à une idée, le dire : une bonne idée sans référence vaut mieux qu'une référence forcée.
+**Retour de Louis du 06/12** : une référence, c'est **une illustration précise à reproduire**, pas une grille entière ni une illustration de la Section 1. Les briefs Nodal v2 citaient des grilles bento entières (starlight.money, medusajs.com), les v3 des illustrations de la Section 1 : l'illustrateur ne savait pas quoi suivre.
+1. **Chercher dans la Nappe** (`references/banque-nappe/`) : 173 illustrations déjà découpées, une par image. D'abord lire les retirées (`plateforme-references.md`) et les écarter. Par défaut, seulement le statut `project`.
+2. **Les regarder toutes** : planches contact (PIL, vignettes numérotées avec l'id), puis ouvrir **en grand** celles qui comptent. Les titres de l'index ne remplacent jamais l'image.
+3. **L'ancienne banque** (`references/banque/`, grilles bento) seulement si rien ne colle dans la Nappe : y désigner **une seule case** (« case en haut à droite de la grille starlight ») et la recadrer dans `sorties/<projet>/references/`. Jamais la grille entière comme référence.
+4. **La Section 1 (`da/`) n'est pas une banque de références** : elle sert à vérifier le style, pas à donner la structure (on ne refait pas le site de base). Pour chaque case utile, noter comme dans `analyse-references.md` : le bénéfice qu'elle illustre, ce qu'on voit, sa **mécanique**, pourquoi ça marche, et sa construction (composition, hiérarchie, densité, profondeur).
+5. La banque sert à **penser** (quelles mécaniques, quels moments) puis à **construire**. Pour chaque variante, trouver **l'image qui colle parfaitement** (même bénéfice ou même mécanique, proportions proches), puis **s'en inspirer à fond** : sa structure, sa composition, sa hiérarchie, ses rapports de taille, sa profondeur. On voit d'où vient la variante. **Ne pas mélanger plusieurs images** pour en faire une. Trois variantes = trois images différentes. Si aucune ne colle parfaitement, le dire. On prend la structure, jamais le style.
+6. Si rien ne colle à une idée, le dire : une bonne idée sans référence vaut mieux qu'une référence forcée.
+7. **La référence commande la composition** (retour du 06/12) : choisir l'illustration de la Nappe **avant** de dessiner la composition, puis poser l'idée **dans sa structure** (mêmes places, mêmes rapports de taille, même hiérarchie). Le brief remplit le tableau « De l'image à notre illustration » du gabarit : élément par élément, ce qu'il devient et comment le représenter. Le schéma de structure (étape 8) doit ressembler à la référence ; si on ne la reconnaît pas, recommencer.
+8. **Après avoir livré** : noter une utilisation par référence retenue sur la page « Références · Ruff » (`plateforme-references.md`).
 
 ## La largeur change l'illustration
 Une même idée ne se dessine pas pareil en case étroite, carrée ou large. **Avant de chercher**, noter la largeur et le rapport largeur / hauteur de l'emplacement.
@@ -52,13 +59,13 @@ Une même idée ne se dessine pas pareil en case étroite, carrée ou large. **A
 
 ## Déroulé (dans l'ordre, sans sauter d'étape)
 0. **Point de départ** (ce skill s'utilise seul, sans page ni mise en page) : si un `emplacements.md` existe pour ce travail, le lire (format imposé, voisins) ; sinon prendre la taille donnée par Louis ; sinon bento 569 × 597, en le disant. Il ne faut qu'une chose : la copie, ou au moins le bénéfice. Ne jamais réclamer une page complète ni réécrire la copie.
-1. **Lire la méthode**, puis **regarder les images** (banque, puis DA).
+1. **Lire la méthode**, puis **regarder les images** (la Nappe, puis la DA pour le style).
 2. **Plusieurs illustrations dans la même section ?** Écrire d'abord un tableau de série : par carte, moment-preuve, contraste, mécanique, famille, objet central. Aucune mécanique ni objet en double.
 3. **Monter l'échelle en 6 marches** pour chaque bloc : le changement (ce que vit le client, avant puis après) → le piège du mot-clé, écrit puis interdit → le moment-preuve → le contraste → la mécanique → la phrase-concept. « Avant / après » est ici une façon de réfléchir : **ce n'est pas une mise en page à proposer par réflexe**.
 4. **Chercher au moins 5 idées**, chacune avec une mécanique différente.
 5. **Noter chaque idée** avec la grille sur 22. Un 0 sur un critère ✱ élimine. Seuil 17 ; en dessous, chercher une autre idée.
 6. **Retenir 3 variantes** qui diffèrent par la mécanique, la famille, l'objet central et le contraste. Dire laquelle on recommande, en une phrase, et garder les idées écartées visibles avec la raison.
-7. **Écrire chaque variante** selon `gabarit-brief.md`, surtout la **fiche de construction** : une ligne par élément, du fond vers l'avant.
+7. **Écrire chaque variante** selon `gabarit-brief.md`, surtout la **fiche de construction** : une ligne par élément, du fond vers l'avant. Chaque ligne nomme la pièce de la DA (`vocabulaire-da.md` : nom, id, rôle, couleur de rôle) et mélange plusieurs familles (base, acteurs, liens, état ou action, volume). Ne pas dicter les ombres ni les rayons : la pièce de la banque les porte.
 8. **Dessiner la structure** de chaque variante : un schéma de placement en SVG au format exact de l'emplacement (fond, cartes, barres squelette, vrais textes principaux, liens, point focal en accent). C'est un plan, pas une illustration. L'enregistrer dans `sorties/<projet>/structures/<variante>.svg`.
 9. **Contrôler** avec la liste ci-dessous, réécrire ce qui échoue.
 
@@ -88,12 +95,19 @@ Richesse et sobriété vont ensemble : **peu d'objets, mais l'objet central est 
 - [ ] Ce n'est pas une illustration de la Section 1 avec d'autres textes.
 - [ ] Matériaux et interdits de la DA respectés.
 - [ ] Aucun objet symbolique (R9).
-- [ ] Une seule référence par variante, sans fusion.
+- [ ] Le schéma de structure, posé à côté de la référence, la rappelle tout de suite (mêmes places, mêmes tailles relatives) ; le tableau « De l'image à notre illustration » est rempli.
+- [ ] Une seule référence par variante, sans fusion : une illustration de la Nappe (id `figma-NN-NN`), ou à défaut une case recadrée d'une grille ; jamais une grille entière ni une illustration de la Section 1.
 - [ ] La composition est pensée pour la largeur de l'emplacement : rien de tassé, pas de côté vide.
 - [ ] Documents en vrais documents (coin corné ou bas déchiré), jamais en ticket de caisse (R24).
-- [ ] Aucune case qui ne contient qu'une autre case (R25) ; l'ordre des couches met les liens sous tout, ombres comprises (R26).
+- [ ] Aucune case qui ne contient qu'une autre case (R25) ; l'ordre des couches met les liens tout au fond ; une ombre peut passer dessus (R26).
 - [ ] Si un téléphone apparaît : le type est choisi dans la banque selon le contexte, le même dans toute une section processus (R27).
 - [ ] Quelques micro-couleurs pour le détail, sans grand aplat (R29).
+- [ ] Chaque état est un tag de la banque, gris par défaut, bleu seulement si validé (R30) ; les icônes dans une interface sont des pastilles plates au trait (R31).
+- [ ] Les textes sont prévus en Inter Tight Medium ; SemiBold seulement pour l'info clé, jamais de Bold (R32).
+- [ ] Chaque pièce est nommée dans le vocabulaire de la DA, avec le bon niveau d'importance (détail : pastille plate ; acteur relié : tuile d'icône en couleur ; outil connu : tuile de logo) et au moins trois familles mélangées.
+- [ ] Chaque élément gardé de la référence sert l'idée et a sa pièce de la DA (colonne « on garde ? », R45).
+- [ ] Icônes selon leur place (R41) : rond blanc pour les éléments séparés importants, tuile pour les fonctions d'une liste, pastille grise et icône grise dans une carte.
+- [ ] Liens d'un vers plusieurs en un seul tracé arrondi, câble actif dessus (R42) ; tags à la taille de leur carte (R43) ; menu à fond propre, contrôle dans la case sortie, alignements (R44).
 - [ ] L'illustrateur n'a rien à inventer.
 
 ## Où écrire

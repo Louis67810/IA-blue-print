@@ -159,9 +159,9 @@ Pour chaque retour de Louis : ce que j'avais fait (à éviter), ce qui est maint
 **Pourquoi** : une case qui ne sépare rien n'a aucun sens et épaissit l'ombre.
 **Nuance** : une case qui regroupe plusieurs éléments reste normale.
 
-## E39. L'ombre sur le trait (série 5, R26)
-**À éviter** : un lien tracé au-dessus de l'ombre d'une carte, ou une ombre qui se pose sur le trait.
-**À faire** : liens au fond, cartes et ombres au-dessus ; le brief écrit l'ordre des couches.
+## E39. Le trait par-dessus l'ombre (série 5, R26)
+**À éviter** : un lien tracé au-dessus d'une carte ou de son ombre.
+**À faire** : liens au fond, cartes et ombres au-dessus (l'ombre peut passer sur le trait) ; le brief écrit l'ordre des couches.
 
 ## E40. Un téléphone qui change d'une étape à l'autre (série 5, R27)
 **À éviter** : un téléphone verrouillé simple à l'étape 1, un autre modèle à l'étape 2, un troisième à l'étape 3 ; ou le même téléphone vide quel que soit le contexte.
@@ -170,3 +170,49 @@ Pour chaque retour de Louis : ce que j'avais fait (à éviter), ce qui est maint
 ## E41. Peu de couleur partout (série 5, R29)
 **À éviter** : une illustration entièrement blanche et sable où rien n'accroche, ou au contraire de grands aplats pastel.
 **À faire** : les mêmes grandes surfaces neutres, avec plusieurs petites touches (statut, coche, avatar, surlignage).
+
+## E42. Une pastille d'état refaite à la main (série 6, R30)
+**À éviter** : une pilule « Payée » dessinée exprès, plus grande, avec son rond bleu et son propre texte gras ; ou un tag bleu pour une simple relance.
+**À faire** : le tag de la banque à la bonne couleur : gris avec rond qui tourne pour « Relancée », bleu avec coche seulement pour « Payée ».
+
+## E43. Des tuiles bombées dans un calcul (série 6, R31)
+**À éviter** : dans « Temps rendu », une tuile bombée avec une ombre et une icône de couleur différente devant chaque ligne.
+**À faire** : la pastille ronde plate grise, icône Heroicons au trait, la même pour toutes les lignes ; le chiffre reste ce qui attire l'œil.
+
+## E44. Du gras partout (série 6, R32)
+**À éviter** : « Boulangerie Roux » en Bold, « 1 240 € » en Bold, « Vous » en SemiBold, « Mme Lenoir » en SemiBold, le titre de la carte en Bold : tout crie, rien ne ressort. Ou des textes en Inter au lieu d'Inter Tight.
+**À faire** : tout en Inter Tight Medium ; seul le chiffre clé (« +17 h 36 ») en SemiBold, plus grand ; les autres niveaux par la taille et le gris.
+
+## E45. Des agents en ronds pastel avec la marque (série 7, R31)
+**À éviter** : « Ventes », « Compta », « Planning » représentés chacun par un rond pastel (orange, bleu, violet) avec le même logo au centre : on ne sait pas qui fait quoi, et c'est une pièce inventée.
+**À faire** : la pastille plate de Louis (6264:409) avec une icône Heroicons au trait : sac pour Ventes, calculatrice pour Compta, calendrier pour Planning. Même gris pour toutes.
+
+## E46. Des agents reliés en pastilles plates grises (Nodal v2, R37)
+**À éviter** : dans « Le devis rempli à trois », Ventes, Compta et Planning en petites pastilles plates grises : ce sont les acteurs, ils se perdent.
+**À faire** : le composant tuile d'icône 6110:778 (le complet, celui du logo Facebook), logo masqué, une icône au trait de couleur différente pour chacun (Ventes orange, Compta vert, Planning violet). Pas la plaque + pastille simplifiées.
+## E47. L'écran blanc dans le téléphone de verrouillage (Nodal v2, R40)
+**À éviter** : « La notification du lundi » avec le cadre blanc arrondi du téléphone DA laissé dans l'écran, sous la date et l'heure.
+**À faire** : masquer ce cadre ; l'heure et les notifications posées sur l'écran beige. Le cadre blanc sert seulement quand on dessine une interface.
+## E48. La double bordure oubliée sur l'étape clé (Nodal v2, R39)
+**À éviter** : dans « La pause en un clic », la double bordure posée sur « Relance 8 », une étape de la liste à côté.
+**À faire** : la double bordure sur le menu d'actions, là où est le curseur « Vous » : c'est là que se passe l'action.
+
+## E49. Une grille entière comme référence (Nodal v2 et v3, 06/12)
+- **À éviter** : « Référence : grille bento de starlight.money » (6 à 9 idées dans la même image), ou « da/6002-4968 » (une illustration du site de base). L'illustrateur ne sait pas quelle structure suivre, et on refait le site de base.
+- **À faire** : une seule illustration de la Nappe, par son id (`figma-NN-NN`), qu'on reconnaît dans le résultat ; à défaut une case recadrée d'une grille. Elle est posée sous l'illustration dans Figma pour comparer.
+
+## E50. Une illustration qui ne ressemble pas à sa référence (Nodal v3, 06/12)
+- **À éviter** : choisir l'idée et la composition d'abord, puis citer une référence « pour la structure » ; l'illustrateur suit le texte et on ne reconnaît pas l'image.
+- **À faire** : la référence d'abord, l'idée posée dans sa structure ; le brief dit élément par élément ce que devient chaque chose de l'image et comment la représenter ; l'illustrateur dessine avec l'image sous les yeux et se contrôle côte à côte.
+
+## E51. Icônes en couleur dans une carte, liens en morceaux (Nodal v4, 07/12, R41 R42)
+- **À éviter** : 04-B v4 « Une demande, une réponse » : les lignes de la réponse avec l'icône de l'agent en couleur dans une pastille ; les agents du haut en tuiles bombées ; la barre et les descentes faites de rectangles de 1 px, à angles droits ; le câble actif posé seul au milieu.
+- **À faire** (version corrigée par Louis, même cadre) : agents en ronds blancs à ombres 38 px (6295:411), icônes en couleur ; dans la carte, pastilles plates grises et icônes grises ; un seul tracé aux coins arrondis (6295:425) ; le câble actif sur une branche de ce tracé.
+
+## E52. Tags trop petits pour leur rangée (Nodal v4, 07/12, R41 R43)
+- **À éviter** : 04-D v4 : des rangées de 64 à 88 px de haut avec des tags de 18 px.
+- **À faire** : des tags agrandis avec la rangée (26 px ; ≈ 33 px pour le tag bleu de la rangée principale) ; les fonctions de la liste en tuile 6110:778 avec une icône plus grande (20 px dans 54 px).
+
+## E53. Tout repris de la référence, sans se demander à quoi ça sert (Nodal v4, 07/12, R44 R45)
+- **À éviter** : 06-A v4 : le menu sans fond (on ne voit pas l'onglet), l'interrupteur hors de la pilule sortie, la tuile de l'agent collée au bout comme la cloche de l'image, le tag « En attente » mal aligné sous l'aperçu du mail.
+- **À faire** : un panneau de menu à fond propre (#EEE7DF 50 %) d'où la pilule déborde ; l'interrupteur et un rond blanc d'icône **dans** la pilule ; carte contact, aperçu et tag alignés à gauche ; et pour chaque élément de la référence, la question « utile ? comment dans notre style ? ».

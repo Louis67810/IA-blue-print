@@ -22,7 +22,7 @@ Des objets d'interface **blancs, épais et doux**, posés comme des objets physi
 | Pilule sombre d'info | pilule noire/anthracite à 2 zones (« Resolved · 3 sec ») : l'info clé chiffrée | 6002-4539 |
 | Poignées de sélection | petit cadre avec 4 poignées carrées comme dans un outil de design : « cet élément est choisi / mis en avant » | 6019-186, 6019-6 |
 | Jauges et anneaux | barre de progression, anneaux de pourcentage fins (bleu, orange) | 6019-6 |
-| Texte réel court | quelques vrais mots (nom, montant, statut) en Inter, petits ; jamais de paragraphes | partout |
+| Texte réel court | quelques vrais mots (nom, montant, statut) en **Inter Tight Medium**, petits, très peu de SemiBold (R32) ; jamais de paragraphes | partout |
 | Couleur | presque tout en neutres ; le bleu #4FB4F2 est réservé à la marque et à l'action principale ; couleurs des logos tiers ; touches pastel (orange pâle, bleu pâle, violet pâle) pour les surlignages et avatars | 6019-263, 6019-357 |
 
 ## 3. Les règles de composition

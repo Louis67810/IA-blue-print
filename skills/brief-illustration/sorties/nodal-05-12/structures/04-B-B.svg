@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="398" viewBox="0 0 568 398" font-family="Inter Tight, Inter, sans-serif">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F5F3" stop-opacity="0"/><stop offset="1" stop-color="#F7F5F3"/></linearGradient></defs>
+<rect width="568" height="398" fill="#F7F5F3"/>
+<rect x="120" y="34" width="328" height="330" rx="18" fill="none" stroke="#E4DED6" stroke-width="1" opacity="0.4"/>
+<rect x="127" y="41" width="314" height="316" rx="16" fill="none" stroke="#E4DED6" stroke-width="1" opacity="0.6"/>
+<rect x="134" y="48" width="300" height="300" rx="6" fill="#FFF" stroke="#E4DED6" stroke-width="1" opacity="1"/>
+<path d="M404,48 l30,30 l-30,0 z" fill="#EFEBE7"/><text x="154" y="78" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start" opacity="1">Devis n° 2026-118</text>
+<text x="154" y="94" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Atelier Morel</text>
+<text x="154" y="130" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Client</text>
+<text x="414" y="130" font-size="11" fill="#1A1A1A" font-weight="500" text-anchor="end" opacity="1">Atelier Morel, Colmar</text>
+<polyline points="154,140 414,140" fill="none" stroke="#D6D0C8" stroke-width="1.5" opacity="1"/>
+<text x="154" y="170" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Cuisine sur mesure</text>
+<text x="414" y="170" font-size="11" fill="#1A1A1A" font-weight="500" text-anchor="end" opacity="1">12 400,00 € HT</text>
+<polyline points="154,180 414,180" fill="none" stroke="#D6D0C8" stroke-width="1.5" opacity="1"/>
+<text x="154" y="210" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Acompte 30 %</text>
+<text x="414" y="210" font-size="11" fill="#1A1A1A" font-weight="500" text-anchor="end" opacity="1">3 720,00 €</text>
+<polyline points="154,220 414,220" fill="none" stroke="#D6D0C8" stroke-width="1.5" opacity="1"/>
+<text x="154" y="250" font-size="11" fill="#707070" font-weight="500" text-anchor="start" opacity="1">Pose</text>
+<text x="414" y="250" font-size="11" fill="#1A1A1A" font-weight="500" text-anchor="end" opacity="1">mar. 19 janv.</text>
+<polyline points="154,260 414,260" fill="none" stroke="#D6D0C8" stroke-width="1.5" opacity="1"/>
+<rect x="150" y="284" width="268" height="34" rx="6" fill="#D6E0F5"/><text x="158" y="306" font-size="12" fill="#1A1A1A" font-weight="500" text-anchor="start" opacity="1">Total TTC</text>
+<text x="410" y="306" font-size="16" fill="#1A1A1A" font-weight="600" text-anchor="end" opacity="1">14 880,00 €</text>
+<rect x="144" y="278" width="280" height="46" rx="18" fill="none" stroke="#4FB4F2" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M96,128 l0,16 l4,-4 l4,8 l3,-1 l-4,-8 l6,0 z" fill="#1A1A1A"/><rect x="108" y="144" width="46" height="20" rx="6" fill="#DA7D36"/><text x="113" y="158" font-size="11" fill="#FFF" font-weight="500" text-anchor="start" opacity="1">Ventes</text>
+<path d="M400,206 l0,16 l4,-4 l4,8 l3,-1 l-4,-8 l6,0 z" fill="#1A1A1A"/><rect x="412" y="222" width="46" height="20" rx="6" fill="#4FB4F2"/><text x="417" y="236" font-size="11" fill="#FFF" font-weight="500" text-anchor="start" opacity="1">Compta</text>
+<path d="M392,246 l0,16 l4,-4 l4,8 l3,-1 l-4,-8 l6,0 z" fill="#1A1A1A"/><rect x="404" y="262" width="58" height="20" rx="6" fill="#9C8BC4"/><text x="409" y="276" font-size="11" fill="#FFF" font-weight="500" text-anchor="start" opacity="1">Planning</text>
+<text x="560" y="390" font-size="9" fill="#B0A89E" font-weight="500" text-anchor="end" opacity="1">04-B · B · réf. bg88b694fa</text>
+</svg>

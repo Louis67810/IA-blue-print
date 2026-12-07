@@ -14,7 +14,7 @@ Ton travail, c'est la **réalisation**, au niveau de la DA du site de base. L'id
 
 | On te donne | Ce que ça fixe | Ce que tu décides |
 |---|---|---|
-| **Un brief** | l'idée, la composition, les textes | le choix des pièces |
+| **Un brief** (avec son image de référence) | l'idée, les textes, et la composition **de l'image de référence** | le choix des pièces |
 | **Une image** à refaire | la structure : objets, liens, disposition, hiérarchie, ce qui est grand | les matériaux, les textes en français, l'adaptation à la taille |
 | **Une image + un texte** | l'image donne la structure, le texte donne le sens | comment remplacer le contenu de l'image par celui du texte |
 | **Une illustration Figma + un retour** | tout ce dont le retour ne parle pas | la correction demandée, rien d'autre |
@@ -35,10 +35,17 @@ Ce qui demande du jugement :
 - **Les textes** : en français et courts ; aucun chiffre, client ou résultat repris de l'image comme s'il était vrai.
 - **C'est une section entière**, avec titres et plusieurs cases : ce n'est pas une illustration, voir `mise-en-page`.
 
+## Un brief avec une image de référence (retour de Louis du 06/12)
+Le brief n'est pas tout : **l'image de référence est l'inspiration principale**. Les v3 Nodal suivaient le texte du brief et ne ressemblaient pas du tout à leur référence ; Louis veut qu'on la reconnaisse.
+- Ouvrir l'image de référence **en grand avant de dessiner** et la garder sous les yeux. C'est le cas « Partir d'une image » ci-dessus, en mode « refais ça » : rester proche de sa structure (places, tailles relatives, empilements, ce qui sort en avant, ce qui s'estompe, où est le curseur).
+- Le tableau « De l'image à notre illustration » du brief dit ce que devient chaque élément et comment le représenter ; ce qu'il ne dit pas se reprend de l'image, pas de l'imagination.
+- Le style ne passe jamais : couleurs, fond, ombres et police viennent de la DA.
+- Contrôle : capture de l'illustration **à côté de la référence**. Si on ne reconnaît pas la référence au premier coup d'œil, corriger la composition avant tout le reste.
+
 ## Fichiers
 | Fichier | Contenu |
 |---|---|
-| `references/banque.md` | les 64 composants (9 sections) (id, taille, origine, usage), les styles DA/…, les pièges Figma |
+| `references/banque.md` | les 61 composants et les pièces à cloner (id, taille, origine, usage), les styles DA/…, les pièges Figma |
 | `references/banque/*.jpg` | les images de la page de la banque |
 | `../brief-illustration/references/da.md` | la vision de la DA |
 | `../brief-illustration/references/regles.md` | les règles de Louis (R1 à R23, interdits) |
@@ -48,18 +55,50 @@ Ce qui demande du jugement :
 1. Lire ce qu'on te donne (brief en entier, ou image comme ci-dessus), puis `banque.md`, puis regarder `references/banque/*.jpg` et les images `da/`.
 2. Faire la liste des éléments du brief ou de l'image et, pour chacun, la pièce de la banque qui le réalise (ou les styles DA/… pour le fabriquer).
 3. Créer un cadre de la taille du brief (569 × 597 par défaut), fond DA/Sable · fond, sur la page indiquée par Louis. **[16/11]** Si un emplacement existe (listé dans `emplacements.md`, ou sélectionné par Louis dans Figma), dessiner directement dedans (nœud et taille imposés). Aucune page complète n'est nécessaire. Si on te demande de corriger une illustration existante, la dupliquer à côté avant d'y toucher.
-4. Poser les pièces avec `create_instance`, du fond vers l'avant, aux positions prévues. Réécrire tous les textes (en Inter).
-5. Faire une capture, la mettre à côté de 3 illustrations de `da/` (et de l'image de départ s'il y en a une : même structure, aucun reste de son style), et vérifier : même style ? composition différente de toutes ? info clé lisible en 2 secondes ? rien de pauvre ? aucune règle enfreinte ?
+4. Poser les pièces avec `create_instance`, du fond vers l'avant, aux positions prévues. Réécrire tous les textes en **Inter Tight Medium** ; SemiBold seulement pour l'info clé, jamais de Bold (R32).
+5. Faire une capture, la mettre à côté de **l'image de référence du brief** et de 3 illustrations de `da/` (et de l'image de départ s'il y en a une : même structure, aucun reste de son style), et vérifier : même style ? composition différente de toutes ? info clé lisible en 2 secondes ? rien de pauvre ? aucune règle enfreinte ?
 6. Corriger (2 tours au plus), puis montrer la capture à Louis.
 
 ## Retours de Louis du 04/12 (après les six illustrations Délesto)
 Règles et contre-exemples complets : `../brief-illustration/references/regles.md` (R24 à R29) et `exemples.md` (E36 à E41).
-- **Pages et documents** : reprendre le papier à coin corné de la banque, sans le redessiner (découpe et pli de même taille, sinon le pli dépasse). Pas de ticket de caisse : une facture est un document, au besoin à bas déchiré en petits triangles.
-- **Ordre des couches** : liens et traits tout au fond, **sous les cartes et sous leurs ombres**. Poser les liens avant les cartes et vérifier qu'aucune ombre ne recouvre un trait.
+- **Pages et documents** : reprendre le papier à coin corné de la banque (« Pièces à cloner » dans `banque.md`), sans le redessiner (découpe et pli de même taille, sinon le pli dépasse). Pas de ticket de caisse : une facture est un document, au besoin à bas déchiré en petits triangles.
+- **Ordre des couches** : liens et traits tout au fond, **sous les cartes et sous leurs ombres**. Poser les liens avant les cartes. Une ombre peut passer sur un trait ; un trait ne passe jamais sur une carte ni sur son ombre.
 - **Pas de case dans une case** : si un cadre ne contient qu'un cadre, supprimer le cadre extérieur et mettre l'ombre, le rayon et le fond sur l'intérieur. Vérifier dans l'arbre des calques avant de livrer.
-- **Téléphones** : la banque de téléphones de Louis (Figma, à ouvrir et regarder) sert à choisir le bon type selon le contexte. Dans une section processus, le plus réaliste, le même pour toutes les étapes.
+- **Téléphones** : les téléphones réalistes de Louis (tableau dans `banque.md`, image `banque/telephones-et-papier.jpg`) servent à choisir le bon type selon le contexte. Dans une section processus, le plus réaliste, le même pour toutes les étapes.
 - **Lumières** : pour un processus, le système des lumières (`../illustration-systeme/motifs/TEXTURES.md`), sous le contenu.
 - **Micro-couleurs** : plus de petites touches (statuts, coches, avatars, surlignages) pour le détail ; les grandes surfaces restent neutres.
+
+## Retours de Louis du 05/12 (après les trois nouveaux briefs)
+Règles complètes : `../brief-illustration/references/regles.md` (R30, R31) et `exemples.md` (E42, E43).
+- **Tags** : tout état et toute coche se posent avec un tag de la section « tag » (`banque.md`). Ne jamais en refaire un. Gris d'abord (rond qui tourne pour ce qui attend), bleu seulement pour validé.
+- **Icônes dans une interface** : pastille ronde plate 6264:409 avec une icône Heroicons au trait. Les tuiles bombées restent pour une icône qui est le sujet.
+- **Agents, outils, services** : la même pastille avec une icône Heroicons au trait qui dit le métier. **Ne jamais inventer d'avatar** (rond pastel + marque ou logo, une couleur par agent). Partir du modèle vide 6267:724 (page 6265:447) : `clone_node`, `reparent_nodes`, `resize_nodes` à la taille voulue, puis `import_svg` de l'icône dedans (≈ la moitié de la pastille, trait #333333). Seules les photos de vraies personnes restent des photos.
+- **Police** : Inter Tight Medium partout, SemiBold pour une ou deux choses au plus, jamais de Bold (R32). Le brief peut dire « semi-gras » par habitude : n'en garder que pour l'info clé.
+
+## Retours de Louis du 06/12 (page Règles)
+Règles complètes : `../brief-illustration/references/regles.md` (R33 à R36).
+- **Téléphones** : deux représentations seulement. Le téléphone de style DA (6110:784) ou l'iPhone réaliste (6251:386 ; les téléphones pâles à côté sont facultatifs). L'iPhone réaliste seulement s'il est la seule illustration visible à l'écran ; sinon le téléphone DA.
+- **Lumière dans les cases** : seulement dans un processus avec iPhones réalistes, rayons derrière, dans les cases.
+- **Cadre double (6110:754) et socle (6110:755)** : à envisager pour donner du volume à l'objet principal ; pas obligatoires.
+- **Câble à segment actif (6175:443)** : permis sur les liens, mélangeable avec les liens à rond. Il peut avoir le rond blanc au bout (ajouter une ellipse 8 px blanche, ombre de la jointure, à cheval sur le bord de la carte, sous elle).
+- **Connexion active verte (6175:444)** : seulement si le brief la demande et que Louis l'a validée ; une seule, avec un arc vert sur le contour de la tuile (modèle 6110:771).
+- **Coin corné** : toujours la pièce de la banque, vérifié en capture.
+
+## Retours de Louis du 06/12 (après Nodal v2)
+Règles complètes : `../brief-illustration/references/regles.md` (R37 à R40), `exemples.md` (E46 à E48).
+- **Éléments importants reliés** (agents, outils branchés) : `create_instance` du composant complet 6110:778 (tuile d'icône, celui du logo Facebook), redimensionné (48 px), logo masqué (« SVGRepo_iconCarrier »), puis l'icône Heroicons au trait **en couleur** posée par-dessus, centrée, une couleur par élément. Jamais la plaque 6245:449 + pastille 6245:450 simplifiées. La pastille plate grise reste pour les détails d'une interface.
+- **Jointures** : toujours en dessous, sous les cartes comme sous les tuiles et les icônes plates (R38, R26).
+- **Double bordure seule** : possible sur l'élément où se passe l'action (souvent celui sous le curseur), sans socle. Retirer l'ombre de la carte posée dedans (le cadre double a déjà la sienne).
+- **Téléphone DA** : masquer le cadre blanc intérieur (6110:505) par défaut ; il ne sert que pour poser une interface.
+- **Référence sous l'illustration** : poser sous chaque illustration l'image de référence du brief (`import_image` ; une illustration de la Nappe, ou la case recadrée) avec une légende « Référence : <id ou titre> · <lien du site s'il est connu> ». Si le brief cite une grille entière ou une illustration de la Section 1, le signaler à Louis (E49).
+
+## Retours de Louis du 07/12 (il a corrigé les 3 v4 Nodal dans Figma)
+Règles complètes : `../brief-illustration/references/regles.md` (R41 à R45), `exemples.md` (E51 à E53). Ses versions corrigées sont les modèles : 04-B v4 `6286:2076`, 04-D v4 `6286:2203`, 06-A v4 `6286:2266` (page 6279:212).
+- **Icônes selon leur place** : éléments séparés importants (agents en haut d'un schéma) → rond blanc à ombres, cloner `6295:411` (38 px, icône couleur 18 px) ; fonctions d'une liste → tuile 6110:778 avec icône couleur ≈ 38 % de la tuile (modèle `6295:501`) ; détails dans une carte → pastille plate grise, **icône grise**, jamais en couleur.
+- **Liens d'un vers plusieurs** : un seul vecteur, coins extérieurs arrondis (≈ 7 px), trait 1 px #CECBCA : `import_svg` du tracé de `6295:425` (dans `references/banque.md`) adapté aux écarts, jamais des rectangles de 1 px. Le câble actif se pose sur une branche de ce tracé.
+- **Tags** : agrandir le tag entier avec la carte (`resize_nodes` sur le tag, pas seulement le texte) : ≈ 26 px de haut dans une rangée de 64 px.
+- **Menu + contenu** : un panneau de fond pour le menu (#EEE7DF à 50 %, pleine hauteur) d'où la ligne sortie déborde ; l'interrupteur de la ligne sortie **dans** la pilule ; les éléments d'une même colonne alignés à gauche.
+- **Ne pas tout reprendre** : avant de poser un élément de la référence, se demander s'il sert l'idée et quelle pièce de la DA le dit ; sinon l'enlever.
 
 ## Interdits
 - Cloner une illustration entière de la Section 1, ou en reconstruire une.

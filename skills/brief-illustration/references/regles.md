@@ -141,6 +141,7 @@ Les grandes surfaces restent neutres (sable, blanc, beige). La couleur est rése
 
 ### R21. Une icône n'est jamais posée nue (O12)
 Toute icône ou logo est dans une tuile ou une pastille (rayon 8 à 12, ombre douce). Un seul trait de couleur par icône.
+- **Nuance du 05/12 (R31)** : à l'intérieur d'une interface, d'un document ou d'une liste, la tuile est la pastille ronde plate de Louis (icône au trait), pas la tuile bombée.
 
 ### R22. Chiffres précis plutôt que ronds (O15)
 86 %, 127 h, 37 plutôt que 100 % ou 10 h.
@@ -174,16 +175,116 @@ Si un cadre ne contient qu'un autre cadre, et ne le sépare d'aucun autre élém
 - Un cadre extérieur n'est justifié que s'il **regroupe plusieurs choses** (ou sépare l'objet de son contexte). Dans le brief, chaque case dit ce qu'elle contient ; si la réponse est « une autre case », on fusionne.
 - Ne pas confondre avec les cartes **empilées** (R7) ou le cadre double de la banque (6110:754), qui sont des objets, pas des cases vides.
 
-### R26. Les liens passent dessous, ombres comprises (à écrire dans le brief)
-Les traits qui relient les objets sont **sous tout** : sous les cartes **et sous leurs ombres**. On ne doit jamais voir l'ombre d'une carte posée sur un trait. Le brief donne l'ordre des couches du fond vers l'avant : contexte flou, **liens**, puis objets (avec leurs ombres), puis curseurs et infobulles.
+### R26. Les liens sont tout au fond (à écrire dans le brief)
+Les traits qui relient les objets sont **tout au fond** : sous les cartes **et sous leurs ombres**. Une ombre peut donc passer sur un trait, c'est normal (précisé par Louis le 04/12). Ce qui est faux, c'est un trait dessiné par-dessus une carte ou par-dessus son ombre. Le brief donne l'ordre des couches du fond vers l'avant : contexte flou, **liens**, puis objets (avec leurs ombres), puis curseurs et infobulles.
 
-### R27. Le bon téléphone au bon moment
-Louis a réuni dans Figma une banque de téléphones de tous types (écran verrouillé, application ouverte, notification, conversation, flou…). Le brief **choisit le type de téléphone qui correspond au contexte** : écran verrouillé pour une notification isolée, application ouverte pour une action, téléphone estompé pour un décor, etc., et nomme la pièce.
-- **Section « processus » avec plusieurs illustrations** : utiliser le téléphone **le plus réaliste** pour la première, puis **le même modèle** partout dans la section. Dans une même section, un seul style de téléphone (changer de téléphone d'une étape à l'autre se voit comme une erreur de cohérence).
+### R27. Le bon téléphone au bon moment (corrigé le 06/12 par R33)
+Louis a réuni dans Figma une banque de téléphones de tous types (écran verrouillé, application ouverte, notification, conversation, flou…). Le brief **choisit le type de téléphone qui correspond au contexte** : écran verrouillé pour une notification isolée, application ouverte pour une action, téléphone estompé pour un décor, etc., et nomme la pièce (tableau des téléphones : `../../illustrateur/references/banque.md`, « Pièces à cloner »).
+- **[06/12, voir R33]** Le téléphone réaliste n'est permis que s'il est **seul à l'écran** (aucune autre illustration de style DA visible en même temps). Sinon, le téléphone de style DA.
+- **Section « processus » avec plusieurs illustrations** : **le même modèle** partout dans la section. Dans une même section, un seul style de téléphone (changer de téléphone d'une étape à l'autre se voit comme une erreur de cohérence).
 - Dans une page où le téléphone est un décor flou, un téléphone simple suffit.
 
-### R28. Lumière : permise dans un processus
+### R28. Lumière : permise dans un processus (précisé le 06/12)
+**[06/12]** Pas par défaut : seulement dans des cas précis. Le cas validé : une section « comment ça marche » / processus avec les **iPhones réalistes**, où l'on met les rayons de lumière **derrière, dans les cases**. Pour les textures de fond et la lumière, « ça dépend du truc » : se demander à chaque fois si le cas s'y prête, et le dire dans le brief.
 Pour les sections « processus » (étapes), on peut utiliser **le système des lumières** (barres de lumière de `illustration-systeme/motifs/TEXTURES.md`) sous le contenu, pour relier visuellement les étapes ou pour poser le décor. Cela ne contredit pas l'interdit de la lueur au milieu d'une illustration : la lumière est un **décor de section**, jamais un halo sur un objet.
 
-### R29. Plus de micro-couleurs
+### R29. Plus de micro-couleurs (nuancé le 06/12)
+**[06/12]** Louis est d'accord, mais pas trop : sur 6019:357, la zone des appels en a peut-être un peu trop. Varier la dose d'une illustration à l'autre.
 Pour ajouter du détail sans ajouter d'éléments : de **petites touches de couleur** (pastille d'état, coche, point de statut, surlignage, avatar pastel, trait fin). Plus qu'avant. **Nuance avec R20** : les grandes surfaces restent neutres ; c'est le **nombre de petites touches** qui augmente, pas la taille des aplats.
+
+## [05/12/2026] Tags et icônes d'interface
+### R30. Les tags d'état : ceux de la banque, jamais refaits
+Un état ou un statut écrit dans une illustration (« Payée », « Relancée », « En attente », « Occupé », « Validé »…) se pose avec **un tag de la banque de Louis** (section « tag », page `6261:549`, nœud `6264:216`, voir `../../illustrateur/references/banque.md`). On ne fabrique jamais un autre tag ou une autre pastille d'état. Les coches aussi viennent de ces tags.
+- **Le plus courant : le tag gris.** Avec le **rond qui tourne** pour ce qui est en cours ou en attente (relance envoyée, en attente, occupé, en cours) ; avec la coche grise ou le point gris pour le reste.
+- **Bleu** : rare, seulement quand c'est **validé** (payé, confirmé, signé), avec la coche bleue.
+- **Vert, violet, orange** : plus rares encore, quand l'idée demande vraiment de distinguer des catégories.
+- Ne pas confondre avec R11 : R11 refuse les étiquettes de récap ajoutées par réflexe (« ×3 », « 3 clics ») ; R30 dit quelle forme prend un **état réel**.
+
+### R31. Icônes d'interface : pastille plate au trait
+Quand une icône est un **détail à l'intérieur** d'une interface, d'un document, d'une liste ou d'une statistique (la ligne d'un calcul, un type de message, une rangée), elle se pose dans la **pastille ronde plate** de Louis (`6264:409` : rond 32 px sable #F3F0ED, sans ombre ni contour, icône de 16 px au trait #333333). L'icône est une icône **Heroicons au trait (outline)**, jamais pleine (solid).
+- Les tuiles bombées à grosse ombre (6110:778, tuile d'icône) sont gardées pour les icônes qui **sont** un sujet : la fonction ou la fonctionnalité qu'on montre, un objet posé seul dans l'illustration. Dans une interface, elles chargent tout.
+- Une icône de couleur différente par ligne (orange, violet, vert) est à éviter dans ce cas : toutes au même gris.
+- **Agents, outils, services, catégories** (« Compta », « Relances », « Planning »…) : même pastille plate avec une icône Heroicons au trait qui dit le métier (calculatrice, enveloppe, calendrier). **Jamais d'avatar inventé** : pas de rond pastel avec la marque ou un logo dedans, ni une couleur par agent pour les distinguer. Les photos de profil (PP) de vraies personnes restent des photos. (Retour de Louis du 05/12, sur les illustrations Nodal.)
+- Exemple de Louis : le calcul du temps rendu (04/12). Les quatre lignes avaient chacune une tuile bombée colorée : trop chargé. Il fallait quatre pastilles plates grises.
+
+### R32. Inter Tight Medium, peu de gras
+Les textes d'une illustration sont en **Inter Tight**, comme le site modèle (sur la page Design : environ 1 470 textes en Inter Tight Medium, 230 en SemiBold, un seul en Bold).
+- **Medium partout par défaut** : noms, lignes, montants, messages, boutons, tags.
+- **SemiBold rarement** : au plus une ou deux choses par illustration, celles qui portent l'info clé (le chiffre clé, le titre de la carte centrale). Jamais tous les noms d'une liste, jamais tous les montants.
+- **Bold jamais.**
+- La hiérarchie se fait d'abord par la taille et la couleur (#1A1A1A, #595959, #707070), pas par la graisse.
+- DM Mono reste pour les surtitres et les petites étiquettes techniques.
+
+## [06/12/2026] Retours de Louis sur la page Règles (série 8)
+### R33. Téléphones : deux représentations seulement
+Il n'existe que deux façons de dessiner un téléphone :
+1. **Le téléphone de style DA** (6110:784 : bord beige, écran blanc arrondi, dessiné comme les autres pièces).
+2. **L'iPhone réaliste** (une image à bord métal : 6251:386, scène 6248:257). Les téléphones pâles posés à côté (scène 6248:257) sont **possibles, pas obligatoires**.
+- **L'iPhone réaliste seulement quand il est seul dans le champ de vision** : quand on regarde l'écran (le viewport), c'est la seule illustration visible. Dès qu'une autre illustration de style DA est visible en même temps (bento, grille de cases, section voisine à l'écran), c'est le téléphone de style DA.
+- Le brief dit lequel, et pourquoi (ce qui est visible autour).
+- Remplace la ligne de R27 « le plus réaliste à la première étape ».
+
+### R34. Cadre double et socle : du volume, pas une obligation
+Le **cadre double** (6110:754, carte posée dans un cadre beige) et le **socle / patte du bas** (6110:755) n'ont plus été utilisés dans les dernières générations. Ils ne sont pas obligatoires, mais on peut s'en servir pour **représenter un objet et lui donner du volume** (une fenêtre posée sur quelque chose). À envisager à chaque brief pour l'objet principal ; pas à chaque fois (R23).
+- Ne pas confondre avec la case dans une case (R25) : le cadre double est un objet en relief, pas une case vide autour d'une autre.
+
+### R35. Câble à segment actif : permis
+Le **câble avec segment actif** (6175:443 : câble gris dont un morceau est bleu) se pose sur les liens qui relient deux choses : il montre le flux en cours. Il sera animé plus tard par un agent d'animation, donc il a sa place dès le dessin.
+- On peut mélanger, dans une même illustration, un lien à rond au bout (R15) et un câble à segment actif.
+- **[06/12] Le câble actif peut aussi avoir le rond blanc au bout** (la même jointure que le câble droit : rond blanc de 8 px, ombre légère), quand ça correspond. Le composant n'en a pas : poser un rond à chaque bout, sous la carte ou la tuile (R38), à cheval sur son bord pour qu'on en voie la moitié.
+
+### R36. Connexion active verte : très rare, avec l'accord de Louis
+La **connexion active verte** (6175:444, trait vert lumineux) est marquée dans Figma « à n'utiliser qu'avec l'accord de Louis ».
+- Seulement pour une **connexion très forte** que l'illustration doit montrer. Exemple de Louis : tout passe par ton Gmail (l'agent envoie les mails depuis ton Gmail, il est branché dessus).
+- Quand on l'utilise : le trait vert **et** une partie du contour de la tuile en vert (un arc de l'anneau, pas tout le tour), comme la tuile Gmail de la banque (6110:771, fiche 6110:624).
+- **Une seule par illustration.** Jamais plusieurs traits verts.
+- Dans le brief : la proposer comme option à valider, jamais comme piste par défaut.
+
+### Rappel du 06/12 : les coins cornés
+Toujours faire attention au coin corné (R24, E37) : c'est l'erreur qui revient. Cloner la page à coin corné de la banque, ne pas la redessiner, et vérifier le coin en capture avant de livrer.
+
+## Retours du 06/12 (après les 3 illustrations Nodal v2)
+
+### R37. Les éléments importants qu'on relie : la tuile d'icône en couleur
+Quand des éléments **importants** sont reliés entre eux (des agents, des outils branchés, les acteurs de l'illustration), on n'utilise pas la pastille plate grise : on prend la **tuile d'icône complète de la banque, le composant 6110:778** (DA / Objet / Tuile d'icône, fiche 6110:629, celui avec le logo Facebook) : plaque à contour dégradé et ombres intérieures, anneau, tuile blanche à plusieurs ombres. **On ne change que l'icône à l'intérieur** : masquer le logo (calque « SVGRepo_iconCarrier ») et poser par-dessus une icône Heroicons au trait **en couleur**, centrée.
+- **Pas la version simplifiée** (plaque 6245:449 + pastille 6245:450) : elle est trop pauvre à côté (erreur du 06/12).
+- C'est plus propre et ça met ces éléments en valeur.
+- **Une couleur d'icône par élément** (violet, bleu, orange, vert, rose…), comme dans la fiche : ça apporte la diversité de couleurs (R29). La plaque et la pastille restent neutres.
+- La pastille plate grise (R31) reste pour les **détails** dans une interface : lignes d'un menu, d'une liste, d'un document.
+- Nuance de R31 et E45 : les agents ne sont plus en pastille plate grise quand ils sont reliés et importants. Toujours jamais d'avatar inventé.
+
+> **[07/12] Nuancé par R41** : pour les éléments séparés et importants, Louis préfère maintenant le **rond blanc d'icône** ; la tuile 6110:778 reste pour les fonctions rangées dans une liste.
+
+### R38. Les jointures restent sous les cartes et les tuiles (annulé puis tranché le 06/12)
+Louis avait d'abord demandé que le rond au bout d'un lien passe au-dessus des icônes plates, puis l'a retiré : **la jointure reste en dessous, dans tous les cas**, sous les cartes, sous les tuiles d'icône et sous les icônes plates. R26 s'applique sans exception.
+
+### R39. La double bordure seule, sur l'élément qui compte
+Le cadre double (6110:754) et le socle (6110:755) peuvent aller ensemble, mais la **double bordure peut aussi se mettre seule** sur une carte qui a une ombre, pour faire ressortir **l'élément le plus important** de l'illustration : **là où se passe l'action**, en général l'objet sur lequel est le curseur (par exemple le menu où l'on clique « Mettre en pause »), pas un élément voisin choisi au hasard.
+- Une possibilité à comprendre, pas une obligation : un seul élément, pas toutes les cartes.
+
+### R40. Le téléphone DA : l'écran blanc intérieur n'est pas là par défaut
+Le téléphone de style DA (6110:784) contient un cadre blanc arrondi (« Frame 2147261224 », 6110:505) dans l'écran. **Il n'est pas là de base** : c'est une aide pour poser une interface (une appli, un menu, un écran). Pour un écran de verrouillage ou des notifications, le **masquer** : la date, l'heure et les notifications se posent directement sur l'écran beige.
+
+## Retours du 07/12 (Louis a corrigé les 3 illustrations Nodal v4 dans Figma)
+
+### R41. Trois façons de poser une icône, selon sa place
+Louis a refait les icônes des v4. La règle se lit d'après **où est l'icône** :
+1. **Les éléments séparés et importants** (posés seuls, reliés entre eux, en haut d'un schéma : les agents, les outils qu'on branche) : le **rond blanc à ombres** (modèle Louis `6295:411` dans 04-B v4 : rond 38 px, blanc, rayon 100, padding 10, ombres beiges en couches, icône Heroicons au trait **en couleur** de 18 px). Louis l'utilise rarement, il faut **beaucoup plus** le prendre dans ce cas. Il remplace la tuile d'icône de R37 pour ces éléments.
+2. **Les fonctionnalités rangées dans un ensemble** (rangées d'une liste, cartes empilées, chaque ligne est une fonction) : la **tuile d'icône 6110:778** (modèle Louis `6295:501` dans 04-D v4 : tuile 54 px, logo masqué, icône au trait en couleur de 20 px, soit ≈ 38 % de la tuile, plus grosse qu'avant).
+3. **Les détails à l'intérieur d'une carte** (lignes d'un document, d'un tableau, d'une réponse) : la **pastille plate grise** (R31 : rond #F3F0ED, icône au trait **grise**). **Jamais d'icône en couleur dans une carte** : c'était l'erreur de 04-B v4 (icônes d'agents orange, vert, violet dans les lignes de la réponse).
+
+### R42. Les liens d'un vers plusieurs : un seul tracé, aux coins arrondis
+Quand un lien part d'un point et se divise vers plusieurs cibles (une barre et des descentes), c'est **un seul tracé vectoriel**, pas des rectangles de 1 px posés bout à bout. Les coins extérieurs sont **arrondis** (rayon ≈ 7 px), comme dans le tracé de Louis `6295:425` (04-B v4) :
+`M0.5 74V65C0.5 61.134 3.634 58 7.5 58H45 M249 74V65C249 61.134 245.866 58 242 58H205 M205 58V74 M205 58H125 M45 58V74 M45 58H125 M125 58V0`, trait 1 px #CECBCA.
+- Le **câble à segment actif** (bleu, R35) se pose **sur ce même tracé**, sur une de ses branches, pas comme un morceau à part au milieu.
+
+### R43. Les tags suivent la taille de ce qui les porte
+Un tag n'a pas une taille fixe (18 px de haut partout). Il **s'agrandit avec la carte** : dans une grande rangée (04-D v4, rangée de 64 à 88 px), Louis l'a passé à 26 px de haut, et le tag bleu de la rangée principale à ≈ 33 px, texte compris. Garder les proportions du tag (agrandir le composant entier), pas seulement le texte.
+
+### R44. Ce que la case « emporte » et ce qui la sépare
+- **Un menu latéral est un onglet** : quand une illustration montre une colonne de menu et une zone de contenu, la colonne a son **fond à elle** (Louis : panneau pleine hauteur #EEE7DF à 50 %, 270 px de large dans 06-A v4), et la ligne sortie **déborde** de ce panneau. Sans ce fond, on ne voit plus qu'il y a deux espaces.
+- **La case sortie emporte son contrôle** : l'interrupteur, le bouton ou la case à cocher de la ligne sortie est **dans** la pilule, pas posé à côté.
+- **Alignements** : les éléments empilés d'une même colonne (carte contact, aperçu du mail, tag d'état) partagent le même bord gauche.
+
+### R45. Reprendre la référence, mais pas tout
+Suivre la structure de la référence (E50) ne veut pas dire reprendre **chaque** élément. Pour chaque élément de l'image, se demander : **est-il utile à notre idée ?** et **comment le dire dans le style de la DA ?** Certains éléments, repris tels quels, ne vont pas avec le style : les remplacer par la pièce de la DA qui joue ce rôle, ou les enlever. Dans le tableau « De l'image à notre illustration », une colonne dit « on garde ? » avec la raison.

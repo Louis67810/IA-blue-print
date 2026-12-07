@@ -26,6 +26,7 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 ## A. Heros (ouvrir la page)
 
 ### L01 · Hero centré + démo dessous
+> **[07/12] Retirée de la banque par Louis.** Pour un hero centré avec démo dessous, suivre R2 (hero corrigé par Louis, 6182:27).
 - **Idée** : une promesse + une action, le produit en preuve.
 - **Structure** : badge → titre 48 (2 lignes) → intro → paire de boutons → grande fenêtre de démo (1140 × 486) qui passe par-dessus le trait de fin de hero ; motif de tuiles dans les colonnes extérieures + ombre de store.
 - **Contenu** : titre 5 à 9 mots, intro ≤ 2 lignes, 2 boutons (action + secondaire).
@@ -304,6 +305,7 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 ### L71 · Culture : carte indigo + photos inclinées
 - **Source** : T `culture` 4001:50364.
 ### L72 · Équipe : 3 cartes portrait
+> **[07/12] Retirée de la banque par Louis.** Ne plus la prendre.
 - **Source** : T `equipe` 6029:13168.
 ### L73 · Présence mondiale : 2 cartes plan + adresse
 - **Source** : T `presence-mondiale` 4001:50324.
