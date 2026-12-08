@@ -18,7 +18,7 @@ Chaque skill est une pièce avec des entrées et une sortie. On les relie quand 
 
 ### `mise-en-page` · la structure
 - **Entrée** : une copie (page ou section) ; une capture ou une section à refaire ; une section Figma sélectionnée.
-- **Sortie** : sections réelles dans Figma, illustrations en emplacements vides à la bonne taille, et `emplacements.md`.
+- **Sortie** : sections réelles dans Figma, illustrations en emplacements vides à la bonne taille, et `emplacements.md`. **Ou en web** (08/12) : la même page en HTML avec la banque de sections convertie (`mise-en-page/web/page.py`, voir son `LISEZ-MOI.md`).
 - **S'en servir quand** : les mots existent et il faut leur donner une forme.
 - **Pas quand** : la section est déjà montée et il ne manque qu'une image.
 - (Choisir une structure selon l'idée : `layouts.md`, `banque-sections-projet.md`.)
@@ -32,14 +32,14 @@ Chaque skill est une pièce avec des entrées et une sortie. On les relie quand 
 
 ### `illustrateur` · le dessin
 - **Entrée** : un brief ; **une image** (capture, référence, croquis) à refaire dans la DA ; une image **+** un texte (l'image donne la structure, le texte donne le sens) ; une illustration Figma **+** un retour.
-- **Sortie** : l'illustration dans Figma, en calques modifiables, à la taille demandée.
+- **Sortie** : l'illustration dans Figma, en calques modifiables, à la taille demandée. **Ou en web** (08/12) : la même illustration en HTML/SVG avec les mêmes pièces (`illustrateur/web/kit.py`, voir son `LISEZ-MOI.md`), quand Louis la veut sur un site ou que Figma n'est pas ouvert.
 - **S'en servir quand** : on sait quoi montrer et il faut le dessiner.
 - **Pas quand** : il n'y a qu'un titre ou un bénéfice, sans image ni brief : l'idée manque, voir `brief-illustration`.
 
 ### `illustration-systeme` · textures, rendu HTML, bibliothèque
 - **Entrée** : un cadre Figma à habiller (tuiles bleues, barres de lumière) ; une scène voulue en HTML ou en image.
 - **Sortie** : textures posées à la taille exacte ; ou une scène HTML / PNG / SVG.
-- **S'en servir quand** : il faut un décor de hero, ou une illustration **hors** de Figma.
+- **S'en servir quand** : il faut un décor de hero, ou une scène libre **hors** de Figma. Une illustration de la DA sur le web passe plutôt par `illustrateur` (kit web : mêmes pièces que Figma).
 - **Pas quand** : on veut une illustration dans Figma : c'est `illustrateur`, qui peut venir chercher ici une technique.
 
 ### `ruff-visuels-linkedin` · visuels LinkedIn
@@ -84,6 +84,7 @@ Le chemin est libre, ces points ne le sont pas : ce sont des décisions de Louis
 - **La vérité** : aucun chiffre, client, avis ou résultat inventé. Cela vaut aussi pour les **fonctions du produit, les délais et les promesses** (« prêt en une après-midi », « propose le créneau à un autre ») : partir de ce que Louis a dit que le produit fait. Une fonction qu'on suppose se signale à côté, et l'histoire ne doit pas reposer dessus. Ce qui manque s'écrit « à fournir ».
 - **La copie de Louis** : on ne la remplace pas en douce. Si c'est elle le problème, le dire et **proposer mieux à côté** (une ou deux versions concrètes, sans preuve inventée), puis continuer avec sa préférée en hypothèse. Signaler sans proposer n'aide pas.
 - **Figma** : vérifier qu'on est dans le bon fichier, cloner les vrais composants, ne rien supprimer du travail existant, textures uniquement avec leurs outils et à la taille exacte. Suivre la marche technique du skill concerné.
+- **Web** : composer avec les pièces et sections du kit (`kit.py`, `page.py`), jamais refaire une pièce à la main en CSS ; contrôler avec la capture (`rendu`) comme dans Figma.
 - **La taille de l'emplacement** : elle change l'idée elle-même. La connaître avant de chercher une image, quand l'image va dans une mise en page.
 
 ## Banques

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="597" viewBox="0 0 569 597">
+<defs><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient><linearGradient id="fr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient></defs>
+<rect width="569" height="597" fill="#F5F3F0"/>
+<text x="10" y="14" font-family="monospace" font-size="9" fill="#B5AEA6">1C · réf. figma-16-02 · 569 × 597 · plan, pas illustration</text>
+<circle cx="284" cy="300" r="90" fill="none" stroke="#D6D0C8" stroke-width="1" opacity="0.6"/>
+<circle cx="284" cy="300" r="150" fill="none" stroke="#D6D0C8" stroke-width="1" opacity="0.45"/>
+<circle cx="284" cy="300" r="210" fill="none" stroke="#D6D0C8" stroke-width="1" opacity="0.3"/>
+<circle cx="284" cy="300" r="270" fill="none" stroke="#D6D0C8" stroke-width="1" opacity="0.2"/>
+<line x1="242" y1="300" x2="326" y2="300" stroke="#CECBCA" stroke-width="1" opacity="1"/>
+<line x1="307" y1="300" x2="326" y2="300" stroke="#4FB4F2" stroke-width="2" opacity="1"/>
+<rect x="28" y="186" width="186" height="176" rx="12" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="0.3"/>
+<rect x="42" y="199" width="186" height="176" rx="12" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="0.6"/>
+<rect x="56" y="212" width="186" height="176" rx="12" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<rect x="68" y="224" width="162" height="92" rx="8" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="126" y="238" width="44" height="56" rx="4" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<text x="148" y="307" font-family="Inter Tight, Inter, sans-serif" font-size="9.5" font-weight="500" fill="#707070" text-anchor="middle" opacity="1">F-4471.pdf</text>
+<text x="72" y="344" font-family="Inter Tight, Inter, sans-serif" font-size="13" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Durand Matériaux</text>
+<text x="72" y="362" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start" opacity="1">Facture de décembre</text>
+<circle cx="284" cy="300" r="23" fill="#FFFFFF" stroke="#DCD5CC" stroke-width="1" opacity="1"/>
+<circle cx="284" cy="300" r="9.66" fill="none" stroke="#2E9E5B" stroke-width="2" opacity="1"/>
+<text x="284" y="342" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="middle" opacity="1">Compta</text>
+<rect x="326" y="212" width="186" height="176" rx="12" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<text x="342" y="240" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Écriture d'achat</text>
+<rect x="342" y="252" width="51.599999999999994" height="20" rx="10.0" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="351" cy="262.0" r="3.5" fill="none" stroke="#595959" stroke-width="1.4" opacity="1"/>
+<text x="358" y="265.5" font-family="Inter Tight, Inter, sans-serif" font-size="9.5" font-weight="500" fill="#595959" text-anchor="start" opacity="1">Saisie</text>
+<text x="342" y="300" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Durand Matériaux</text>
+<text x="342" y="322" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start" opacity="1">HT</text>
+<text x="496" y="322" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#1A1A1A" text-anchor="end" opacity="1">1 070,50 €</text>
+<text x="342" y="342" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start" opacity="1">TVA</text>
+<text x="496" y="342" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#1A1A1A" text-anchor="end" opacity="1">214,10 €</text>
+<rect x="342" y="360" width="120" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="342" y="372" width="90" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="1"/>
+</svg>

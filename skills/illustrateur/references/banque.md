@@ -44,7 +44,7 @@ Tous font 18 px de haut, rayon plein, texte de 9 px. Fond = la couleur à 20 %, 
 |---|---|---|---|
 | 6264:409 | rond sable #F3F0ED, sans ombre, icône 16 px #333333 | 32 × 32 | **toute icône qui est un détail dans une interface, un document, une liste, un calcul**. Remplacer l'icône par une icône **Heroicons au trait** (outline, jamais solid), même gris pour toutes |
 
-L'icône d'exemple (enveloppe) vient de svgrepo. Les Heroicons ne sont pas encore dans le fichier : en attendant, importer le SVG outline avec `import_svg`, trait 1,5, couleur #333333, 16 px. Les tuiles bombées (6110:778, 6245:449 + 450) restent pour une icône qui est le sujet de l'illustration.
+L'icône d'exemple (enveloppe) vient de svgrepo. **[08/12] Les Heroicons sont dans `heroicons/outline/`** (à côté de ce fichier) : `python heroicons/heroicon.py <nom> #333333` puis `import_svg`, 16 px. Aucune autre bibliothèque. Les tuiles bombées (6110:778, 6245:449 + 450) restent pour une icône qui est le sujet de l'illustration.
 
 ## Pièces à cloner, relevées le 04/12/2026
 Ajoutées ou choisies par Louis. Ce sont de **simples cadres, pas des composants** : `clone_node`, puis déplacer la copie dans l'illustration. `create_instance` ne marche pas dessus. Ne jamais modifier l'original. Images : `banque/telephones-et-papier.jpg`, `banque/6245-419.jpg`, `banque/6110-21.jpg`.

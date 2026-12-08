@@ -9,6 +9,8 @@ Les fiches détaillées (structure, contenu, illustrations) sont dans `layouts.m
 - **ajoutée** dans la famille B, à côté de L15 : `image 7` (6182:6122) = texte à gauche (badge, grand titre, texte, **liste d'avantages en 2 colonnes à icônes**, 2 boutons) et une grande case illustrée à droite. C'est la version de référence de L15 ;
 - en dehors des familles : les sources des textures (6228:168, 6229:1446, 6230:5296) et les essais de tuiles / lumière (6229:2723, 4001, 4012, 4015) : ce sont des outils, pas des sections.
 
+**[08/12] Cloner depuis la fiche, jamais depuis la colonne « Section(s) de référence »** : les fiches 6182:NN sont passées au bleu ciel `#4FB4F2` ; les nœuds de référence du template (4001:, 6001:, 6027:) sont restés indigo. C'est ce qui a remis du violet dans la page Nodal v2. Bandes hachurées : seulement où la fiche en montre.
+
 **Ordre de priorité** : la famille R (Escale, corrigée par Louis) fait foi. Sauf R4 : sa structure est bonne, mais pas son fond sombre (pas de section sombre au milieu).
 
 | Famille | Code | Fiche Figma | Section(s) de référence |

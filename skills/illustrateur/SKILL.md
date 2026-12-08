@@ -1,6 +1,6 @@
 ---
 name: illustrateur
-description: Illustrateur de Louis. Dessine dans Figma (via Figwright) une illustration dans la DA, en composant les pièces de la banque de composants. Part d'un brief, ou d'une image (capture, référence, croquis) à refaire dans le style, ou d'une image avec un texte, ou d'une illustration existante à corriger. À utiliser quand Louis demande de dessiner, réaliser, refaire ou passer en Figma une illustration. S'il n'y a qu'un titre ou un bénéfice, sans image ni brief, l'idée se trouve d'abord avec brief-illustration. Pour une section entière, voir mise-en-page.
+description: Illustrateur de Louis. Dessine dans Figma (via Figwright), ou sur le web (HTML/SVG avec le kit web), une illustration dans la DA, en composant les pièces de la banque de composants. Part d'un brief, ou d'une image (capture, référence, croquis) à refaire dans le style, ou d'une image avec un texte, ou d'une illustration existante à corriger. À utiliser quand Louis demande de dessiner, réaliser, refaire ou passer en Figma ou en web une illustration. S'il n'y a qu'un titre ou un bénéfice, sans image ni brief, l'idée se trouve d'abord avec brief-illustration. Pour une section entière, voir mise-en-page.
 ---
 
 # Illustrateur
@@ -47,6 +47,7 @@ Le brief n'est pas tout : **l'image de référence est l'inspiration principale*
 |---|---|
 | `references/banque.md` | les 61 composants et les pièces à cloner (id, taille, origine, usage), les styles DA/…, les pièges Figma |
 | `references/banque/*.jpg` | les images de la page de la banque |
+| `web/` | **le kit web** : les mêmes pièces en HTML/SVG (`kit.py`, `pieces.json`, `catalogue.png`, `LISEZ-MOI.md`) |
 | `../brief-illustration/references/da.md` | la vision de la DA |
 | `../brief-illustration/references/regles.md` | les règles de Louis (R1 à R23, interdits) |
 | `../brief-illustration/references/da/*.jpg` | les illustrations de la Section 1, pour comparer |
@@ -59,6 +60,9 @@ Le brief n'est pas tout : **l'image de référence est l'inspiration principale*
 5. Faire une capture, la mettre à côté de **l'image de référence du brief** et de 3 illustrations de `da/` (et de l'image de départ s'il y en a une : même structure, aucun reste de son style), et vérifier : même style ? composition différente de toutes ? info clé lisible en 2 secondes ? rien de pauvre ? aucune règle enfreinte ?
 6. Corriger (2 tours au plus), puis montrer la capture à Louis.
 
+## Sortie web (08/12)
+Si Louis veut l'illustration **sur le web** (page HTML, site, sans Figma) ou si Figwright n'est pas ouvert, la même méthode s'applique avec le kit `web/` : mêmes pièces (exportées de la banque 6110:17 et vérifiées contre Figma), mêmes styles, mêmes règles. `create_instance` devient `il.piece(slug, x, y, …)` ; la capture de contrôle est `il.rendu(...)`. Tout est dans `web/LISEZ-MOI.md` ; les slugs se voient sur `web/catalogue.png`. Une illustration déjà dessinée dans Figma passe en web avec `web/outils/figma_vers_web.py` (moins de 1 % d'écart sur les deux essais Nodal). Quand la banque Figma change, refaire le kit (`web/LISEZ-MOI.md` § « Mettre à jour »).
+
 ## Retours de Louis du 04/12 (après les six illustrations Délesto)
 Règles et contre-exemples complets : `../brief-illustration/references/regles.md` (R24 à R29) et `exemples.md` (E36 à E41).
 - **Pages et documents** : reprendre le papier à coin corné de la banque (« Pièces à cloner » dans `banque.md`), sans le redessiner (découpe et pli de même taille, sinon le pli dépasse). Pas de ticket de caisse : une facture est un document, au besoin à bas déchiré en petits triangles.
@@ -67,6 +71,17 @@ Règles et contre-exemples complets : `../brief-illustration/references/regles.m
 - **Téléphones** : les téléphones réalistes de Louis (tableau dans `banque.md`, image `banque/telephones-et-papier.jpg`) servent à choisir le bon type selon le contexte. Dans une section processus, le plus réaliste, le même pour toutes les étapes.
 - **Lumières** : pour un processus, le système des lumières (`../illustration-systeme/motifs/TEXTURES.md`), sous le contenu.
 - **Micro-couleurs** : plus de petites touches (statuts, coches, avatars, surlignages) pour le détail ; les grandes surfaces restent neutres.
+
+## Retours de Louis du 08/12 (v3) : fond, ombres, curseur, cases
+- **Pas de fond derrière l'illustration** quand elle se pose sur une section (hero surtout) : retirer le remplissage de l'emplacement, l'illustration est un calque par-dessus la section. Seules les cases de grille gardent leur fond de case.
+- **Ombres coupées** : les emplacements sont souvent en `clipsContent` (overflow hidden) et tranchent les ombres des cartes près du bord. Avant de finir : `clipsContent` à faux, ou 40 px de marge. Vérifier en capture **chaque** illustration, à 1x, bords compris.
+- **Curseur nommé** : toujours le composant 6110:786 (flèche + étiquette rayon 8), texte et couleur changés dans l'instance. Jamais une flèche 6175:475 + un rectangle refait à côté.
+- **Pas de carré dans un carré** (R25) : une tuile carrée posée dans une case carrée (grille de postes 04-A) est refusée. Pour une grille ou une liste d'éléments, prendre des **éléments ronds** : rond blanc d'icône 6295:411 (icône Heroicons au trait, en couleur), sur des emplacements ronds ou sans case.
+
+## Retours de Louis du 08/12 (landing Nodal v2) : icônes et bleus
+- **Icônes : uniquement Heroicons outline**, rangées dans `references/heroicons/outline/` (324 icônes, v2.2.0, MIT). `python references/heroicons/heroicon.py <nom> <couleur>` donne le SVG pour `import_svg` ; `--liste <mot>` cherche un nom. Trait 1,5, jamais modifié. **Jamais de Lucide ni d'icône dessinée à la main** (la page Nodal v2 en avait : refusé).
+- **Couleur des icônes** : `#333333` dans une pastille plate (détail d'interface) ; dans un rond blanc ou une tuile (élément important), une couleur de la DA, une par élément.
+- **Bleus** : `#4FB4F2` (DA/Bleu) pour la marque, l'accent, le segment actif d'un câble, la barre mise en avant d'un graphique ; `#01A3E3` seulement à l'intérieur des tags bleus de la banque. **Aucun autre bleu** (`#4F8BF5`, `#2563EB`, indigo `#3745F1`…).
 
 ## Retours de Louis du 05/12 (après les trois nouveaux briefs)
 Règles complètes : `../brief-illustration/references/regles.md` (R30, R31) et `exemples.md` (E42, E43).

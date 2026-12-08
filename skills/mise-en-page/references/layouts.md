@@ -130,7 +130,7 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 
 ### L20 · Onglets d'étapes + carte coupée en 2
 - **Idée** : un processus en 4 étapes, une à la fois.
-- **Structure** : en-tête centré (500) → barre de 4 onglets (icône + libellé, actif en indigo pâle) → carte : à gauche « STEP 01 » + titre + texte + bouton, à droite illustration 569 × 442.
+- **Structure** : en-tête centré (500) → barre de 4 onglets (icône + libellé, actif sur fond `#4FB4F2` à 5 %, jamais indigo) → carte : à gauche « STEP 01 » + titre + texte + bouton, à droite illustration 569 × 442.
 - **Pour** : très clair ; un seul dessin visible.
 - **Contre** : les 3 autres étapes ne se voient pas en image fixe.
 - **Source** : T `etapes-onglets` 6001:1072, BL 6086:199. Densité moyenne.
@@ -145,7 +145,8 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 - **Idée** : une fonctionnalité expliquée, chiffres à l'appui.
 - **Structure** : case gauche illustration ; case droite surtitre + titre + texte + 3 mini-cartes + rangée de 3 chiffres séparés par des traits à jointures.
 - **Pour** : la rangée de chiffres à traits est très bien.
-- **Contre** : gauche/droite (seulement dans une case, avec l'accord de Louis).
+- **Contre** : gauche/droite (seulement dans une case, avec l'accord de Louis). Chiffres : seulement des chiffres donnés par le client.
+- **[08/12]** Les « 3 mini-cartes » sont des cartes (icône Heroicons + phrase courte), **jamais des pilules / tags** (« Heures gagnées · Tâches bouclées · Agents actifs » refusés par Louis).
 - **Source** : BL 6086:196. Densité riche.
 
 ### L23 · Démo large + carte témoignage sombre
@@ -257,7 +258,7 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 
 ### L51 · FAQ
 - **Idée** : lever les doutes.
-- **Structure** : en-tête centré → colonne 946 entre deux traits, 6 à 8 questions, une ouverte sur fond blanc, chevrons indigo → pied : avatars + 2 boutons.
+- **Structure** : en-tête centré → colonne 946 entre deux traits, 6 à 8 questions, une ouverte sur fond blanc, chevrons `#4FB4F2` (R7) → pied : avatars + 2 boutons.
 - **Pour** : toujours vers la fin, avant l'appel final.
 - **Source** : T `faq` 6027:1120. Densité moyenne.
 
@@ -275,9 +276,10 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 - **Structure** : en-tête centré + bascule Mensuel / Annuel → bande de 5 inclusions → 3 cartes d'offre (celle du milieu mise en avant) → chiffres → tableau de comparaison.
 - **Source** : T `tarifs` 6001:10682. Densité riche.
 
-### L61 · Bannière indigo
+### L61 · Bannière bleue (ex-« indigo »)
+- **[08/12]** Cloner la copie de la fiche **6182:70**, déjà en bleu ciel. Jamais le nœud du template 4001:23965 : il est encore indigo.
 - **Idée** : relance au milieu de la page.
-- **Structure** : carte indigo 1140 × 295 avec motif, titre blanc à gauche, bouton blanc à droite.
+- **Structure** : carte bleue `#4FB4F2` 1140 × 295 avec motif, titre blanc à gauche, bouton blanc à droite.
 - **Pour** : le bloc saturé qui donne du rythme (retour du 11/11).
 - **Source** : T `banniere-cta` 4001:23965. Densité légère.
 
@@ -315,8 +317,8 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 - **Source** : T `article` 4001:33395, `texte-legal` 4001:37167.
 
 ## I. Toujours présents
-### L80 · Navigation — T `navigation` 6001:21 (logo + 5–6 liens, actif en indigo souligné ; bouton sable + bouton noir).
-### L81 · Pied de page — T `pied-de-page` 6027:2763 (seule section sombre de la page).
+### L80 · Navigation — T `navigation` 6001:21 (logo + 5–6 liens, actif souligné en `#4FB4F2` ; bouton sable + bouton noir). **Partir de R1 (6182:26)**, marque bleue, jamais l'indigo du template.
+### L81 · Pied de page — **partir de R9 (6182:34)**, pas du template 6027:2763 (grand logotype indigo en bas, à ne plus mettre). Seule section sombre de la page.
 ### L82 · 404 — T `page-404` 4001:51299.
 
 ---

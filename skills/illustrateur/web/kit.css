@@ -1,0 +1,53 @@
+@font-face{font-family:'Inter Tight';src:url('polices/InterTight-VariableFont_wght.ttf') format('truetype');font-weight:100 900;font-display:block}
+@font-face{font-family:'Inter';src:url('polices/InterVariable.ttf') format('truetype');font-weight:100 900;font-display:block}
+@font-face{font-family:'DM Mono';src:local('DM Mono Medium'),local('DMMono-Medium'),url('polices/DMMono-Medium.ttf') format('truetype');font-weight:500;font-display:block}
+@font-face{font-family:'DM Mono';src:local('DM Mono'),local('DMMono-Regular'),url('polices/DMMono-Regular.ttf') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:'Switzer';src:local('Switzer Variable'),local('Switzer'),url('polices/Switzer-Variable.ttf') format('truetype');font-weight:100 900;font-display:block}
+:root{
+  --da-sable-fond:#F7F5F3;
+  --da-sable-creux:#F3F0ED;
+  --da-sable-fonce:#EFEBE7;
+  --da-trait:#D6D0C8;
+  --da-cable:#CECBCA;
+  --da-squelette:#ECE7E1;
+  --da-encre:#1A1A1A;
+  --da-texte:#595959;
+  --da-texte-secondaire:#707070;
+  --da-bleu:#4FB4F2;
+  --da-bleu-tag:#01A3E3;
+  --da-vert-curseur:#22B45E;
+  --da-pastel-orange:#F6DCC4;
+  --da-pastel-bleu:#D6E0F5;
+  --da-pastel-violet:#E3DAF3;
+  --da-pastel-rose:#F1D9D9;
+  --da-rouge-pale:#FBE4E1;
+  --da-gris-icone:#333333;
+  --da-blanc:#FFFFFF;
+  --ombre-carte-flottante:0px 10px 22px 0px rgba(96,65,36,0.1412), 0px 41px 41px 0px rgba(96,65,36,0.1216), 0px 91px 55px 0px rgba(96,65,36,0.0706), 0px 163px 65px 0px rgba(96,65,36,0.0196);
+  --ombre-rangee:0px 25.9px 25.9px -12.95px rgba(11,28,74,0.0392), 0px 6.48px 6.48px -3.24px rgba(11,28,74,0.0392), 0px 12.95px 12.95px -6.48px rgba(11,28,74,0.0392), 0px 3.24px 3.24px -1.62px rgba(11,28,74,0.0392), 0px 1.08px 1.08px -0.54px rgba(11,28,74,0.0392), 0px 0px 0px 1.08px rgba(1,71,255,0.0392);
+  --ombre-pilule:0px 10px 22px 0px rgba(104,90,74,0.4118), 0px 41px 41px 0px rgba(104,90,74,0.3608), 0px 92px 55px 0px rgba(104,90,74,0.2118), 0px 163px 65px 0px rgba(104,90,74,0.0588);
+  --ombre-pastille-de-marque:0px 1px 1px 0px rgba(8,67,103,0.251), 0px 3px 3px 0px rgba(8,67,103,0.149), 0px 5px 5px 0px rgba(8,67,103,0.051);
+  --ombre-jointure:0px 0px 1px 0px rgba(143,143,143,0.102), 0px 1px 1px 0px rgba(143,143,143,0.0902), 0px 3px 2px 0px rgba(143,143,143,0.051), 0px 5px 2px 0px rgba(143,143,143,0.0118);
+  --ombre-curseur:1px 2px 2.5px 0px rgba(0,0,0,0.2902), 4px 8px 4px 0px rgba(0,0,0,0.251), 8px 17px 5.5px 0px rgba(0,0,0,0.149);
+  --ombre-etiquette:0px 6px 14px 0px rgba(26,26,26,0.1608);
+  --ombre-relief-socle:0px 4.8px 5.65px 0px rgba(216,207,197,1), 0px 4.8px 0px 0px rgba(204,191,178,1), 0px 4.24px 0px 0px rgba(226,219,212,1), 0px 3.53px 0px 0px rgba(228,222,215,1), 0px 2.83px 0px 0px rgba(231,224,218,1), 0px 1.41px 0px 0px rgba(241,237,234,1), 0px 0.71px 0px 0px rgba(243,240,237,1), inset 0px 0.71px 0px 0px rgba(247,245,243,1);
+  --ombre-relief-creux:inset -1.84px -1.84px 4.3px 0px rgba(255,255,255,1), inset 1.84px 1.84px 4.3px 0px rgba(136,150,163,0.5804);
+}
+/* Une illustration = un cadre à la taille de l'emplacement ; tout dedans est en position absolue, en px Figma. */
+.illu{position:relative;overflow:visible;font-family:'Inter Tight',sans-serif;font-weight:500;color:var(--da-encre);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+.illu *{box-sizing:border-box}
+.illu .p{position:absolute}
+.illu img{display:block;max-width:none}
+.illu .t{margin:0}
+.illu .t-titre-ligne{font-family:'Inter Tight';font-weight:500;font-size:14px;line-height:normal;letter-spacing:0em;color:var(--da-encre)}
+.illu .t-secondaire{font-family:'Inter Tight';font-weight:500;font-size:11px;line-height:normal;letter-spacing:0em;color:var(--da-texte-secondaire)}
+.illu .t-micro{font-family:'Inter Tight';font-weight:500;font-size:9.5px;line-height:normal;letter-spacing:0em;color:var(--da-texte)}
+.illu .t-chiffre-cle{font-family:'Inter Tight';font-weight:600;font-size:34px;line-height:normal;letter-spacing:-0.03em;color:var(--da-encre)}
+.illu .t-mono{font-family:'DM Mono', monospace;font-weight:500;font-size:10px;line-height:normal;letter-spacing:0em;color:var(--da-texte)}
+/* Matières de base, pour fabriquer ce qui n'est pas dans la banque (comme les styles DA/… dans Figma) */
+.illu .carte{background:#fff;border-radius:14px;box-shadow:var(--ombre-carte-flottante)}
+.illu .rangee{background:#fff;border-radius:12px;box-shadow:var(--ombre-rangee)}
+.illu .pilule{background:#fff;border-radius:999px;box-shadow:var(--ombre-pilule)}
+.illu .creux{background:var(--da-sable-creux);box-shadow:var(--ombre-relief-creux)}
+.illu .squelette{background:var(--da-squelette);border-radius:999px}
+.illu .trait{background:var(--da-cable)}

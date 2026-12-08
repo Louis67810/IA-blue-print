@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="597" viewBox="0 0 569 597">
+<defs><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient><linearGradient id="fr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient></defs>
+<rect width="569" height="597" fill="#F5F3F0"/>
+<text x="10" y="14" font-family="monospace" font-size="9" fill="#B5AEA6">3A · réf. figma-39-01 · 569 × 597 · plan, pas illustration</text>
+<rect x="70" y="96" width="429" height="380" rx="14" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<circle cx="92" cy="116" r="4" fill="#E2DCD4" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="106" cy="116" r="4" fill="#E2DCD4" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="120" cy="116" r="4" fill="#E2DCD4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="144" y="120" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Messages clients</text>
+<line x1="70" y1="136" x2="499" y2="136" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<circle cx="98" cy="170" r="11" fill="#D9CFC4" stroke="#FFFFFF" stroke-width="1.5" opacity="0.55"/>
+<text x="118" y="174" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="0.55">Karim Benali</text>
+<rect x="214" y="163" width="46.0" height="20" rx="10.0" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="0.55"/>
+<circle cx="223" cy="173.0" r="3.5" fill="none" stroke="#595959" stroke-width="1.4" opacity="0.55"/>
+<text x="230" y="176.5" font-family="Inter Tight, Inter, sans-serif" font-size="9.5" font-weight="500" fill="#595959" text-anchor="start" opacity="0.55">Devis</text>
+<rect x="270" y="170" width="150" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="44" y="202" width="481" height="66" rx="14" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<circle cx="76" cy="235" r="15" fill="#D9CFC4" stroke="#FFFFFF" stroke-width="1.5" opacity="1"/>
+<text x="102" y="230" font-family="Inter Tight, Inter, sans-serif" font-size="13" font-weight="600" fill="#1A1A1A" text-anchor="start" opacity="1">Julie Lefèvre</text>
+<text x="102" y="248" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="start" opacity="1">Possible jeudi pour le chauffe-eau ?</text>
+<rect x="410" y="222" width="62.8" height="24" rx="12.0" fill="#E3F2FC" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="419" cy="234.0" r="3.5" fill="none" stroke="#01A3E3" stroke-width="1.4" opacity="1"/>
+<text x="426" y="237.5" font-family="Inter Tight, Inter, sans-serif" font-size="9.5" font-weight="500" fill="#01A3E3" text-anchor="start" opacity="1">Confirmé</text>
+<circle cx="98" cy="300" r="11" fill="#D9CFC4" stroke="#FFFFFF" stroke-width="1.5" opacity="0.4"/>
+<text x="118" y="304" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="0.4">Camille Roux</text>
+<rect x="230" y="300" width="160" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="0.35"/>
+<circle cx="98" cy="344" r="11" fill="#D9CFC4" stroke="#FFFFFF" stroke-width="1.5" opacity="0.25"/>
+<text x="118" y="348" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="0.25">Hugo Martin</text>
+<rect x="230" y="344" width="140" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="0.2"/>
+<rect x="60" y="360" width="450" height="120" fill="url(#fb)"/>
+<rect x="92" y="330" width="220" height="36" rx="18" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<circle cx="112" cy="348" r="14" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="112" cy="348" r="5" fill="none" stroke="#333333" stroke-width="1.4" opacity="1"/>
+<text x="132" y="352" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Créneau proposé · jeu. 14:00</text>
+<rect x="172" y="384" width="154" height="36" rx="18" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<circle cx="192" cy="402" r="14" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="192" cy="402" r="5" fill="none" stroke="#333333" stroke-width="1.4" opacity="1"/>
+<text x="212" y="406" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Ajouté à l'agenda</text>
+<rect x="252" y="438" width="220" height="36" rx="18" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<circle cx="272" cy="456" r="14" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="272" cy="456" r="5" fill="none" stroke="#333333" stroke-width="1.4" opacity="1"/>
+<text x="292" y="460" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Confirmation envoyée par SMS</text>
+</svg>

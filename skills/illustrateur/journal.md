@@ -129,3 +129,15 @@ Page Figma « Illustrations · Nodal · 3 briefs (05/12) » (6265:447). Cadres :
 ### Retour de Louis du 05/12 (illustrations Nodal)
 - Les agents (Ventes, Compta, Planning, Relances, Support, Veille) avaient des ronds pastel avec la marque dedans : pièce inventée, refusée. Remplacés dans 04-B, 04-D et 06-A par la pastille 6264:409 avec une icône Heroicons au trait (sac, calculatrice, calendrier, enveloppe, bulle, loupe). Anciens avatars masqués, pas supprimés. Modèle vide : 6267:724.
 - Coin corné pas tout à fait dans le coin (liseré blanc entre le pli et le bord) : 4001:1503 et 6244:309 décalés de 3 px, 04-D aussi. Nouvelle position pour 6244:309 : (droite − 118,3, haut + 116).
+
+### Retour de Louis du 08/12 (landing Nodal v2)
+- Icônes des illustrations prises dans un fichier Lucide maison (`icons.py`) au lieu de Heroicons : refusé. Les Heroicons outline sont maintenant dans `references/heroicons/` avec `heroicon.py`.
+- Bleu `#4F8BF5` utilisé pour les barres, les curseurs texte et les segments actifs : pas le bon. Bleu de la DA `#4FB4F2` seulement (et `#01A3E3` dans les tags).
+
+### Retour de Louis du 08/12 (landing Nodal v3)
+- 02-A (hero) : fond sable de l'emplacement posé sur les tuiles du hero, le titre « Devis sans réponse » semblait sur un carré. Fond retiré, l'illustration se pose directement sur la section.
+- 02-A : curseur fait d'une flèche 6175:475 + rectangle orange refait : refusé. Composant curseur nommé 6110:786.
+- Ombres tranchées par les emplacements en `clipsContent` : à régler sur toutes les illustrations.
+- 04-A « Un rôle par agent » : tuiles carrées dans des cases carrées = carré dans un carré (R25). À refaire avec des ronds blancs d'icône 6295:411.
+
+- 08/12 (v3, corrections faites) : hero 02-A sorti de son emplacement (groupe posé dans la section, plus de fond, ombres entières) ; curseur nommé 6110:786 élargi pour que l'étiquette « Agent Relances » ne soit pas coupée par l'instance ; 08-A carte arrière remontée pour garder son ombre. 04-A refait : grille de cases carrées masquée, remplacée par une rangée de disques ronds 6295:411 (Heroicons en couleur), l'agent choisi en grand disque à double bordure ronde, relié à ses rôles par un câble gris avec segment actif bleu. Astuce : on ne peut rien ajouter dans une instance, poser l'icône par-dessus.

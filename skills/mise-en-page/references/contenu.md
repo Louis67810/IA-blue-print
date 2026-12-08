@@ -40,7 +40,7 @@ Puis pause : Louis valide avant la phase B.
 ## 4. Rythme de la page
 - Jamais deux layouts de même forme à la suite ; alterner centré / scindé, riche / léger.
 - Au moins 6 layouts différents sur une page de 8 à 12 sections.
-- Un bloc saturé (bannière indigo L61) vers le milieu ; seul le pied de page est sombre.
+- Un bloc saturé (bannière L61, **en bleu `#4FB4F2` comme dans la fiche 6182:70, jamais indigo**) vers le milieu ; seul le pied de page est sombre.
 - Témoignages et FAQ vers la fin, juste avant l'appel final.
 - Une illustration n'apparaît qu'une fois par page ; deux illustrations voisines n'ont pas la même mécanique.
 

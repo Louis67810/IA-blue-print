@@ -1,0 +1,19 @@
+<svg width="20" height="405" viewBox="0 0 20 405" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-outside-1_6182_6993" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="405" fill="black">
+<rect fill="white" width="20" height="405"/>
+<path d="M0 0H19V405H0V0Z"/>
+</mask>
+<path d="M19 0H18V405H19H20V0H19Z" fill="#D6D0C8" mask="url(#path-1-outside-1_6182_6993)"/>
+<rect width="19" height="101.25" fill="#4FB4F2"/>
+<mask id="path-3-inside-2_6182_6993" fill="white">
+<path d="M0 101.25H19V202.5H0V101.25Z"/>
+</mask>
+<path d="M0 101.25H19V202.5H0V101.25Z" fill="#F3F0ED"/>
+<path d="M19 202.5V201.5H0V202.5V203.5H19V202.5Z" fill="#D6D0C8" mask="url(#path-3-inside-2_6182_6993)"/>
+<mask id="path-5-inside-3_6182_6993" fill="white">
+<path d="M0 202.5H19V303.75H0V202.5Z"/>
+</mask>
+<path d="M0 202.5H19V303.75H0V202.5Z" fill="#F3F0ED"/>
+<path d="M19 303.75V302.75H0V303.75V304.75H19V303.75Z" fill="#D6D0C8" mask="url(#path-5-inside-3_6182_6993)"/>
+<rect width="19" height="101.25" transform="translate(0 303.75)" fill="#F3F0ED"/>
+</svg>

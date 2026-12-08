@@ -22,6 +22,7 @@ La version de travail de ces fiches (entrée, sortie, quand, pas quand) est dans
 - `references/layouts.md` : environ 55 structures avec pour et contre. `banque-sections-projet.md` : 28 sections choisies par Louis. `banque-sections.md` : les structures dans Figma.
 - `references/grille-et-items.md` : les mesures exactes. `references/anatomie/` : chaque section du modèle découpée (`hero-corrige-louis.md` fait foi).
 - `gabarits/` : la forme des fichiers rendus. `sorties/page-v3/` : l'exemple Délesto.
+- `web/` (08/12) : la même phase B en page HTML. `page.py` pose les sections de la banque (exportées de Figma et vérifiées, `sections.json`, `sections/`), change leurs textes et y met les illustrations. Mode d'emploi et écarts mesurés : `web/LISEZ-MOI.md`.
 
 ## brief-illustration
 - `references/methode/` : du bénéfice au concept. C'est la partie à soigner si les idées sont faibles.
@@ -33,6 +34,7 @@ La version de travail de ces fiches (entrée, sortie, quand, pas quand) est dans
 - `references/banque.md` : les 64 composants Figma (ids, tailles, usages) et les styles. `references/banque/*.jpg` : leurs images.
 - `journal.md` : pièces manquantes, pièges, écarts. À lire avant chaque dessin.
 - `sorties/delesto-variantes-03-12/` : les derniers résultats.
+- `web/` (08/12) : le kit pour dessiner en HTML/SVG. Les 97 pièces de la banque exportées de Figma (`pieces/`, `pieces.json`, `catalogue.png`), les styles de la DA (`kit.css`), les polices, `kit.py` pour composer et capturer, et `outils/figma_vers_web.py` qui convertit n'importe quel nœud Figma et le compare au rendu Figma. Mode d'emploi : `web/LISEZ-MOI.md`.
 
 ## illustration-systeme
 Le plus gros et le plus ancien. Ce qui sert encore :

@@ -1,0 +1,65 @@
+<svg width="224.0" height="60.0" viewBox="-2.0 0.0 224.0 60.0" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6110_764)">
+<path d="M4 30H216" stroke="#CECBCA"/>
+<path d="M4 31H216" stroke="white"/>
+<g filter="url(#filter0_dddd_6110_764)">
+<path d="M4 34C6.20914 34 8 32.2091 8 30C8 27.7909 6.20914 26 4 26C1.79086 26 0 27.7909 0 30C0 32.2091 1.79086 34 4 34Z" fill="white"/>
+</g>
+<g filter="url(#filter1_dddd_6110_764)">
+<path d="M216 34C218.209 34 220 32.2091 220 30C220 27.7909 218.209 26 216 26C213.791 26 212 27.7909 212 30C212 32.2091 213.791 34 216 34Z" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_dddd_6110_764" x="-2" y="25" width="12" height="16" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.102 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_6110_764"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.0902 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_6110_764" result="effect2_dropShadow_6110_764"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.051 0"/>
+<feBlend mode="normal" in2="effect2_dropShadow_6110_764" result="effect3_dropShadow_6110_764"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.0118 0"/>
+<feBlend mode="normal" in2="effect3_dropShadow_6110_764" result="effect4_dropShadow_6110_764"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect4_dropShadow_6110_764" result="shape"/>
+</filter>
+<filter id="filter1_dddd_6110_764" x="210" y="25" width="12" height="16" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.102 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_6110_764"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.0902 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_6110_764" result="effect2_dropShadow_6110_764"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.051 0"/>
+<feBlend mode="normal" in2="effect2_dropShadow_6110_764" result="effect3_dropShadow_6110_764"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0 0.5608 0 0 0 0.0118 0"/>
+<feBlend mode="normal" in2="effect3_dropShadow_6110_764" result="effect4_dropShadow_6110_764"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect4_dropShadow_6110_764" result="shape"/>
+</filter>
+<clipPath id="clip0_6110_764">
+<rect width="220" height="60" fill="white"/>
+</clipPath>
+</defs>
+</svg>

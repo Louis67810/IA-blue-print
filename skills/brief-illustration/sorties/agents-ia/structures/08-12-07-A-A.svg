@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1139 420" width="1139" height="420">
+<rect x="0.5" y="0.5" width="1138" height="419" fill="none" stroke="#D6D0C8" stroke-dasharray="6 6"/>
+<text x="12" y="20" font-family="Inter Tight, Inter, sans-serif" font-size="11" fill="#A09A94">pas de fond : posé sur la section</text>
+<line x1="132" y1="210" x2="1080" y2="210" stroke="#CECBCA" stroke-width="1.5"/><line x1="460" y1="210" x2="510" y2="210" stroke="#4FB4F2" stroke-width="2.5"/>
+<circle cx="200" cy="210" r="4" fill="#fff" stroke="#CECBCA"/><circle cx="460" cy="210" r="4" fill="#fff" stroke="#CECBCA"/><circle cx="510" cy="210" r="4" fill="#fff" stroke="#CECBCA"/><circle cx="770" cy="210" r="4" fill="#fff" stroke="#CECBCA"/><circle cx="820" cy="210" r="4" fill="#fff" stroke="#CECBCA"/><circle cx="96" cy="210" r="46" fill="#4FB4F2" opacity="0.12"/><circle cx="96" cy="210" r="34" fill="#1A1A1A"/><text x="96" y="217" font-family="Inter Tight, Inter, sans-serif" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">N</text>
+<text x="96" y="268" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="middle">Nodal</text>
+<rect x="200" y="80" width="260" height="260" rx="16" fill="#FFFFFF" stroke="#E8E2DC" opacity="1"/>
+<g opacity="1"><rect x="212.0" y="94.0" width="44" height="44" rx="14" fill="#F1EDE8" stroke="#E2DCD5"/><rect x="217.0" y="99.0" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#E4DED8"/><rect x="227.5" y="109.5" width="12.9" height="12.9" rx="3" fill="none" stroke="#4FB4F2" stroke-width="2"/></g>
+<text x="262" y="112" font-family="Inter Tight, Inter, sans-serif" font-size="13" font-weight="500" fill="#1A1A1A" text-anchor="start">Messagerie</text>
+<text x="262" y="128" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start">Boîte de réception</text>
+<rect x="214" y="152" width="232" height="44" rx="10" fill="#E6F3FC"/><circle cx="234" cy="174" r="12" fill="#F3F0ED"/><circle cx="234" cy="174" r="4.8" fill="none" stroke="#333" stroke-width="1.3"/>
+<text x="252" y="170" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start">Atelier Morel</text>
+<text x="252" y="186" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start">Demande de devis</text>
+<rect x="380" y="164" width="62" height="20" rx="10" fill="#F3F0ED"/><circle cx="390" cy="174" r="3.5" fill="none" stroke="#595959"/><text x="398" y="178" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#595959" text-anchor="start">Répondu</text>
+<circle cx="234" cy="224" r="12" fill="#F3F0ED"/><circle cx="234" cy="224" r="4.8" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="254" y="218" width="120" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="254" y="230" width="80" height="6" rx="3.0" fill="#F1EDE8"/>
+<circle cx="234" cy="264" r="12" fill="#F3F0ED"/><circle cx="234" cy="264" r="4.8" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="254" y="258" width="120" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="254" y="270" width="80" height="6" rx="3.0" fill="#F1EDE8"/>
+<text x="214" y="322" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start">« Devis envoyé ce matin »</text>
+<rect x="510" y="80" width="260" height="260" rx="16" fill="#FFFFFF" stroke="#E8E2DC" opacity="1"/>
+<g opacity="1"><rect x="522.0" y="94.0" width="44" height="44" rx="14" fill="#F1EDE8" stroke="#E2DCD5"/><rect x="527.0" y="99.0" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#E4DED8"/><rect x="537.5" y="109.5" width="12.9" height="12.9" rx="3" fill="none" stroke="#E8833A" stroke-width="2"/></g>
+<text x="572" y="112" font-family="Inter Tight, Inter, sans-serif" font-size="13" font-weight="500" fill="#1A1A1A" text-anchor="start">CRM</text>
+<text x="572" y="128" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start">Fiche client</text>
+<rect x="524" y="152" width="232" height="36" rx="10" fill="#E6F3FC"/><text x="538" y="175" font-family="Inter Tight, Inter, sans-serif" font-size="13" font-weight="600" fill="#1A1A1A" text-anchor="start">Atelier Morel</text>
+<text x="538" y="212" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start">Étape</text>
+<text x="756" y="212" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="end">Devis envoyé</text>
+<line x1="538" y1="224" x2="756" y2="224" stroke="#EEE9E3"/><text x="538" y="246" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start">Dernier échange</text>
+<text x="756" y="246" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="end">aujourd’hui</text>
+<line x1="538" y1="258" x2="756" y2="258" stroke="#EEE9E3"/><text x="538" y="280" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start">Montant</text>
+<text x="756" y="280" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="end">4 860 €</text>
+<line x1="538" y1="292" x2="756" y2="292" stroke="#EEE9E3"/><rect x="538" y="306" width="76" height="20" rx="10" fill="#F3F0ED"/><circle cx="548" cy="316" r="3.5" fill="none" stroke="#595959"/><text x="556" y="320" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#595959" text-anchor="start">Mis à jour</text>
+<rect x="820" y="80" width="260" height="260" rx="16" fill="#FFFFFF" stroke="#E8E2DC" opacity="1"/>
+<g opacity="1"><rect x="832.0" y="94.0" width="44" height="44" rx="14" fill="#F1EDE8" stroke="#E2DCD5"/><rect x="837.0" y="99.0" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#E4DED8"/><rect x="847.5" y="109.5" width="12.9" height="12.9" rx="3" fill="none" stroke="#2E9E5B" stroke-width="2"/></g>
+<text x="882" y="112" font-family="Inter Tight, Inter, sans-serif" font-size="13" font-weight="500" fill="#1A1A1A" text-anchor="start">Agenda</text>
+<text x="882" y="128" font-family="Inter Tight, Inter, sans-serif" font-size="10.5" font-weight="500" fill="#707070" text-anchor="start">Semaine 50</text>
+<text x="856" y="164" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="middle">Lun</text>
+<line x1="880" y1="172" x2="880" y2="324" stroke="#F1EDE8"/><text x="904" y="164" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="middle">Mar</text>
+<line x1="928" y1="172" x2="928" y2="324" stroke="#F1EDE8"/><text x="952" y="164" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="middle">Mer</text>
+<line x1="976" y1="172" x2="976" y2="324" stroke="#F1EDE8"/><text x="1000" y="164" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="middle">Jeu</text>
+<line x1="1024" y1="172" x2="1024" y2="324" stroke="#F1EDE8"/><text x="1048" y="164" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="middle">Ven</text>
+<line x1="1072" y1="172" x2="1072" y2="324" stroke="#F1EDE8"/><rect x="838" y="184" width="40" height="30" rx="15.0" fill="#ECE7E1"/>
+<rect x="886" y="240" width="40" height="26" rx="13.0" fill="#ECE7E1"/>
+<rect x="982" y="196" width="40" height="22" rx="11.0" fill="#ECE7E1"/>
+<rect x="1030" y="262" width="40" height="30" rx="15.0" fill="#ECE7E1"/>
+<rect x="932" y="210" width="42" height="56" rx="8" fill="#E3F2E8" stroke="#2E9E5B"/><text x="953" y="232" font-family="Inter Tight, Inter, sans-serif" font-size="9.5" font-weight="500" fill="#1A1A1A" text-anchor="middle">Visite</text>
+<text x="953" y="246" font-family="Inter Tight, Inter, sans-serif" font-size="9.5" font-weight="500" fill="#1A1A1A" text-anchor="middle">Morel</text>
+<text x="953" y="259" font-family="Inter Tight, Inter, sans-serif" font-size="9" font-weight="500" fill="#707070" text-anchor="middle">10 h</text>
+<path d="M972 264 l0 16 l4.5 -4 l7 -1 z" fill="#DA7D36" stroke="#fff"/><rect x="982" y="278" width="103.60000000000001" height="20" rx="8" fill="#DA7D36"/><text x="989" y="292" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#FFFFFF" text-anchor="start">Agent Relances</text>
+<text x="14" y="410" font-family="Inter Tight, Inter, sans-serif" font-size="9" font-weight="500" fill="#A09A94" text-anchor="start">Point focal : le fil « Atelier Morel » qui traverse les 3 outils · accent unique : segment actif bleu</text>
+</svg>

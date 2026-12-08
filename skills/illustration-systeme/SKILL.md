@@ -17,6 +17,7 @@ Chemin du skill : `~/.claude/skills/illustration-systeme/`.
 - **Entrée** : un cadre Figma à habiller d'une texture ; ou une scène voulue en HTML / image (sujet, capture dont on garde la structure).
 - **Sortie** : la texture posée à la taille exacte (`motifs/TEXTURES.md`) ; ou une scène HTML, PNG ou SVG rendue par le moteur.
 - **[03/12] Partage des rôles** : une illustration **dans Figma** se fait avec `illustrateur` (brief ou image en entrée), une page ou une section avec `mise-en-page`. Les parties ci-dessous qui en parlent restent une réserve de méthodes, de nœuds et de pièges Figma où ces skills viennent puiser.
+- **[08/12] Web** : une illustration de la DA en HTML se fait désormais avec le kit web de `illustrateur` (`../illustrateur/web/`, les vraies pièces de la banque Figma converties et vérifiées), et une page web avec `../mise-en-page/web/` (les sections de la banque converties). Ce moteur reste pour les scènes libres et les textures.
 
 ## Pages et landing pages (`pages/`)
 Pour toute page complète (landing, accueil, tarifs, contact, blog, à propos, légal, 404) : lire **`pages/grammaire.md`** (grille, typo exacte, boutons, en-têtes, séparateurs, ordre des sections, règles, méthode Figma) et **`pages/sections.json`** (32 types de sections, chacun avec son nœud Figma à cloner, sa structure et ses illustrations). Aperçus : `pages/sections/<type>.png`. Une illustration ne doit jamais apparaître deux fois sur une page.

@@ -2,6 +2,8 @@
 
 Tout ce qui sert à **reproduire une section à l'identique** : la grille, les traits, les jointures, les bandes, puis chaque item (en-tête, bouton, carte, chiffre…) avec ses mesures exactes et le nœud Figma à cloner.
 
+**[08/12] Les nœuds de ce fichier donnent les mesures. Pour cloner, prendre la même pièce dans la copie de la fiche de la banque de sections (6182:5) : les nœuds du template (4001:, 6001:, 6027:) sont encore en indigo `#3745F1`, abandonné pour `#4FB4F2`.**
+
 Les mesures viennent des snapshots Figwright pleine précision du template « Botwise — AI-First SaaS Template (Copy) », page Design (1:8), relevés le 16/11/2026. Le détail section par section est dans `anatomie/<type>.md`. La page corrigée par Louis (« Landing Escale », 6058:801, page « Test · landing vierge ») fait foi quand elle diffère du template.
 
 ## 1. La grille (identique sur toute la page)
@@ -16,12 +18,12 @@ Les mesures viennent des snapshots Figwright pleine précision du template « Bo
   - 1 case pleine 1140 (démo, tableau, FAQ 946 centrée).
 - **Trait de section** : chaque grille de cases a un trait haut et un trait bas. Le trait horizontal qui ferme une section part de x −150 et fait 1440 (il traverse les rails jusqu'au bord de la page) : ex. 6001:681, 6001:1226.
 - **Jointures** : un rond blanc 8 × 8 centré sur **chaque croisement** de traits (rails × traits de section, traits de cases × traits de section). Jamais un carré. Nœud : **6077:11** (ou 6001:669). Ombre « jointure » 5 couches `#8F8F8F`.
-- **Bande hachurée** : bande de 1440 × 15 posée à cheval sur le trait de section (y −14 au-dessus ou y = hauteur en dessous), qui sépare deux sections : cloner **6001:661** (bas) / **6001:665** (haut), ou 6001:14044. Elle déborde de x −150.
+- **Bande hachurée** (**[08/12] seulement là où la fiche de la banque 6182:5 en montre une**, au même endroit : pas entre toutes les sections, jamais dans une section, ni collée à une bannière ou au pied de page) : bande de 1440 × 15 posée à cheval sur le trait de section (y −14 au-dessus ou y = hauteur en dessous), qui sépare deux sections : cloner **6001:661** (bas) / **6001:665** (haut), ou 6001:14044. Elle déborde de x −150.
 - **Espacements verticaux** (auto-layout du cadre de section) :
   - en-tête → grille de cases : **60** (40 pour les étapes à onglets) ;
   - surtitre → titre : **8** ;
   - bloc titre → texte d'intro : **16** ;
-  - entre deux sections : **≈ 110 à 150** de vide (y cumulé), bande hachurée entre les deux.
+  - entre deux sections : **≈ 110 à 150** de vide (y cumulé) ; bande hachurée seulement si la fiche en montre une.
 - **Interdit** (règle de Louis, 14/11) : texte à gauche / illustration à droite en **hero**. Le hero est centré, l'illustration en dessous. Gauche/droite reste permis **dans une case** (plateforme-liste, étapes-onglets, témoignage).
 
 ## 2. Typographie (rôles)
@@ -74,12 +76,12 @@ Chaque item a son nœud d'origine dans le template ; on le **clone** (`clone_nod
 | **Tableau comparatif** | 5 colonnes, notre colonne en accent, rangées à icône, pastilles check/croix ; chiffres dessous | 6001:5652 |
 | **Tuile d'intégration** | grille 4 × 2 : logo, nom, flèche ou « Coming soon » | 6001:1587 |
 | **Carte d'offre** | 3 cartes, celle du milieu « Most popular », bouton noir, liste à coches | 6001:10682 |
-| **Ligne de FAQ** | colonne 946 entre deux traits verticaux ; question ouverte sur fond blanc ; chevrons indigo ; pied : avatars + 2 boutons | 6027:1120 |
+| **Ligne de FAQ** | colonne 946 entre deux traits verticaux ; question ouverte sur fond blanc ; chevrons `#4FB4F2` (R7 6182:32) ; pied : avatars + 2 boutons | 6027:1120 |
 | **Carte d'appel final** | carte sable `#EFEBE6` 1139 × 547, rubans flous ; centré : surtitre gris, titre 54, texte, 2 boutons | 6027:8953 + 6027:10187 |
-| **Bannière indigo** | carte indigo 1140 × 295 avec motif ; titre blanc à gauche, bouton blanc à droite | 4001:23965 |
+| **Bannière bleue** (L61) | cloner la copie de la fiche 6182:70 (bleu ciel), jamais 4001:23965 (indigo) ; carte 1140 × 295 avec motif ; titre blanc à gauche, bouton blanc à droite | 4001:23965 |
 | **Formulaire** | champs pilule (prénom / nom par paire, e-mail, message), bouton noir pleine largeur ; preuve à côté (logos, citation) | 4001:15087 |
 | **Frise** | titre collant à gauche ; frise verticale à points, années + textes à droite | 4001:50134 |
-| **Démo vidéo** | case pleine 1139 × 486, fond `#161616`, fenêtre à contour blanc 40 %, bouton lecture rond 80 (indigo) + 56 (blanc) | 6001:14055 |
+| **Démo vidéo** | case pleine 1139 × 486, fond `#161616`, fenêtre à contour blanc 40 %, bouton lecture rond 80 (`#4FB4F2`, jamais indigo) + 56 (blanc) | 6001:14055 |
 
 ## 5. Emplacements d'illustration (à faire séparément)
 

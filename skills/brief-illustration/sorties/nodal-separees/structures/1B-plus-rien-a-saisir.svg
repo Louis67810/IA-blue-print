@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="597" viewBox="0 0 569 597">
+<defs><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient><linearGradient id="fr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient></defs>
+<rect width="569" height="597" fill="#F5F3F0"/>
+<text x="10" y="14" font-family="monospace" font-size="9" fill="#B5AEA6">1B · réf. figma-03-01 · 569 × 597 · plan, pas illustration</text>
+<rect x="92" y="112" width="92" height="26" rx="13" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<text x="138" y="129" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#1A1A1A" text-anchor="middle" opacity="1">Saisies · 23</text>
+<text x="204" y="129" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#9A948E" text-anchor="start" opacity="1">À saisir · 0</text>
+<rect x="92" y="152" width="385" height="240" rx="14" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="182" r="14" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="182" r="5" fill="none" stroke="#333333" stroke-width="1.4" opacity="1"/>
+<text x="148" y="179" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Durand Matériaux</text>
+<text x="148" y="194" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start" opacity="1">F-4471 · reçue 06:12</text>
+<text x="457" y="186" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="end" opacity="1">1 284,60 €</text>
+<line x1="112" y1="212" x2="457" y2="212" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="242" r="14" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="242" r="5" fill="none" stroke="#333333" stroke-width="1.4" opacity="1"/>
+<text x="148" y="239" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Elec Distribution Morel</text>
+<text x="148" y="254" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start" opacity="1">ED-2209 · reçue 06:40</text>
+<text x="457" y="246" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="end" opacity="1">342,18 €</text>
+<line x1="112" y1="272" x2="457" y2="272" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="302" r="14" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="302" r="5" fill="none" stroke="#333333" stroke-width="1.4" opacity="1"/>
+<text x="148" y="299" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Garage Vidal</text>
+<text x="148" y="314" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start" opacity="1">0193 · reçue 07:02</text>
+<text x="457" y="306" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="end" opacity="1">96,00 €</text>
+<line x1="112" y1="332" x2="457" y2="332" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="362" r="14" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="124" cy="362" r="5" fill="none" stroke="#333333" stroke-width="1.4" opacity="1"/>
+<text x="148" y="359" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Papeterie Lenoir</text>
+<text x="148" y="374" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start" opacity="1">PL-118 · reçue 07:21</text>
+<rect x="355" y="352" width="102.0" height="20" rx="10.0" fill="#F3F0ED" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="364" cy="362.0" r="3.5" fill="none" stroke="#595959" stroke-width="1.4" opacity="1"/>
+<text x="371" y="365.5" font-family="Inter Tight, Inter, sans-serif" font-size="9.5" font-weight="500" fill="#595959" text-anchor="start" opacity="1">Saisie en cours</text>
+<rect x="141" y="420" width="286" height="40" rx="20" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<circle cx="163" cy="440" r="7" fill="none" stroke="#4FB4F2" stroke-width="2" opacity="1"/>
+<text x="180" y="444" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#595959" text-anchor="start" opacity="1">L'agent Compta saisit vos factures…</text>
+</svg>

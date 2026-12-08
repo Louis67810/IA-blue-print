@@ -1,0 +1,10 @@
+<svg width="428" height="206" viewBox="0 0 428 206" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_6110_763" fill="white">
+<path d="M428 106C428 161.228 332.189 206 214 206C95.8111 206 0 161.228 0 106C0 50.7715 95.8111 6 214 6C332.189 6 428 50.7715 428 106Z"/>
+</mask>
+<ellipse cx="214" cy="106" rx="214" ry="100" stroke-width="2" stroke-linejoin="round" stroke="black" stroke-opacity="0.05" mask="url(#stroke0_6110_763)"/>
+<mask id="stroke1_6110_763" fill="white">
+<path d="M428 100C428 155.228 332.189 200 214 200C95.8111 200 0 155.228 0 100C0 44.7715 95.8111 0 214 0C332.189 0 428 44.7715 428 100Z"/>
+</mask>
+<ellipse cx="214" cy="100" rx="214" ry="100" stroke-width="2" stroke-linejoin="round" stroke="black" stroke-opacity="0.05" mask="url(#stroke1_6110_763)"/>
+</svg>

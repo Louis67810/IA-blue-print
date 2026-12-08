@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 398" width="568" height="398">
+<rect width="568" height="398" fill="#F7F5F3"/>
+<rect x="164" y="70" width="240" height="250" rx="18" fill="#FFFFFF" stroke="#E8E2DC" opacity="1"/>
+<g opacity="1"><circle cx="200" cy="108" r="22" fill="#FFFFFF" stroke="#E4DED8"/><circle cx="200" cy="108" r="8.4" fill="none" stroke="#4FB4F2" stroke-width="2"/></g>
+<text x="232" y="104" font-family="Inter Tight, Inter, sans-serif" font-size="15" font-weight="600" fill="#1A1A1A" text-anchor="start">Agent Support</text>
+<text x="232" y="121" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="start">Répond à vos clients</text>
+<line x1="182" y1="146" x2="386" y2="146" stroke="#EEE9E3"/><text x="184" y="166" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start">Son métier</text>
+<circle cx="198" cy="190" r="12" fill="#F3F0ED"/><circle cx="198" cy="190" r="4.8" fill="none" stroke="#333" stroke-width="1.3"/>
+<text x="218" y="194" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="start">Répond aux e-mails clients</text>
+<circle cx="198" cy="224" r="12" fill="#F3F0ED"/><circle cx="198" cy="224" r="4.8" fill="none" stroke="#333" stroke-width="1.3"/>
+<text x="218" y="228" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="start">Trie les tickets du jour</text>
+<circle cx="198" cy="258" r="12" fill="#F3F0ED"/><circle cx="198" cy="258" r="4.8" fill="none" stroke="#333" stroke-width="1.3"/>
+<text x="218" y="262" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#1A1A1A" text-anchor="start">Passe la main pour un litige</text>
+<line x1="182" y1="278" x2="386" y2="278" stroke="#EEE9E3"/><text x="184" y="301" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start">Outils</text>
+<circle cx="236" cy="297" r="10" fill="#F3F0ED"/><circle cx="236" cy="297" r="4.0" fill="none" stroke="#333" stroke-width="1.3"/>
+<circle cx="262" cy="297" r="10" fill="#F3F0ED"/><circle cx="262" cy="297" r="4.0" fill="none" stroke="#333" stroke-width="1.3"/>
+<circle cx="288" cy="297" r="10" fill="#F3F0ED"/><circle cx="288" cy="297" r="4.0" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="320" y="286" width="58" height="20" rx="10" fill="#F3F0ED"/><circle cx="330" cy="296" r="3.5" fill="none" stroke="#595959"/><text x="338" y="300" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#595959" text-anchor="start">Actif</text>
+<g opacity="1"><circle cx="96" cy="96" r="22" fill="#FFFFFF" stroke="#E4DED8"/><circle cx="96" cy="96" r="8.4" fill="none" stroke="#2E9E5B" stroke-width="2"/><text x="96" y="134" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="middle">Factures</text></g>
+<g opacity="1"><circle cx="472" cy="96" r="22" fill="#FFFFFF" stroke="#E4DED8"/><circle cx="472" cy="96" r="8.4" fill="none" stroke="#E8833A" stroke-width="2"/><text x="472" y="134" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="middle">Veille</text></g>
+<g opacity="1"><circle cx="96" cy="284" r="22" fill="#FFFFFF" stroke="#E4DED8"/><circle cx="96" cy="284" r="8.4" fill="none" stroke="#E5689E" stroke-width="2"/><text x="96" y="322" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="middle">Planning</text></g>
+<g opacity="1"><circle cx="472" cy="284" r="22" fill="#FFFFFF" stroke="#E4DED8"/><circle cx="472" cy="284" r="8.4" fill="none" stroke="#C8892A" stroke-width="2"/><text x="472" y="322" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="middle">Relances</text></g>
+<text x="10" y="392" font-family="Inter Tight, Inter, sans-serif" font-size="9" font-weight="500" fill="#A09A94" text-anchor="start">Point focal : la carte Support (50 %, 48 %) · satellites à 100 %, sans liens</text>
+</svg>

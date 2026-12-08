@@ -1,0 +1,4721 @@
+[
+ {
+  "slug": "fenetre-de-navigateur",
+  "nom": "Fenêtre de navigateur",
+  "famille": "appareil",
+  "figma": "6110:785",
+  "largeur": 520,
+  "hauteur": 360,
+  "rendu": "html",
+  "debord": {
+   "gauche": 64,
+   "haut": 12,
+   "largeur_totale": 649,
+   "hauteur_totale": 453
+  },
+  "ecart_figma_pct": 0.02,
+  "textes": [
+   {
+    "figma": "6110:733",
+    "nom": "Onglet · texte",
+    "texte": "Onglet"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:728",
+    "nom": "Barre",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:729",
+    "nom": "point 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:730",
+    "nom": "point 2",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:731",
+    "nom": "point 3",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:732",
+    "nom": "Onglet",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:733",
+    "nom": "Onglet · texte",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6110:734",
+    "nom": "Séparateur",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:735",
+    "nom": "Contenu",
+    "type": "FRAME"
+   }
+  ]
+ },
+ {
+  "slug": "iphone-assistant",
+  "nom": "iPhone réaliste · assistant",
+  "famille": "appareil",
+  "figma": "4001:2402",
+  "largeur": 242.9,
+  "hauteur": 500.34,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 244,
+   "hauteur_totale": 308
+  },
+  "ecart_figma_pct": 3.31,
+  "textes": [
+   {
+    "figma": "4001:2427",
+    "nom": "Time",
+    "texte": "03:45"
+   },
+   {
+    "figma": "4001:2432",
+    "nom": "Description",
+    "texte": "Order Cancellation."
+   },
+   {
+    "figma": "4001:2434",
+    "nom": "Description",
+    "texte": "Where is my order?"
+   },
+   {
+    "figma": "4001:2437",
+    "nom": "Description",
+    "texte": "What is the status of my order?"
+   },
+   {
+    "figma": "4001:2439",
+    "nom": "Description",
+    "texte": "Other"
+   },
+   {
+    "figma": "4001:2441",
+    "nom": "Description",
+    "texte": "How can we help today?"
+   },
+   {
+    "figma": "4001:2444",
+    "nom": "Description",
+    "texte": "03:45"
+   },
+   {
+    "figma": "4001:2448",
+    "nom": "Text",
+    "texte": "Today • 03:45 PM"
+   },
+   {
+    "figma": "4001:2462",
+    "nom": "Description",
+    "texte": "Botwise"
+   },
+   {
+    "figma": "4001:2463",
+    "nom": "Description",
+    "texte": "Active "
+   },
+   {
+    "figma": "4001:2471",
+    "nom": "Text",
+    "texte": "Message..."
+   }
+  ],
+  "calques": [
+   {
+    "figma": "4001:2403",
+    "nom": "Btns",
+    "type": "GROUP"
+   },
+   {
+    "figma": "4001:2404",
+    "nom": "Power",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2405",
+    "nom": "Action button",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2406",
+    "nom": "Volume up",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2407",
+    "nom": "Volume down",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2408",
+    "nom": "Br",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2409",
+    "nom": "Ant",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "4001:2410",
+    "nom": "Glass",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2411",
+    "nom": "Glass",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2412",
+    "nom": "Frame 2147240097",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2413",
+    "nom": "Group 42994",
+    "type": "GROUP"
+   },
+   {
+    "figma": "4001:2414",
+    "nom": "Battery",
+    "type": "GROUP"
+   },
+   {
+    "figma": "4001:2418",
+    "nom": "Wifi",
+    "type": "BOOLEAN_OPERATION"
+   },
+   {
+    "figma": "4001:2422",
+    "nom": "Cellular Connection",
+    "type": "BOOLEAN_OPERATION"
+   },
+   {
+    "figma": "4001:2427",
+    "nom": "Time",
+    "type": "TEXT"
+   },
+   {
+    "figma": "4001:2428",
+    "nom": "Dynamic Island",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2429",
+    "nom": "Frame 2147261101",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2430",
+    "nom": "Frame 2147261099",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2435",
+    "nom": "Frame 2147261100",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2440",
+    "nom": "Frame 2147240247",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2441",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "4001:2442",
+    "nom": "arrow",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "4001:2443",
+    "nom": "Group 42995",
+    "type": "GROUP"
+   },
+   {
+    "figma": "4001:2446",
+    "nom": "Content divider",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2447",
+    "nom": "Divider",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2448",
+    "nom": "Text",
+    "type": "TEXT"
+   },
+   {
+    "figma": "4001:2449",
+    "nom": "Divider",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2450",
+    "nom": "Frame 2147240251",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2451",
+    "nom": "Frame 2147240243",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2467",
+    "nom": "Frame 2147240251",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2470",
+    "nom": "Input",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2471",
+    "nom": "Text",
+    "type": "TEXT"
+   },
+   {
+    "figma": "4001:2472",
+    "nom": "tabler-icon-paperclip",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2474",
+    "nom": "tabler-icon-mood-happy",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2476",
+    "nom": "tabler-icon-send-2",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2478",
+    "nom": "Help icon",
+    "type": "INSTANCE"
+   },
+   {
+    "figma": "4001:2479",
+    "nom": "Screen",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2480",
+    "nom": "Rc",
+    "type": "RECTANGLE"
+   }
+  ]
+ },
+ {
+  "slug": "iphone-conversation",
+  "nom": "iPhone réaliste · conversation",
+  "famille": "appareil",
+  "figma": "4001:2256",
+  "largeur": 242.9,
+  "hauteur": 500.34,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0.2,
+   "haut": -0.0,
+   "largeur_totale": 244,
+   "hauteur_totale": 311
+  },
+  "ecart_figma_pct": 3.57,
+  "textes": [
+   {
+    "figma": "4001:2270",
+    "nom": "Time",
+    "texte": "9:41"
+   },
+   {
+    "figma": "4001:2282",
+    "nom": "✏️ Time",
+    "texte": "9:41"
+   },
+   {
+    "figma": "4001:2298",
+    "nom": "✏️ Percentage",
+    "texte": "80"
+   },
+   {
+    "figma": "4001:2312",
+    "nom": "Botwise",
+    "texte": "Botwise"
+   },
+   {
+    "figma": "4001:2320",
+    "nom": "Description",
+    "texte": "How can we help today?"
+   },
+   {
+    "figma": "4001:2322",
+    "nom": "Description",
+    "texte": "03:45"
+   },
+   {
+    "figma": "4001:2325",
+    "nom": "Description",
+    "texte": "Checking your order status..."
+   },
+   {
+    "figma": "4001:2327",
+    "nom": "Description",
+    "texte": "03:46"
+   },
+   {
+    "figma": "4001:2330",
+    "nom": "Description",
+    "texte": "Your order 📦\nwill arrive tomorrow."
+   },
+   {
+    "figma": "4001:2332",
+    "nom": "Description",
+    "texte": "03:46"
+   },
+   {
+    "figma": "4001:2335",
+    "nom": "Description",
+    "texte": "Where is my order?"
+   },
+   {
+    "figma": "4001:2337",
+    "nom": "Description",
+    "texte": "03:45"
+   },
+   {
+    "figma": "4001:2360",
+    "nom": "Aa",
+    "texte": "Aa"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "4001:2257",
+    "nom": "Btns",
+    "type": "GROUP"
+   },
+   {
+    "figma": "4001:2258",
+    "nom": "Power",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2259",
+    "nom": "Action button",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2260",
+    "nom": "Volume up",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2261",
+    "nom": "Volume down",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2262",
+    "nom": "Br",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2263",
+    "nom": "Ant",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "4001:2264",
+    "nom": "Glass",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2265",
+    "nom": "Glass",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "4001:2266",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2267",
+    "nom": "Clip Content",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2268",
+    "nom": "Status Bar - iPhone",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2278",
+    "nom": "iOS Messenger UI",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2319",
+    "nom": "Frame 2147240247",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2324",
+    "nom": "Frame 2147240248",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2329",
+    "nom": "Frame 2147240249",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2334",
+    "nom": "Frame 2147240244",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2339",
+    "nom": "Actions + Field ",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2340",
+    "nom": "Actions",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2359",
+    "nom": "Message Input",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2367",
+    "nom": "Like",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2372",
+    "nom": "Screen",
+    "type": "FRAME"
+   },
+   {
+    "figma": "4001:2373",
+    "nom": "Rc",
+    "type": "RECTANGLE"
+   }
+  ]
+ },
+ {
+  "slug": "iphone-mail",
+  "nom": "iPhone réaliste · e-mail",
+  "famille": "appareil",
+  "figma": "6251:386",
+  "largeur": 242.9,
+  "hauteur": 500.34,
+  "rendu": "html",
+  "debord": {
+   "gauche": -0.0,
+   "haut": 0,
+   "largeur_totale": 244,
+   "hauteur_totale": 433
+  },
+  "ecart_figma_pct": 3.69,
+  "textes": [
+   {
+    "figma": "6251:411",
+    "nom": "Time",
+    "texte": "03:45"
+   },
+   {
+    "figma": "6251:428",
+    "nom": "Inbox",
+    "texte": "Inbox"
+   },
+   {
+    "figma": "6251:429",
+    "nom": "sender",
+    "texte": "Where is my order? It’s delayed! My order was supposed to arrive yesterday but hasn’t yet."
+   },
+   {
+    "figma": "6251:433",
+    "nom": "May 6",
+    "texte": "May 6"
+   },
+   {
+    "figma": "6251:436",
+    "nom": "to botwise",
+    "texte": "to botwise"
+   },
+   {
+    "figma": "6251:437",
+    "nom": "sender",
+    "texte": "John Carter"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6251:387",
+    "nom": "Btns",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:388",
+    "nom": "Power",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:389",
+    "nom": "Action button",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:390",
+    "nom": "Volume up",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:391",
+    "nom": "Volume down",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:392",
+    "nom": "Br",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:393",
+    "nom": "Ant",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6251:394",
+    "nom": "Glass",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:395",
+    "nom": "Glass",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:396",
+    "nom": "Frame 2147240096",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6251:397",
+    "nom": "Group 42994",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:398",
+    "nom": "Battery",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:402",
+    "nom": "Wifi",
+    "type": "BOOLEAN_OPERATION"
+   },
+   {
+    "figma": "6251:406",
+    "nom": "Cellular Connection",
+    "type": "BOOLEAN_OPERATION"
+   },
+   {
+    "figma": "6251:411",
+    "nom": "Time",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6251:412",
+    "nom": "Dynamic Island",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6251:413",
+    "nom": "Open Mail icons Top",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:414",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:416",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:419",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6251:420",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6251:421",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:425",
+    "nom": "Title Message",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:426",
+    "nom": "Group 5",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:429",
+    "nom": "sender",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6251:430",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6251:431",
+    "nom": "Sender",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:432",
+    "nom": "Ellipse 5",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6251:433",
+    "nom": "May 6",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6251:434",
+    "nom": "ic_keyboard_arrow_down_48px",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:439",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:441",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6251:443",
+    "nom": "Screen",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6251:444",
+    "nom": "Rc",
+    "type": "RECTANGLE"
+   }
+  ]
+ },
+ {
+  "slug": "telephone",
+  "nom": "Téléphone",
+  "famille": "appareil",
+  "figma": "6110:784",
+  "largeur": 569,
+  "hauteur": 442,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 569,
+   "hauteur_totale": 442
+  },
+  "ecart_figma_pct": 0.08,
+  "textes": [
+   {
+    "figma": "6110:497",
+    "nom": "Time",
+    "texte": "9:41"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:492",
+    "nom": "Frame 2147261223",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:493",
+    "nom": "Frame 2147261224",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:494",
+    "nom": "Frame 2147261222",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:495",
+    "nom": "Frame 2147261223",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:496",
+    "nom": "Time",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:498",
+    "nom": "Levels",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:505",
+    "nom": "Frame 2147261224",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:546",
+    "nom": "cntr",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:547",
+    "nom": "Rectangle 2",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6110:548",
+    "nom": "Camera",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6110:552",
+    "nom": "Rectangle 3",
+    "type": "RECTANGLE"
+   }
+  ]
+ },
+ {
+  "slug": "bouton-noir",
+  "nom": "Bouton noir",
+  "famille": "bouton",
+  "figma": "6245:423",
+  "largeur": 102,
+  "hauteur": 47,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 102,
+   "hauteur_totale": 47
+  },
+  "ecart_figma_pct": 7.27,
+  "textes": [
+   {
+    "figma": "6245:424",
+    "nom": "Text",
+    "texte": "Contact us"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6245:424",
+    "nom": "Text",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "bouton-noir-chevron",
+  "nom": "Bouton noir à chevron",
+  "famille": "bouton",
+  "figma": "6245:425",
+  "largeur": 144,
+  "hauteur": 51,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 144,
+   "hauteur_totale": 51
+  },
+  "ecart_figma_pct": 7.85,
+  "textes": [
+   {
+    "figma": "6245:426",
+    "nom": "Text",
+    "texte": "Send message"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6245:426",
+    "nom": "Text",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6245:427",
+    "nom": "Icon",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6245:428",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6245:429",
+    "nom": "Vector",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "bouton-sable",
+  "nom": "Bouton sable",
+  "famille": "bouton",
+  "figma": "6245:421",
+  "largeur": 108,
+  "hauteur": 47,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 108,
+   "hauteur_totale": 47
+  },
+  "ecart_figma_pct": 6.1,
+  "textes": [
+   {
+    "figma": "6245:422",
+    "nom": "Text",
+    "texte": "Join Waitlist"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6245:422",
+    "nom": "Text",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "carte-du-monde-contours",
+  "nom": "Carte du monde (contours)",
+  "famille": "carte-et-graphique",
+  "figma": "6175:431",
+  "largeur": 568,
+  "hauteur": 398,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 568,
+   "hauteur_totale": 398
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "carte-du-monde-en-points",
+  "nom": "Carte du monde en points",
+  "famille": "carte-et-graphique",
+  "figma": "6175:432",
+  "largeur": 918.08,
+  "hauteur": 302.0,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 4.8,
+   "haut": 48.0,
+   "largeur_totale": 919,
+   "hauteur_totale": 302
+  },
+  "ecart_figma_pct": 0.05,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "courbe-montante-bleue",
+  "nom": "Courbe montante bleue",
+  "famille": "carte-et-graphique",
+  "figma": "6175:433",
+  "largeur": 577,
+  "hauteur": 231,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 3,
+   "largeur_totale": 580,
+   "hauteur_totale": 234
+  },
+  "ecart_figma_pct": 0.48,
+  "textes": [
+   {
+    "figma": "6151:770",
+    "nom": "Description",
+    "texte": "Unread"
+   },
+   {
+    "figma": "6151:771",
+    "nom": "Description",
+    "texte": "12+"
+   },
+   {
+    "figma": "6151:776",
+    "nom": "Description",
+    "texte": "Avg Reply"
+   },
+   {
+    "figma": "6151:777",
+    "nom": "Description",
+    "texte": "2h delay"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6151:758",
+    "nom": "Frame 2147261126",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:759",
+    "nom": "Vector 2089",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6151:760",
+    "nom": "Vector 2090",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6224:159",
+    "nom": "Grain (masqué)",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6224:157",
+    "nom": "Vector 2090",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6224:158",
+    "nom": "Grain",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:779",
+    "nom": "Line 295",
+    "type": "LINE"
+   },
+   {
+    "figma": "6151:780",
+    "nom": "Line 297",
+    "type": "LINE"
+   },
+   {
+    "figma": "6151:781",
+    "nom": "Line 298",
+    "type": "LINE"
+   },
+   {
+    "figma": "6151:782",
+    "nom": "Line 299",
+    "type": "LINE"
+   },
+   {
+    "figma": "6151:783",
+    "nom": "Line 300",
+    "type": "LINE"
+   },
+   {
+    "figma": "6151:762",
+    "nom": "Frame 2147261125",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:763",
+    "nom": "Group 1597880876",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6151:764",
+    "nom": "Ellipse 14306",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6151:765",
+    "nom": "Line 302",
+    "type": "LINE"
+   },
+   {
+    "figma": "6151:766",
+    "nom": "Frame 2147261120",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:767",
+    "nom": "Frame 2147261118",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:772",
+    "nom": "Line 303",
+    "type": "LINE"
+   },
+   {
+    "figma": "6151:773",
+    "nom": "Frame 2147261119",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:778",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "reperes-d-alerte",
+  "nom": "Repères d'alerte",
+  "famille": "carte-et-graphique",
+  "figma": "6175:435",
+  "largeur": 133,
+  "hauteur": 26,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 1,
+   "haut": 0,
+   "largeur_totale": 137,
+   "hauteur_totale": 27
+  },
+  "ecart_figma_pct": 0.73,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "trajet-d-alerte",
+  "nom": "Trajet d'alerte",
+  "famille": "carte-et-graphique",
+  "figma": "6175:434",
+  "largeur": 52,
+  "hauteur": 51,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 2,
+   "haut": 2,
+   "largeur_totale": 56,
+   "hauteur_totale": 55
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "cadre-double",
+  "nom": "Cadre double",
+  "famille": "contenant",
+  "figma": "6110:754",
+  "largeur": 307,
+  "hauteur": 356,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 40,
+   "haut": 8,
+   "largeur_totale": 387,
+   "hauteur_totale": 404
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "fond-d-appli-floute",
+  "nom": "Fond d'appli flouté",
+  "famille": "contenant",
+  "figma": "6110:756",
+  "largeur": 569,
+  "hauteur": 597,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 569,
+   "hauteur_totale": 597
+  },
+  "ecart_figma_pct": 2.52,
+  "textes": [
+   {
+    "figma": "6110:269",
+    "nom": "Title",
+    "texte": "AI Assistant"
+   },
+   {
+    "figma": "6110:270",
+    "nom": "Powered by GPT-4, AI learns from your past interactions and drafts accurate responses on behalf of your agents",
+    "texte": "Powered by GPT-4, AI learns from your past interactions and drafts accurate responses on behalf of your agents"
+   },
+   {
+    "figma": "6110:275",
+    "nom": "Insights",
+    "texte": "Insights"
+   },
+   {
+    "figma": "I6110:276;119:1570",
+    "nom": "Badge",
+    "texte": "New"
+   },
+   {
+    "figma": "6110:283",
+    "nom": "Knowledge Base",
+    "texte": "Knowledge Base"
+   },
+   {
+    "figma": "6110:290",
+    "nom": "Response Examples",
+    "texte": "Response Examples"
+   },
+   {
+    "figma": "6110:297",
+    "nom": "Preferences",
+    "texte": "Preferences"
+   },
+   {
+    "figma": "6110:305",
+    "nom": "From Aug 11 to Aug 18, 2024",
+    "texte": "From Aug 11 to Aug 18, 2024"
+   },
+   {
+    "figma": "6110:314",
+    "nom": "Total Comments",
+    "texte": "Total Comments"
+   },
+   {
+    "figma": "6110:317",
+    "nom": "985",
+    "texte": "985"
+   },
+   {
+    "figma": "6110:323",
+    "nom": "-5% than last week",
+    "texte": "-5% than last week"
+   },
+   {
+    "figma": "6110:337",
+    "nom": "Hidden Comments",
+    "texte": "Hidden Comments"
+   },
+   {
+    "figma": "6110:340",
+    "nom": "354",
+    "texte": "354"
+   },
+   {
+    "figma": "6110:346",
+    "nom": "+2 % than last week",
+    "texte": "+2 % than last week"
+   },
+   {
+    "figma": "6110:360",
+    "nom": "Replied Comments",
+    "texte": "Replied Comments"
+   },
+   {
+    "figma": "6110:363",
+    "nom": "1",
+    "texte": "1"
+   },
+   {
+    "figma": "6110:369",
+    "nom": "+2% than last week",
+    "texte": "+2% than last week"
+   },
+   {
+    "figma": "6110:384",
+    "nom": "Top FAQs",
+    "texte": "Top FAQs"
+   },
+   {
+    "figma": "6110:385",
+    "nom": "Insights into the most common questions asked in the comments on your ads and posts.",
+    "texte": "Insights into the most common questions asked in the comments on your ads and posts."
+   },
+   {
+    "figma": "6110:389",
+    "nom": "Does this curb your appetite?",
+    "texte": "Does this curb your appetite?"
+   },
+   {
+    "figma": "6110:390",
+    "nom": "Customers frequently inquire whether the product effectively suppresses appetite. Many users are looking for clarity on this potential benefit.",
+    "texte": "Customers frequently inquire whether the product effectively suppresses appetite. Many users are looking for clarity on this potential benefit."
+   },
+   {
+    "figma": "6110:391",
+    "nom": "• \"Does this curb your appetite?\" • \"It definitely curbs your appetite.\" • \"Can you lose weight with this without exercising a lot?\"",
+    "texte": "• \"Does this curb your appetite?\"\n• \"It definitely curbs your appetite.\"\n• \"Can you lose weight with this without exercising a lot?\""
+   },
+   {
+    "figma": "6110:392",
+    "nom": "Can you lose weight without exercising?",
+    "texte": "Can you lose weight without exercising?"
+   },
+   {
+    "figma": "6110:398",
+    "nom": "Top Concerns",
+    "texte": "Top Concerns"
+   },
+   {
+    "figma": "6110:399",
+    "nom": "Understand the key issues your audience is facing so you can address them.",
+    "texte": "Understand the key issues your audience is facing so you can address them."
+   },
+   {
+    "figma": "6110:403",
+    "nom": "1. Does this curb your appetite?",
+    "texte": "1. Does this curb your appetite?"
+   },
+   {
+    "figma": "6110:404",
+    "nom": "Customers frequently inquire whether the product effectively suppresses appetite. Many users are looking for clarity on this potential benefit.",
+    "texte": "Customers frequently inquire whether the product effectively suppresses appetite. Many users are looking for clarity on this potential benefit."
+   },
+   {
+    "figma": "6110:405",
+    "nom": "• \"Does this curb your appetite?\" • \"It definitely curbs your appetite.\" • \"Can you lose weight with this without exercising a lot?\"",
+    "texte": "• \"Does this curb your appetite?\"\n• \"It definitely curbs your appetite.\"\n• \"Can you lose weight with this without exercising a lot?\""
+   },
+   {
+    "figma": "6110:406",
+    "nom": "Can you lose weight without exercising?",
+    "texte": "Can you lose weight without exercising?"
+   },
+   {
+    "figma": "6110:412",
+    "nom": "Suggestions for Improvement",
+    "texte": "Suggestions for Improvement"
+   },
+   {
+    "figma": "6110:413",
+    "nom": "Obie's suggestions on how you can improve your marketing and operations based on the concerns and questions you're receiving",
+    "texte": "Obie's suggestions on how you can improve your marketing and operations based on the concerns and questions you're receiving"
+   },
+   {
+    "figma": "6110:416",
+    "nom": "Enhance Educational Content",
+    "texte": "Enhance Educational Content"
+   },
+   {
+    "figma": "6110:417",
+    "nom": "Address the prevalent FAQs by creating comprehensive educational content that clarifies the product's benefits, usage, and expected results. This can include detailed blog posts, infographics, and videos that cover topics such as appetite suppression, weight loss without exercise, meal replacement suitability, safety for individuals with high blood pressure, and potential side effects.",
+    "texte": "Address the prevalent FAQs by creating comprehensive educational content that clarifies the product's benefits, usage, and expected results. This can include detailed blog posts, infographics, and videos that cover topics such as appetite suppression, weight loss without exercise, meal replacement suitability, safety for individuals with high blood pressure, and potential side effects."
+   },
+   {
+    "figma": "6110:418",
+    "nom": "Actionable Suggestion: Develop a dedicated FAQ section on the website and share weekly educational posts on social media to foster customer understanding and trust.",
+    "texte": "Actionable Suggestion: Develop a dedicated FAQ section on the website and share weekly educational posts on social media to foster customer understanding and trust."
+   },
+   {
+    "figma": "6110:419",
+    "nom": "New weekly insights are generated every Monday at 8:00 UTC.",
+    "texte": "New weekly insights are generated every Monday at 8:00 UTC."
+   },
+   {
+    "figma": "6110:428",
+    "nom": "Avatar Initial",
+    "texte": "S"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:261",
+    "nom": "Frame 2147261027",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:262",
+    "nom": "Group 1597880868",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6110:263",
+    "nom": "Rectangle 34625375",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6110:264",
+    "nom": "Group 1597880869",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6110:265",
+    "nom": "Insights",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:489",
+    "nom": "Frame 2147261035",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:490",
+    "nom": "Frame 2147261036",
+    "type": "FRAME"
+   }
+  ]
+ },
+ {
+  "slug": "panneau-menu",
+  "nom": "Panneau de menu",
+  "famille": "contenant",
+  "figma": "6295:522",
+  "largeur": 270,
+  "hauteur": 460,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 270,
+   "hauteur_totale": 460
+  },
+  "ecart_figma_pct": 0.7,
+  "textes": [
+   {
+    "figma": "6286:2287",
+    "nom": "Envoyer par e-mail",
+    "texte": "Envoyer par e-mail"
+   },
+   {
+    "figma": "6286:2289",
+    "nom": "Relancer par SMS",
+    "texte": "Relancer par SMS"
+   },
+   {
+    "figma": "6286:2291",
+    "nom": "S’arrêter après 3 relances",
+    "texte": "S’arrêter après 3 relances"
+   },
+   {
+    "figma": "6286:2368",
+    "nom": "Relancer le week-end",
+    "texte": "Relancer le week-end"
+   },
+   {
+    "figma": "6286:2369",
+    "nom": "Copie au commercial",
+    "texte": "Copie au commercial"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6286:2293",
+    "nom": "Pastille",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6286:2294",
+    "nom": "Pastille",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6286:2295",
+    "nom": "Pastille",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6286:2297",
+    "nom": "envelope",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6286:2298",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6286:2299",
+    "nom": "device-phone-mobile",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6286:2300",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6286:2301",
+    "nom": "no-symbol",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6286:2302",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6286:2287",
+    "nom": "Envoyer par e-mail",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6286:2289",
+    "nom": "Relancer par SMS",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6286:2291",
+    "nom": "S’arrêter après 3 relances",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6286:2366",
+    "nom": "Pastille",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6286:2367",
+    "nom": "Pastille",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6286:2368",
+    "nom": "Relancer le week-end",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6286:2369",
+    "nom": "Copie au commercial",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6286:2370",
+    "nom": "device-phone-mobile",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6286:2371",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6286:2372",
+    "nom": "envelope",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6286:2373",
+    "nom": "Vector",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "rangee-active-creux-sable",
+  "nom": "Rangée active (creux sable)",
+  "famille": "contenant",
+  "figma": "6110:758",
+  "largeur": 218.66,
+  "hauteur": 45.7,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 1.8,
+   "largeur_totale": 219,
+   "hauteur_totale": 48
+  },
+  "ecart_figma_pct": 3.76,
+  "textes": [
+   {
+    "figma": "6110:215",
+    "nom": "Description",
+    "texte": "Refund Requests"
+   },
+   {
+    "figma": "6110:217",
+    "nom": "Description",
+    "texte": "34+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:208",
+    "nom": "Frame 2147260776",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:209",
+    "nom": "Frame 2147260727",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:210",
+    "nom": "Frame 2147260725",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:216",
+    "nom": "Frame 2147260748",
+    "type": "FRAME"
+   }
+  ]
+ },
+ {
+  "slug": "rangee-bordee",
+  "nom": "Rangée bordée",
+  "famille": "contenant",
+  "figma": "6110:759",
+  "largeur": 177.35,
+  "hauteur": 32.07,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 178,
+   "hauteur_totale": 33
+  },
+  "ecart_figma_pct": 1.06,
+  "textes": [
+   {
+    "figma": "6110:225",
+    "nom": "Description",
+    "texte": "Order Queries"
+   },
+   {
+    "figma": "6110:227",
+    "nom": "Description",
+    "texte": "85+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:219",
+    "nom": "Frame 2147260725",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:220",
+    "nom": "order_svgrepo.com",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:221",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:222",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:223",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:224",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:225",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6110:226",
+    "nom": "Frame 2147260748",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:227",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "rangee-carte-blanche",
+  "nom": "Rangée carte blanche",
+  "famille": "contenant",
+  "figma": "6110:757",
+  "largeur": 258,
+  "hauteur": 58,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 13.0,
+   "haut": 1.1,
+   "largeur_totale": 284,
+   "hauteur_totale": 98
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "socle-patte",
+  "nom": "Socle (patte)",
+  "famille": "contenant",
+  "figma": "6110:755",
+  "largeur": 238.4,
+  "hauteur": 51,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 5.7,
+   "haut": 0.6,
+   "largeur_totale": 250,
+   "hauteur_totale": 52
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "bulles-de-langue",
+  "nom": "Bulles de langue",
+  "famille": "controle",
+  "figma": "6175:426",
+  "largeur": 535,
+  "hauteur": 26,
+  "rendu": "html",
+  "debord": {
+   "gauche": 4,
+   "haut": 0,
+   "largeur_totale": 543,
+   "hauteur_totale": 47
+  },
+  "ecart_figma_pct": 3.42,
+  "textes": [
+   {
+    "figma": "6151:4122",
+    "nom": "Description",
+    "texte": "Hello"
+   },
+   {
+    "figma": "6151:4114",
+    "nom": "Description",
+    "texte": "Hola"
+   },
+   {
+    "figma": "6151:4118",
+    "nom": "Description",
+    "texte": "Olá"
+   },
+   {
+    "figma": "6151:4110",
+    "nom": "Description",
+    "texte": "Hello"
+   },
+   {
+    "figma": "6151:4106",
+    "nom": "Description",
+    "texte": "\rПривет"
+   },
+   {
+    "figma": "6151:4098",
+    "nom": "Description",
+    "texte": "नमस्ते"
+   },
+   {
+    "figma": "6151:4102",
+    "nom": "Description",
+    "texte": "你好"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6151:4120",
+    "nom": "Frame 2147260871",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4121",
+    "nom": "Rectangle 34624658",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4122",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6151:4123",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6151:4112",
+    "nom": "Frame 2147260874",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4113",
+    "nom": "Rectangle 34624658",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4114",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6151:4115",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6151:4116",
+    "nom": "Frame 2147260872",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4117",
+    "nom": "Rectangle 34624658",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4118",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6151:4119",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6151:4108",
+    "nom": "Frame 2147260873",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4109",
+    "nom": "Rectangle 34624658",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4110",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6151:4111",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6151:4104",
+    "nom": "Frame 2147260877",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4105",
+    "nom": "Rectangle 34624658",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4106",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6151:4107",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6151:4096",
+    "nom": "Frame 2147260875",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4097",
+    "nom": "Rectangle 34624658",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4098",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6151:4099",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6151:4100",
+    "nom": "Frame 2147260876",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4101",
+    "nom": "Rectangle 34624658",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4102",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6151:4103",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "cadran-chronometre",
+  "nom": "Cadran chronomètre",
+  "famille": "controle",
+  "figma": "6175:429",
+  "largeur": 253,
+  "hauteur": 157,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 253,
+   "hauteur_totale": 158
+  },
+  "ecart_figma_pct": 3.55,
+  "textes": [
+   {
+    "figma": "6172:332",
+    "nom": "Description",
+    "texte": "00:03"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:333",
+    "nom": "Subtract",
+    "type": "BOOLEAN_OPERATION"
+   },
+   {
+    "figma": "6172:334",
+    "nom": "Ellipse 14310",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6172:335",
+    "nom": "Rectangle 34625402",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:336",
+    "nom": "Frame 2147261151",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:337",
+    "nom": "Line 304",
+    "type": "LINE"
+   },
+   {
+    "figma": "6172:338",
+    "nom": "Line 305",
+    "type": "LINE"
+   },
+   {
+    "figma": "6172:339",
+    "nom": "Line 306",
+    "type": "LINE"
+   },
+   {
+    "figma": "6172:340",
+    "nom": "Line 307",
+    "type": "LINE"
+   },
+   {
+    "figma": "6172:341",
+    "nom": "Line 308",
+    "type": "LINE"
+   },
+   {
+    "figma": "6172:330",
+    "nom": "Rectangle 34625401",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:331",
+    "nom": "Rectangle 34625399",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:332",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "infobulle-claire-d-alerte",
+  "nom": "Infobulle claire d'alerte",
+  "famille": "controle",
+  "figma": "6175:425",
+  "largeur": 72,
+  "hauteur": 26,
+  "rendu": "html",
+  "debord": {
+   "gauche": 4,
+   "haut": 0,
+   "largeur_totale": 80,
+   "hauteur_totale": 46
+  },
+  "ecart_figma_pct": 3.36,
+  "textes": [
+   {
+    "figma": "6150:647",
+    "nom": "Description",
+    "texte": "High Risk"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6150:644",
+    "nom": "bx:error",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6150:645",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6150:646",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6150:647",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6150:648",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "interrupteur-active",
+  "nom": "Interrupteur · Activé",
+  "famille": "controle",
+  "figma": "6175:415",
+  "largeur": 44,
+  "hauteur": 22,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 46,
+   "hauteur_totale": 32
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "interrupteur-desactive",
+  "nom": "Interrupteur · Désactivé",
+  "famille": "controle",
+  "figma": "6175:416",
+  "largeur": 44,
+  "hauteur": 22,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 2,
+   "haut": 0,
+   "largeur_totale": 46,
+   "hauteur_totale": 32
+  },
+  "ecart_figma_pct": 0.31,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "liste-a-interrupteurs",
+  "nom": "Liste à interrupteurs",
+  "famille": "controle",
+  "figma": "6175:424",
+  "largeur": 343,
+  "hauteur": 183,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 344,
+   "hauteur_totale": 183
+  },
+  "ecart_figma_pct": 3.12,
+  "textes": [
+   {
+    "figma": "6151:4063",
+    "nom": "Description",
+    "texte": "Email"
+   },
+   {
+    "figma": "6151:4064",
+    "nom": "Description",
+    "texte": "Handle support emails"
+   },
+   {
+    "figma": "6151:4075",
+    "nom": "Description",
+    "texte": "Live Chat"
+   },
+   {
+    "figma": "6151:4076",
+    "nom": "Description",
+    "texte": "Assist users instantly"
+   },
+   {
+    "figma": "6151:4090",
+    "nom": "Description",
+    "texte": "CRM"
+   },
+   {
+    "figma": "6151:4091",
+    "nom": "Description",
+    "texte": "Sync customer data"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6151:4055",
+    "nom": "Frame 2147261074",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4056",
+    "nom": "Frame 2147261072",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4057",
+    "nom": "Frame 2147261071",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4062",
+    "nom": "Frame 2147261069",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4065",
+    "nom": "Frame 87",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4066",
+    "nom": "Rectangle 2088",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4067",
+    "nom": "Frame 2147261075",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4068",
+    "nom": "Frame 2147261072",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4069",
+    "nom": "Frame 2147261071",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4074",
+    "nom": "Frame 2147261069",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4077",
+    "nom": "Frame 87",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4078",
+    "nom": "Rectangle 2088",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4079",
+    "nom": "Frame 2147261076",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4080",
+    "nom": "Frame 2147261072",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4081",
+    "nom": "Frame 2147261071",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4089",
+    "nom": "Frame 2147261069",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4092",
+    "nom": "Frame 87",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6151:4093",
+    "nom": "Rectangle 2088",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6151:4094",
+    "nom": "Rectangle 34625391",
+    "type": "RECTANGLE"
+   }
+  ]
+ },
+ {
+  "slug": "pilule-de-passage-de-relais",
+  "nom": "Pilule de passage de relais",
+  "famille": "controle",
+  "figma": "6175:427",
+  "largeur": 223.18,
+  "hauteur": 37,
+  "rendu": "html",
+  "debord": {
+   "gauche": 13,
+   "haut": 2,
+   "largeur_totale": 250,
+   "hauteur_totale": 99
+  },
+  "ecart_figma_pct": 0.52,
+  "textes": [
+   {
+    "figma": "6172:165",
+    "nom": "Botwise smart Handoff",
+    "texte": "Botwise smart Handoff"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:161",
+    "nom": "Frame 2147237437",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:162",
+    "nom": "Frame 2147237438",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:163",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:165",
+    "nom": "Botwise smart Handoff",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "pilule-de-statut-sans-marque",
+  "nom": "Pilule de statut sans marque",
+  "famille": "controle",
+  "figma": "6175:428",
+  "largeur": 286,
+  "hauteur": 40,
+  "rendu": "html",
+  "debord": {
+   "gauche": 40,
+   "haut": 12,
+   "largeur_totale": 366,
+   "hauteur_totale": 182
+  },
+  "ecart_figma_pct": 1.21,
+  "textes": [
+   {
+    "figma": "6172:319",
+    "nom": "Description",
+    "texte": "Botwise Generating Fast Reply..."
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:319",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:320",
+    "nom": "fi_6356587",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:321",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6172:322",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6172:323",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6172:324",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6172:325",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6172:326",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6172:327",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6172:328",
+    "nom": "Vector",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "plateau-en-perspective",
+  "nom": "Plateau en perspective",
+  "famille": "controle",
+  "figma": "6175:430",
+  "largeur": 237,
+  "hauteur": 144,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 12,
+   "haut": 0,
+   "largeur_totale": 262,
+   "hauteur_totale": 145
+  },
+  "ecart_figma_pct": 0.35,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "curseur-nomme",
+  "nom": "Curseur nommé",
+  "famille": "curseur",
+  "figma": "6110:786",
+  "largeur": 81,
+  "hauteur": 46,
+  "rendu": "html",
+  "debord": {
+   "gauche": 2.8,
+   "haut": 1.8,
+   "largeur_totale": 100,
+   "hauteur_totale": 70
+  },
+  "ecart_figma_pct": 1.67,
+  "textes": [
+   {
+    "figma": "6110:678",
+    "nom": "Hugo",
+    "texte": "Hugo"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:679",
+    "nom": "Flèche",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:677",
+    "nom": "Étiquette",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:678",
+    "nom": "Hugo",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "fleche-seule",
+  "nom": "Flèche seule",
+  "famille": "curseur",
+  "figma": "6175:475",
+  "largeur": 30.0,
+  "hauteur": 30.0,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 86,
+   "hauteur_totale": 161
+  },
+  "ecart_figma_pct": 0.09,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "coin-corne-bas",
+  "nom": "Coin corné réaliste (bas droite)",
+  "famille": "document",
+  "figma": "4001:1503",
+  "largeur": 122,
+  "hauteur": 123.53,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 179,
+   "hauteur_totale": 130
+  },
+  "ecart_figma_pct": 0.28,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "coin-corne-haut",
+  "nom": "Coin corné (haut droite)",
+  "famille": "document",
+  "figma": "6244:309",
+  "largeur": 122,
+  "hauteur": 123.53,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 147,
+   "hauteur_totale": 192
+  },
+  "ecart_figma_pct": 0.26,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "document-pli-plat",
+  "nom": "Document à pli plat",
+  "famille": "document",
+  "figma": "6244:113",
+  "largeur": 180,
+  "hauteur": 238,
+  "rendu": "html",
+  "debord": {
+   "gauche": 65,
+   "haut": 12,
+   "largeur_totale": 310,
+   "hauteur_totale": 292
+  },
+  "ecart_figma_pct": 1.01,
+  "textes": [
+   {
+    "figma": "6244:123",
+    "nom": "2 480,00 €",
+    "texte": "2 480,00 €"
+   },
+   {
+    "figma": "6244:124",
+    "nom": "Titre devis",
+    "texte": "Devis"
+   },
+   {
+    "figma": "6244:125",
+    "nom": "Cuisine Bernard",
+    "texte": "Cuisine Bernard"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6244:114",
+    "nom": "Papier devis",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:115",
+    "nom": "Coin devis",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:116",
+    "nom": "Devis ligne 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:117",
+    "nom": "Devis montant 1",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:118",
+    "nom": "Devis ligne 2",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:119",
+    "nom": "Devis montant 2",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:120",
+    "nom": "Devis ligne 3",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:121",
+    "nom": "Devis montant 3",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:122",
+    "nom": "Filet devis",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6244:123",
+    "nom": "2 480,00 €",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6244:124",
+    "nom": "Titre devis",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6244:125",
+    "nom": "Cuisine Bernard",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "pilule-blanche",
+  "nom": "Pilule blanche à pastille",
+  "famille": "etat",
+  "figma": "6245:461",
+  "largeur": 173,
+  "hauteur": 37,
+  "rendu": "html",
+  "debord": {
+   "gauche": 13,
+   "haut": 2,
+   "largeur_totale": 199,
+   "hauteur_totale": 99
+  },
+  "ecart_figma_pct": 1.86,
+  "textes": [
+   {
+    "figma": "6245:465",
+    "nom": "Prêt à relire · 18:30",
+    "texte": "Prêt à relire · 18:30"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6245:462",
+    "nom": "Frame 2147237438",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6245:463",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6245:464",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6245:465",
+    "nom": "Prêt à relire · 18:30",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "pastille-icone-plate",
+  "nom": "Pastille d'icône plate (exemple enveloppe)",
+  "famille": "icone",
+  "figma": "6264:409",
+  "largeur": 32,
+  "hauteur": 32,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 32,
+   "hauteur_totale": 32
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "pastille-icone-vide",
+  "nom": "Pastille d'icône plate vide",
+  "famille": "icone",
+  "figma": "6267:724",
+  "largeur": 32,
+  "hauteur": 32,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 32,
+   "hauteur_totale": 32
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "rond-blanc-icone",
+  "nom": "Rond blanc d'icône (38 px)",
+  "famille": "icone",
+  "figma": "6295:411",
+  "largeur": 38,
+  "hauteur": 38,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 8,
+   "haut": 4.9,
+   "largeur_totale": 54,
+   "hauteur_totale": 72
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "tuile-blanche-vide",
+  "nom": "Petite tuile blanche vide",
+  "famille": "icone",
+  "figma": "6245:466",
+  "largeur": 36,
+  "hauteur": 36,
+  "rendu": "svg",
+  "debord": {
+   "gauche": -0.0,
+   "haut": -0.0,
+   "largeur_totale": 36,
+   "hauteur_totale": 36
+  },
+  "ecart_figma_pct": 0.48,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "tuile-fonction",
+  "nom": "Tuile de fonction (54 px + icône)",
+  "famille": "icone",
+  "figma": "6295:501",
+  "largeur": 54,
+  "hauteur": 54,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 54,
+   "hauteur_totale": 54
+  },
+  "ecart_figma_pct": 0.47,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "tuile-pastille-blanche",
+  "nom": "Pastille blanche de tuile vide",
+  "famille": "icone",
+  "figma": "6245:450",
+  "largeur": 34,
+  "hauteur": 34,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 4.3,
+   "haut": 3.5,
+   "largeur_totale": 43,
+   "hauteur_totale": 44
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "tuile-plaque-sable",
+  "nom": "Plaque sable de tuile vide",
+  "famille": "icone",
+  "figma": "6245:449",
+  "largeur": 48,
+  "hauteur": 48,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 13.3,
+   "haut": 13.3,
+   "largeur_totale": 76,
+   "hauteur_totale": 76
+  },
+  "ecart_figma_pct": 1.32,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "anneau-de-pourcentage",
+  "nom": "Anneau de pourcentage",
+  "famille": "interface",
+  "figma": "6110:779",
+  "largeur": 28,
+  "hauteur": 28,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0,
+   "largeur_totale": 28,
+   "hauteur_totale": 28
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "bouton-bleu-a-menu",
+  "nom": "Bouton bleu à menu",
+  "famille": "interface",
+  "figma": "6110:777",
+  "largeur": 220.3,
+  "hauteur": 38,
+  "rendu": "html",
+  "debord": {
+   "gauche": 26.4,
+   "haut": 0.5,
+   "largeur_totale": 274,
+   "hauteur_totale": 91
+  },
+  "ecart_figma_pct": 1.33,
+  "textes": [
+   {
+    "figma": "6110:595",
+    "nom": "Copier le lien d’équipe",
+    "texte": "Copier le lien d’équipe"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:592",
+    "nom": "Bouton fond",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:593",
+    "nom": "Bouton flèche fond",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:594",
+    "nom": "Icône lien",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:595",
+    "nom": "Copier le lien d’équipe",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6110:596",
+    "nom": "Chevron",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "courbe-et-zone",
+  "nom": "Courbe et zone",
+  "famille": "interface",
+  "figma": "6110:780",
+  "largeur": 570,
+  "hauteur": 200,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0.4,
+   "haut": 0,
+   "largeur_totale": 571,
+   "hauteur_totale": 251
+  },
+  "ecart_figma_pct": 7.94,
+  "textes": [
+   {
+    "figma": "6110:570",
+    "nom": "Description",
+    "texte": "Unread"
+   },
+   {
+    "figma": "6110:571",
+    "nom": "Description",
+    "texte": "12+"
+   },
+   {
+    "figma": "6110:576",
+    "nom": "Description",
+    "texte": "Avg Reply"
+   },
+   {
+    "figma": "6110:577",
+    "nom": "Description",
+    "texte": "2h delay"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:554",
+    "nom": "Line 295",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:555",
+    "nom": "Line 297",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:556",
+    "nom": "Line 298",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:557",
+    "nom": "Line 299",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:558",
+    "nom": "Line 300",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:559",
+    "nom": "Group 1597880875",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6110:560",
+    "nom": "Vector 2088",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:561",
+    "nom": "Vector 2087",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:562",
+    "nom": "Frame 2147261125",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:563",
+    "nom": "Group 1597880876",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6110:564",
+    "nom": "Ellipse 14306",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6110:565",
+    "nom": "Line 302",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:566",
+    "nom": "Frame 2147261120",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:567",
+    "nom": "Frame 2147261118",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:572",
+    "nom": "Line 303",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:573",
+    "nom": "Frame 2147261119",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:578",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "etiquette-d-etat",
+  "nom": "Étiquette d'état",
+  "famille": "interface",
+  "figma": "6110:774",
+  "largeur": 114,
+  "hauteur": 29,
+  "rendu": "html",
+  "debord": {
+   "gauche": 60,
+   "haut": 6,
+   "largeur_totale": 180,
+   "hauteur_totale": 171
+  },
+  "ecart_figma_pct": 1.3,
+  "textes": [
+   {
+    "figma": "6110:254",
+    "nom": "Description",
+    "texte": "Problème"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:247",
+    "nom": "Frame 2147240178",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:248",
+    "nom": "Frame 2147240177",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:249",
+    "nom": "warning-bold",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:254",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6110:255",
+    "nom": "Rectangle 34625248",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:256",
+    "nom": "Frame 2147240182",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:257",
+    "nom": "Rectangle 34625249",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6110:258",
+    "nom": "Rectangle 34625251",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6110:259",
+    "nom": "Rectangle 34625250",
+    "type": "RECTANGLE"
+   }
+  ]
+ },
+ {
+  "slug": "infobulle-sombre",
+  "nom": "Infobulle sombre",
+  "famille": "interface",
+  "figma": "6110:775",
+  "largeur": 144,
+  "hauteur": 231,
+  "rendu": "html",
+  "debord": {
+   "gauche": 17,
+   "haut": 3,
+   "largeur_totale": 178,
+   "hauteur_totale": 193
+  },
+  "ecart_figma_pct": 1.4,
+  "textes": [
+   {
+    "figma": "6110:662",
+    "nom": "Description",
+    "texte": "Unread"
+   },
+   {
+    "figma": "6110:663",
+    "nom": "Description",
+    "texte": "12+"
+   },
+   {
+    "figma": "6110:668",
+    "nom": "Description",
+    "texte": "Avg Reply"
+   },
+   {
+    "figma": "6110:669",
+    "nom": "Description",
+    "texte": "2h delay"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:655",
+    "nom": "Group 1597880876",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6110:656",
+    "nom": "Ellipse 14306",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6110:657",
+    "nom": "Line 302",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:658",
+    "nom": "Frame 2147261120",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:659",
+    "nom": "Frame 2147261118",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:660",
+    "nom": "Ellipse 14307",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6110:661",
+    "nom": "Frame 2147261117",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:664",
+    "nom": "Line 303",
+    "type": "LINE"
+   },
+   {
+    "figma": "6110:665",
+    "nom": "Frame 2147261119",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:666",
+    "nom": "Ellipse 14307",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6110:667",
+    "nom": "Frame 2147261117",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:670",
+    "nom": "Polygon 1",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "ligne-forte",
+  "nom": "Ligne forte",
+  "famille": "interface",
+  "figma": "6110:782",
+  "largeur": 120,
+  "hauteur": 8,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 120,
+   "hauteur_totale": 8
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "ligne-grise",
+  "nom": "Ligne grise",
+  "famille": "interface",
+  "figma": "6110:783",
+  "largeur": 176,
+  "hauteur": 6,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 176,
+   "hauteur_totale": 6
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "pilule-de-statut-ia",
+  "nom": "Pilule de statut IA",
+  "famille": "interface",
+  "figma": "6110:773",
+  "largeur": 286,
+  "hauteur": 40,
+  "rendu": "html",
+  "debord": {
+   "gauche": 40,
+   "haut": 12,
+   "largeur_totale": 366,
+   "hauteur_totale": 181
+  },
+  "ecart_figma_pct": 1.39,
+  "textes": [
+   {
+    "figma": "6110:842",
+    "nom": "L'agent prépare la réponse…",
+    "texte": "L'agent prépare la réponse…"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6110:842",
+    "nom": "L'agent prépare la réponse…",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6110:198",
+    "nom": "fi_6356587",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6110:199",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6110:200",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:201",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:202",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:203",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:204",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:205",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6110:206",
+    "nom": "Vector",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "rangee-squelette",
+  "nom": "Rangée squelette",
+  "famille": "interface",
+  "figma": "6110:781",
+  "largeur": 240,
+  "hauteur": 32,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 240,
+   "hauteur_totale": 32
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "cable-avec-segment-actif",
+  "nom": "Câble avec segment actif",
+  "famille": "lien",
+  "figma": "6175:443",
+  "largeur": 37,
+  "hauteur": 78,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.5,
+   "haut": 0.1,
+   "largeur_totale": 38,
+   "hauteur_totale": 79
+  },
+  "ecart_figma_pct": 0.64,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "cable-coude",
+  "nom": "Câble coudé",
+  "famille": "lien",
+  "figma": "6110:765",
+  "largeur": 220,
+  "hauteur": 180,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 220,
+   "hauteur_totale": 180
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "cable-courbe",
+  "nom": "Câble courbe",
+  "famille": "lien",
+  "figma": "6110:766",
+  "largeur": 220,
+  "hauteur": 180,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 220,
+   "hauteur_totale": 180
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "cable-droit",
+  "nom": "Câble droit",
+  "famille": "lien",
+  "figma": "6110:764",
+  "largeur": 220,
+  "hauteur": 60,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 220,
+   "hauteur_totale": 60
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "connexion-active-verte",
+  "nom": "Connexion active verte",
+  "famille": "lien",
+  "figma": "6175:444",
+  "largeur": 4.48,
+  "hauteur": 155.45,
+  "rendu": "png",
+  "debord": {
+   "gauche": 2.8,
+   "haut": 2.0,
+   "largeur_totale": 10,
+   "hauteur_totale": 160
+  },
+  "ecart_figma_pct": 6.22,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "contour-en-echo",
+  "nom": "Contour en écho",
+  "famille": "lien",
+  "figma": "6110:762",
+  "largeur": 129,
+  "hauteur": 271,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 115.5,
+   "haut": 16,
+   "largeur_totale": 245,
+   "hauteur_totale": 303
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "faisceau-d-arcs",
+  "nom": "Faisceau d'arcs",
+  "famille": "lien",
+  "figma": "6175:442",
+  "largeur": 375,
+  "hauteur": 130,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 455,
+   "hauteur_totale": 131
+  },
+  "ecart_figma_pct": 0.38,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "jointure",
+  "nom": "Jointure",
+  "famille": "lien",
+  "figma": "6110:761",
+  "largeur": 8,
+  "hauteur": 8,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 2,
+   "haut": 1,
+   "largeur_totale": 12,
+   "hauteur_totale": 16
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "lien-un-vers-plusieurs",
+  "nom": "Tracé « un vers plusieurs »",
+  "famille": "lien",
+  "figma": "6295:425",
+  "largeur": 248.5,
+  "hauteur": 74,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.5,
+   "haut": 0,
+   "largeur_totale": 250,
+   "hauteur_totale": 74
+  },
+  "ecart_figma_pct": 0.2,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "lignes-fines-en-eventail",
+  "nom": "Lignes fines en éventail",
+  "famille": "lien",
+  "figma": "6110:760",
+  "largeur": 803,
+  "hauteur": 122,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.2,
+   "haut": 0.5,
+   "largeur_totale": 804,
+   "hauteur_totale": 123
+  },
+  "ecart_figma_pct": 0.06,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "orbites",
+  "nom": "Orbites",
+  "famille": "lien",
+  "figma": "6110:763",
+  "largeur": 428,
+  "hauteur": 206,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 428,
+   "hauteur_totale": 206
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "avatars-photo-fond-couleur",
+  "nom": "Avatars photo fond couleur",
+  "famille": "logo-et-avatar",
+  "figma": "6175:439",
+  "largeur": 192,
+  "hauteur": 42,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 192,
+   "hauteur_totale": 42
+  },
+  "ecart_figma_pct": 1.44,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "avatars-photo-fond-sable",
+  "nom": "Avatars photo fond sable",
+  "famille": "logo-et-avatar",
+  "figma": "6175:438",
+  "largeur": 218,
+  "hauteur": 47,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 218,
+   "hauteur_totale": 47
+  },
+  "ecart_figma_pct": 0.01,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "fonds-textures",
+  "nom": "Fonds texturés",
+  "famille": "logo-et-avatar",
+  "figma": "6175:440",
+  "largeur": 19,
+  "hauteur": 119,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 19,
+   "hauteur_totale": 119
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "pastilles-de-logo-18-px",
+  "nom": "Pastilles de logo 18 px",
+  "famille": "logo-et-avatar",
+  "figma": "6175:436",
+  "largeur": 246,
+  "hauteur": 18,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 246,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 0.03,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "rangee-de-logos-bombes",
+  "nom": "Rangée de logos bombés",
+  "famille": "logo-et-avatar",
+  "figma": "6175:437",
+  "largeur": 414,
+  "hauteur": 44,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 8,
+   "haut": 4.9,
+   "largeur_totale": 430,
+   "hauteur_totale": 78
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "grille-d-assistance-humaine",
+  "nom": "Grille d'assistance humaine",
+  "famille": "notification",
+  "figma": "6175:423",
+  "largeur": 383.3,
+  "hauteur": 167.9,
+  "rendu": "html",
+  "debord": {
+   "gauche": 21,
+   "haut": 4,
+   "largeur_totale": 426,
+   "hauteur_totale": 238
+  },
+  "ecart_figma_pct": 0.49,
+  "textes": [
+   {
+    "figma": "6172:125",
+    "nom": "Description",
+    "texte": "Human Assist"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:125",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:126",
+    "nom": "Frame 2147261061",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:127",
+    "nom": "Frame 2147261059",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:128",
+    "nom": "Rectangle 34625379",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:129",
+    "nom": "Rectangle 34625380",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:130",
+    "nom": "Frame 2147261066",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:133",
+    "nom": "Rectangle 34625382",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:134",
+    "nom": "Rectangle 34625387",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:135",
+    "nom": "Rectangle 34625389",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:136",
+    "nom": "Rectangle 34625386",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:137",
+    "nom": "Frame 2147261064",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:140",
+    "nom": "Frame 2147261065",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:143",
+    "nom": "Frame 2147261060",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:144",
+    "nom": "Rectangle 34625387",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:145",
+    "nom": "Rectangle 34625380",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:146",
+    "nom": "Rectangle 34625386",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:147",
+    "nom": "Rectangle 34625388",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:148",
+    "nom": "Rectangle 34625389",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:149",
+    "nom": "Rectangle 34625390",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:150",
+    "nom": "Frame 2147261066",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:153",
+    "nom": "Frame 2147261067",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:156",
+    "nom": "Frame 2147261068",
+    "type": "FRAME"
+   }
+  ]
+ },
+ {
+  "slug": "message-de-canal",
+  "nom": "Message de canal",
+  "famille": "notification",
+  "figma": "6175:419",
+  "largeur": 303.05,
+  "hauteur": 46.25,
+  "rendu": "html",
+  "debord": {
+   "gauche": 29.2,
+   "haut": 19.5,
+   "largeur_totale": 362,
+   "hauteur_totale": 105
+  },
+  "ecart_figma_pct": 1.08,
+  "textes": [
+   {
+    "figma": "6172:241",
+    "nom": "Description",
+    "texte": "@danielcarter"
+   },
+   {
+    "figma": "6172:242",
+    "nom": "Description",
+    "texte": "Your service is amazing!"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:238",
+    "nom": "Frame 2147260758",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:239",
+    "nom": "image 2535",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:240",
+    "nom": "Frame 2147260750",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:241",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:242",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "message-de-canal-borde",
+  "nom": "Message de canal bordé",
+  "famille": "notification",
+  "figma": "6175:420",
+  "largeur": 251.93,
+  "hauteur": 46.25,
+  "rendu": "html",
+  "debord": {
+   "gauche": 29.2,
+   "haut": 19.5,
+   "largeur_totale": 311,
+   "hauteur_totale": 105
+  },
+  "ecart_figma_pct": 1.16,
+  "textes": [
+   {
+    "figma": "6172:247",
+    "nom": "Description",
+    "texte": "Order #5276"
+   },
+   {
+    "figma": "6172:248",
+    "nom": "Description",
+    "texte": "Need help tracking my shipment."
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:244",
+    "nom": "Frame 2147260757",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:245",
+    "nom": "image 2535",
+    "type": "RECTANGLE"
+   },
+   {
+    "figma": "6172:246",
+    "nom": "Frame 2147260750",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:247",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:248",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "message-en-creux-sable",
+  "nom": "Message en creux sable",
+  "famille": "notification",
+  "figma": "6175:421",
+  "largeur": 182,
+  "hauteur": 37,
+  "rendu": "html",
+  "debord": {
+   "gauche": 2.8,
+   "haut": 9.3,
+   "largeur_totale": 188,
+   "hauteur_totale": 48
+  },
+  "ecart_figma_pct": 3.85,
+  "textes": [
+   {
+    "figma": "6172:310",
+    "nom": "Description",
+    "texte": "Order  #1002"
+   },
+   {
+    "figma": "6172:311",
+    "nom": "Description",
+    "texte": "Need help tracking my shipment."
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:302",
+    "nom": "Frame 2147240374",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:303",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:304",
+    "nom": "SVGRepo_iconCarrier",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6172:309",
+    "nom": "Frame 2147261144",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:310",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:311",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "notification-d-alerte",
+  "nom": "Notification d'alerte",
+  "famille": "notification",
+  "figma": "6175:418",
+  "largeur": 196,
+  "hauteur": 45,
+  "rendu": "html",
+  "debord": {
+   "gauche": 4,
+   "haut": 2,
+   "largeur_totale": 204,
+   "hauteur_totale": 61
+  },
+  "ecart_figma_pct": 3.23,
+  "textes": [
+   {
+    "figma": "6150:656",
+    "nom": "Description",
+    "texte": "Fraud Detected"
+   },
+   {
+    "figma": "6150:657",
+    "nom": "Description",
+    "texte": "Cancel Order"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6150:650",
+    "nom": "Frame 2147261203",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6150:651",
+    "nom": "Frame 2147260889",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6150:652",
+    "nom": "bx:error",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6150:655",
+    "nom": "Frame 2147260882",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6150:656",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6150:657",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6150:658",
+    "nom": "Frame 2147261187",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6150:659",
+    "nom": "Dismis",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6150:660",
+    "nom": "Vector",
+    "type": "VECTOR"
+   }
+  ]
+ },
+ {
+  "slug": "pile-de-messages-estompee",
+  "nom": "Pile de messages estompée",
+  "famille": "notification",
+  "figma": "6175:422",
+  "largeur": 154.14,
+  "hauteur": 43.28,
+  "rendu": "html",
+  "debord": {
+   "gauche": 2.4,
+   "haut": 10.8,
+   "largeur_totale": 159,
+   "hauteur_totale": 55
+  },
+  "ecart_figma_pct": 3.65,
+  "textes": [
+   {
+    "figma": "6172:292",
+    "nom": "Description",
+    "texte": "_RK@fit"
+   },
+   {
+    "figma": "6172:293",
+    "nom": "Description",
+    "texte": "Your service is amazing!"
+   },
+   {
+    "figma": "6172:299",
+    "nom": "Description",
+    "texte": "@danielcarter"
+   },
+   {
+    "figma": "6172:300",
+    "nom": "Description",
+    "texte": "Your service is amazing!"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6172:287",
+    "nom": "Frame 2147261147",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:288",
+    "nom": "Frame 2147240374",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:289",
+    "nom": "Interface essential/twitter",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:291",
+    "nom": "Frame 2147261144",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:292",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:293",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:294",
+    "nom": "Frame 2147261146",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:295",
+    "nom": "Frame 2147240374",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:296",
+    "nom": "Interface essential/twitter",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:298",
+    "nom": "Frame 2147261144",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6172:299",
+    "nom": "Description",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6172:300",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "avatar-d-agent",
+  "nom": "Avatar d'agent",
+  "famille": "objet",
+  "figma": "6110:772",
+  "largeur": 56,
+  "hauteur": 56,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 8,
+   "haut": 3,
+   "largeur_totale": 72,
+   "hauteur_totale": 72
+  },
+  "ecart_figma_pct": 0.11,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "bouclier-en-relief",
+  "nom": "Bouclier en relief",
+  "famille": "objet",
+  "figma": "6110:768",
+  "largeur": 254.25,
+  "hauteur": 270.58,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 28.6,
+   "haut": 5.9,
+   "largeur_totale": 312,
+   "hauteur_totale": 317
+  },
+  "ecart_figma_pct": 0.19,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "nuage-en-relief",
+  "nom": "Nuage en relief",
+  "famille": "objet",
+  "figma": "6110:769",
+  "largeur": 449,
+  "hauteur": 351,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 22,
+   "haut": 58,
+   "largeur_totale": 529,
+   "hauteur_totale": 391
+  },
+  "ecart_figma_pct": 0.11,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "pastille-de-marque",
+  "nom": "Pastille de marque",
+  "famille": "objet",
+  "figma": "6110:767",
+  "largeur": 56,
+  "hauteur": 56,
+  "rendu": "png",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 104,
+   "hauteur_totale": 161
+  },
+  "ecart_figma_pct": 7.89,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "plateau-d-avatars",
+  "nom": "Plateau d'avatars",
+  "famille": "objet",
+  "figma": "6110:770",
+  "largeur": 208,
+  "hauteur": 58,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 0.0,
+   "haut": 0.0,
+   "largeur_totale": 210,
+   "hauteur_totale": 60
+  },
+  "ecart_figma_pct": 0.92,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "tuile-d-icone",
+  "nom": "Tuile d'icône",
+  "famille": "objet",
+  "figma": "6110:778",
+  "largeur": 44.81,
+  "hauteur": 44.81,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 12.8,
+   "haut": 12.8,
+   "largeur_totale": 72,
+   "hauteur_totale": 72
+  },
+  "ecart_figma_pct": 1.69,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "tuile-de-logo",
+  "nom": "Tuile de logo",
+  "famille": "objet",
+  "figma": "6110:771",
+  "largeur": 65,
+  "hauteur": 65,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 29.8,
+   "haut": 24.2,
+   "largeur_totale": 131,
+   "hauteur_totale": 126
+  },
+  "ecart_figma_pct": 0.52,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "jointure-page",
+  "nom": "Jointure de grille (page)",
+  "famille": "page",
+  "figma": "6077:11",
+  "largeur": 8,
+  "hauteur": 8,
+  "rendu": "svg",
+  "debord": {
+   "gauche": 2,
+   "haut": 1,
+   "largeur_totale": 12,
+   "hauteur_totale": 16
+  },
+  "ecart_figma_pct": 0.0,
+  "textes": [],
+  "calques": []
+ },
+ {
+  "slug": "tag-bleu-coche",
+  "nom": "Tag bleu · coche",
+  "famille": "tag",
+  "figma": "6264:225",
+  "largeur": 43,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 43,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 3.59,
+  "textes": [
+   {
+    "figma": "6264:400",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:230",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6264:231",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:400",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-bleu-point",
+  "nom": "Tag bleu · point",
+  "famille": "tag",
+  "figma": "6264:233",
+  "largeur": 40,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 40,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 3.85,
+  "textes": [
+   {
+    "figma": "6264:236",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:245",
+    "nom": "Ellipse 1",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6264:236",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-bleu-texte",
+  "nom": "Tag bleu · texte seul",
+  "famille": "tag",
+  "figma": "6264:220",
+  "largeur": 28.03,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 29,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 5.9,
+  "textes": [
+   {
+    "figma": "6264:221",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:221",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-gris-coche",
+  "nom": "Tag gris · coche",
+  "famille": "tag",
+  "figma": "6264:237",
+  "largeur": 43,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 43,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 4.2,
+  "textes": [
+   {
+    "figma": "6264:240",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:238",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6264:239",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:240",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-gris-en-cours",
+  "nom": "Tag gris · rond qui tourne",
+  "famille": "tag",
+  "figma": "6264:241",
+  "largeur": 41,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 41,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 4.4,
+  "textes": [
+   {
+    "figma": "6264:244",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:256",
+    "nom": "fi_6356587",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6264:257",
+    "nom": "Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6264:258",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:259",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:260",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:261",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:262",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:263",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:264",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:244",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-gris-point",
+  "nom": "Tag gris · point",
+  "famille": "tag",
+  "figma": "6264:332",
+  "largeur": 40,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 40,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 4.51,
+  "textes": [
+   {
+    "figma": "6264:334",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:333",
+    "nom": "Ellipse 1",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6264:334",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-gris-texte",
+  "nom": "Tag gris · texte seul",
+  "famille": "tag",
+  "figma": "6264:308",
+  "largeur": 32,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 32,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 5.64,
+  "textes": [
+   {
+    "figma": "6264:318",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:318",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-orange-coche",
+  "nom": "Tag orange · coche",
+  "famille": "tag",
+  "figma": "6264:285",
+  "largeur": 43,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 43,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 2.65,
+  "textes": [
+   {
+    "figma": "6264:288",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:286",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6264:287",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:288",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-orange-point",
+  "nom": "Tag orange · point",
+  "famille": "tag",
+  "figma": "6264:289",
+  "largeur": 40,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 40,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 2.85,
+  "textes": [
+   {
+    "figma": "6264:291",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:290",
+    "nom": "Ellipse 1",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6264:291",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-orange-texte",
+  "nom": "Tag orange · texte",
+  "famille": "tag",
+  "figma": "6264:401",
+  "largeur": 28.03,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 29,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 4.29,
+  "textes": [
+   {
+    "figma": "6264:402",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:402",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-vert-coche",
+  "nom": "Tag vert · coche",
+  "famille": "tag",
+  "figma": "6264:292",
+  "largeur": 42,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 42,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 1.65,
+  "textes": [
+   {
+    "figma": "6264:295",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:293",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6264:294",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:295",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-vert-point",
+  "nom": "Tag vert · point",
+  "famille": "tag",
+  "figma": "6264:296",
+  "largeur": 39,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 39,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 1.78,
+  "textes": [
+   {
+    "figma": "6264:298",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:297",
+    "nom": "Ellipse 1",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6264:298",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-vert-texte",
+  "nom": "Tag vert · texte",
+  "famille": "tag",
+  "figma": "6264:306",
+  "largeur": 28.03,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 29,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 4.97,
+  "textes": [
+   {
+    "figma": "6264:307",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:307",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-violet-coche",
+  "nom": "Tag violet · coche",
+  "famille": "tag",
+  "figma": "6264:266",
+  "largeur": 43,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 43,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 3.49,
+  "textes": [
+   {
+    "figma": "6264:269",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:267",
+    "nom": "Frame",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6264:268",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6264:269",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-violet-point",
+  "nom": "Tag violet · point",
+  "famille": "tag",
+  "figma": "6264:282",
+  "largeur": 40,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 40,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 3.75,
+  "textes": [
+   {
+    "figma": "6264:284",
+    "nom": "Description",
+    "texte": "60+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:283",
+    "nom": "Ellipse 1",
+    "type": "ELLIPSE"
+   },
+   {
+    "figma": "6264:284",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ },
+ {
+  "slug": "tag-violet-texte",
+  "nom": "Tag violet · texte",
+  "famille": "tag",
+  "figma": "6264:222",
+  "largeur": 28.03,
+  "hauteur": 18,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 29,
+   "hauteur_totale": 18
+  },
+  "ecart_figma_pct": 6.53,
+  "textes": [
+   {
+    "figma": "6264:223",
+    "nom": "Description",
+    "texte": "85+"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6264:223",
+    "nom": "Description",
+    "type": "TEXT"
+   }
+  ]
+ }
+]

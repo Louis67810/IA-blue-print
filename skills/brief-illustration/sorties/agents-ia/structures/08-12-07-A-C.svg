@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1139 420" width="1139" height="420">
+<rect x="0.5" y="0.5" width="1138" height="419" fill="none" stroke="#D6D0C8" stroke-dasharray="6 6"/>
+<text x="12" y="20" font-family="Inter Tight, Inter, sans-serif" font-size="11" fill="#A09A94">pas de fond : posé sur la section</text>
+<rect x="150" y="60" width="840" height="300" rx="18" fill="#FFFFFF" stroke="#E8E2DC" opacity="0.55"/>
+<rect x="150" y="60" width="210" height="300" rx="18" fill="#EEE7DF" opacity="0.5"/><text x="172" y="92" font-family="Inter Tight, Inter, sans-serif" font-size="13" font-weight="500" fill="#595959" text-anchor="start">Nodal</text>
+<circle cx="184" cy="120" r="11" fill="#F3F0ED"/><circle cx="184" cy="120" r="4.4" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="204" y="116" width="110" height="7" rx="3.5" fill="#ECE7E1"/>
+<circle cx="184" cy="164" r="11" fill="#F3F0ED"/><circle cx="184" cy="164" r="4.4" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="204" y="160" width="110" height="7" rx="3.5" fill="#ECE7E1"/>
+<circle cx="184" cy="208" r="11" fill="#F3F0ED"/><circle cx="184" cy="208" r="4.4" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="204" y="204" width="110" height="7" rx="3.5" fill="#ECE7E1"/>
+<circle cx="184" cy="252" r="11" fill="#F3F0ED"/><circle cx="184" cy="252" r="4.4" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="204" y="248" width="110" height="7" rx="3.5" fill="#ECE7E1"/>
+<circle cx="184" cy="296" r="11" fill="#F3F0ED"/><circle cx="184" cy="296" r="4.4" fill="none" stroke="#333" stroke-width="1.3"/>
+<rect x="204" y="292" width="110" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="110" width="170" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="124" width="110" height="6" rx="3.0" fill="#F1EDE8"/>
+<rect x="830" y="110" width="120" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="158" width="170" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="172" width="110" height="6" rx="3.0" fill="#F1EDE8"/>
+<rect x="830" y="158" width="120" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="206" width="170" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="220" width="110" height="6" rx="3.0" fill="#F1EDE8"/>
+<rect x="830" y="206" width="120" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="254" width="170" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="268" width="110" height="6" rx="3.0" fill="#F1EDE8"/>
+<rect x="830" y="254" width="120" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="302" width="170" height="7" rx="3.5" fill="#ECE7E1"/>
+<rect x="390" y="316" width="110" height="6" rx="3.0" fill="#F1EDE8"/>
+<rect x="830" y="302" width="120" height="7" rx="3.5" fill="#ECE7E1"/>
+<line x1="400" y1="300" x2="760" y2="300" stroke="#CECBCA"/><line x1="400" y1="258" x2="400" y2="300" stroke="#CECBCA"/><line x1="520" y1="258" x2="520" y2="300" stroke="#CECBCA"/><line x1="640" y1="258" x2="640" y2="300" stroke="#CECBCA"/><line x1="760" y1="258" x2="760" y2="300" stroke="#CECBCA"/><line x1="520" y1="300" x2="640" y2="300" stroke="#4FB4F2" stroke-width="2.5"/><g opacity="1"><rect x="353.0" y="163.0" width="94" height="94" rx="29" fill="#F1EDE8" stroke="#E2DCD5"/><rect x="358.0" y="168.0" width="84" height="84" rx="24" fill="#FFFFFF" stroke="#E4DED8"/><rect x="384.0" y="194.0" width="31.9" height="31.9" rx="3" fill="none" stroke="#4FB4F2" stroke-width="2"/></g>
+<text x="400" y="330" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#595959" text-anchor="middle">Messagerie</text>
+<g opacity="1"><rect x="473.0" y="163.0" width="94" height="94" rx="29" fill="#F1EDE8" stroke="#E2DCD5"/><rect x="478.0" y="168.0" width="84" height="84" rx="24" fill="#FFFFFF" stroke="#E4DED8"/><rect x="504.0" y="194.0" width="31.9" height="31.9" rx="3" fill="none" stroke="#2E9E5B" stroke-width="2"/></g>
+<text x="520" y="330" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#595959" text-anchor="middle">Tableur</text>
+<g opacity="1"><rect x="593.0" y="163.0" width="94" height="94" rx="29" fill="#F1EDE8" stroke="#E2DCD5"/><rect x="598.0" y="168.0" width="84" height="84" rx="24" fill="#FFFFFF" stroke="#E4DED8"/><rect x="624.0" y="194.0" width="31.9" height="31.9" rx="3" fill="none" stroke="#E8833A" stroke-width="2"/></g>
+<text x="640" y="330" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#595959" text-anchor="middle">Agenda</text>
+<g opacity="1"><rect x="713.0" y="163.0" width="94" height="94" rx="29" fill="#F1EDE8" stroke="#E2DCD5"/><rect x="718.0" y="168.0" width="84" height="84" rx="24" fill="#FFFFFF" stroke="#E4DED8"/><rect x="744.0" y="194.0" width="31.9" height="31.9" rx="3" fill="none" stroke="#E5689E" stroke-width="2"/></g>
+<text x="760" y="330" font-family="Inter Tight, Inter, sans-serif" font-size="11.5" font-weight="500" fill="#595959" text-anchor="middle">Compta</text>
+<text x="14" y="410" font-family="Inter Tight, Inter, sans-serif" font-size="9" font-weight="500" fill="#A09A94" text-anchor="start">Point focal : les 4 tuiles devant le panneau (50 %, 50 %) · panneau à 55 %</text>
+</svg>

@@ -25,3 +25,4 @@ Pour savoir pourquoi les choses sont ainsi, et ne pas refaire une erreur déjà 
 | 03/12 | Six illustrations Délesto dessinées depuis les briefs | premier essai complet avec les nouveaux composants |
 | 04/12 | Création de ce dépôt | qu'une autre IA puisse comprendre et améliorer l'ensemble |
 | 04/12 | Retours de Louis sur Délesto : documents plutôt que tickets, pas de case dans une case, liens sous les ombres, bon téléphone selon le contexte, lumières pour les processus, plus de micro-couleurs | corrections faites par Louis dans Figma, écrites en R24 à R29 avec contre-exemples E36 à E41 |
+| 08/12 | Sortie web en plus de Figma : banque de composants et banque de sections exportées de Figma, converties en HTML/SVG et vérifiées pixel par pixel contre le rendu Figma ; `illustrateur` et `mise-en-page` composent avec ces pièces (`kit.py`, `page.py`) | que l'agent fasse sur une page web ce qu'il fait dans Figma, au même niveau, sans redessiner les pièces à la main |

@@ -1,6 +1,6 @@
 ---
 name: mise-en-page
-description: Metteur en page de Louis. Transforme une demande ou un brief client en contenu de page (phase A : plan, une idée par section, layout choisi dans une grande banque avec pour / contre, textes exacts), puis en sections propres dans Figma via Figwright (phase B : grille 12 colonnes, traits, jointures, bandes, items clonés du template, emplacements d'illustration séparés). Sait aussi « refaire cette section » à partir d'une capture ou d'une référence. À utiliser quand Louis demande une page, une landing, une mise en page, une structure, un fil de fer, des sections, ou de refaire une section. Les illustrations ne sont jamais dessinées ici : elles passent par brief-illustration puis illustrateur.
+description: Metteur en page de Louis. Transforme une demande ou un brief client en contenu de page (phase A : plan, une idée par section, layout choisi dans une grande banque avec pour / contre, textes exacts), puis en sections propres dans Figma via Figwright ou en page web (phase B : grille 12 colonnes, traits, jointures, bandes, items clonés du template, emplacements d'illustration séparés). Sait aussi « refaire cette section » à partir d'une capture ou d'une référence. À utiliser quand Louis demande une page, une landing, une mise en page, une structure, un fil de fer, des sections, ou de refaire une section. Les illustrations ne sont jamais dessinées ici : elles passent par brief-illustration puis illustrateur.
 ---
 
 # Mise en page (contenu → sections)
@@ -47,6 +47,7 @@ S'arrêter à la sortie demandée : qui veut des textes ne reçoit pas une maque
 | `references/apercus/bon-layout/*.jpg` | la banque « Bon Layout » de Louis (page Inspiration 6086:185) |
 | `gabarits/contenu.md`, `gabarits/emplacements.md` | les formes exactes des sorties |
 | `outils/anatomie.py` | refait le découpage à partir d'un snapshot Figwright (voir « Ajouter une section à la banque ») |
+| `web/` | **[08/12] la phase B en page web** : `page.py` (composer), `sections.json` + `sections/<code>.html` (la banque de sections exportée et vérifiée), `LISEZ-MOI.md` (mode d'emploi, scores, refaire l'export), `outils/` |
 | `journal-des-retours.md` | chaque retour de Louis → règle → fichier |
 
 Fichiers d'autres skills à connaître : `../illustration-systeme/pages/grille.md` (grille, palette, ressources à cloner), `../illustration-systeme/pages/grammaire.md` (ordre des sections par type de page), `../illustration-systeme/motifs/README.md` (lumières, ombre de store, motifs), `../illustration-systeme/retours/` (retours de Louis sur les landings).
@@ -71,15 +72,36 @@ Puis **s'arrêter** et montrer le plan à Louis.
 ## Phase B : structure dans Figma
 1. Créer une page Figma « Test · <projet> (<date>) » et un cadre 1440 de fond `#F7F5F3`, avec la grille 12 colonnes (marge 150, gouttière 20) et les deux rails.
 2. Pour chaque section, ouvrir `anatomie/<type>.md` du layout choisi et la reproduire **item par item** :
-   - cloner les items du template (en-tête, cartes, rangée de chiffres, onglets…) par leurs nœuds (`clone_node` + `reparent_nodes`), jamais une section entière quand la landing doit être nouvelle (règle du 08/11) ;
-   - poser les traits `#D6D0C8`, une **jointure ronde** (6077:11) à chaque croisement, la **bande hachurée** entre deux sections (6001:661 / 6001:665) ;
+   - cloner les items (en-tête, cartes, rangée de chiffres, onglets…) **depuis la copie posée dans la fiche de la banque de sections** (page 6182:5, fiche `6182:NN` de `banque-sections.md`), par leurs nœuds (`clone_node` + `reparent_nodes`), jamais une section entière quand la landing doit être nouvelle (règle du 08/11). **Jamais depuis les nœuds d'origine du template** (`4001:…`, `6001:…`, `6027:…` cités en « Source » ou « Section(s) de référence ») ni depuis une ancienne page de test : ils gardent l'ancien indigo. Voir l'encadré « Couleurs » ci-dessous ;
+   - poser les traits `#D6D0C8` et une **jointure ronde** (6077:11) à chaque croisement. **Bande hachurée** : seulement là où la fiche de la banque en montre une, au même endroit ; jamais par défaut entre toutes les sections, jamais dans une section, ni collée à une bannière ou au pied de page (retour du 08/12) ;
    - respecter les espacements (en-tête → grille 60, surtitre → titre 8, titre → intro 16) et les rôles typo de `grille-et-items.md` §2 ;
    - écrire les textes de `contenu.md` (Inter ; recréer les textes Switzer / Inter Tight) ;
    - à la place de chaque illustration : un **emplacement** gris nommé `Illustration · L × H · <n°>-<lettre> · <bénéfice>` à la taille exacte du layout.
 3. Décors (motifs, lumière, bandes) : cloner les nœuds de `grille-et-items.md` §6. **Tuiles bleues et barres de lumière : uniquement avec les outils de `../illustration-systeme/motifs/TEXTURES.md`** (taille exacte de l'emplacement, jamais un cadre étiré). Pas de section sombre au milieu.
 4. `get_screenshot` de la page entière ; vérifier avec le Contrôle ci-dessous ; corriger (2 tours au plus).
+
+**Ressources de composants (retour du 08/12)** : la mise en page a accès à **toute la banque de composants d'illustration** (page Figma 6110:17, index `../illustrateur/references/banque.md`). Tout ce qui est un composant (curseur nommé **6110:786**, flèche seule 6175:475, tags, boutons, cadre double, rond blanc d'icône 6295:411…) se prend là par `create_instance` ou `clone_node`, jamais refait à la main (une flèche + un rectangle orange posés à côté ne font pas un curseur nommé).
+
+**Emplacements et ombres (retour du 08/12)**
+- Un emplacement d'illustration posé sur une section (surtout le **hero**, avec ses tuiles et sa lumière) **n'a pas de fond** : l'illustration se pose directement sur la section, comme un calque par-dessus. Pas de carré sable ou gris derrière, pas de texte posé « sur un carré ». Le gris de l'emplacement ne sert qu'en phase B, il s'enlève quand on dessine. Seules les cases de grille déjà dessinées par la fiche (bento, case gauche/droite) gardent leur fond de case.
+- **Ombres coupées** : un cadre en `clipsContent` (overflow hidden) coupe les ombres des cartes posées près du bord. Mettre `clipsContent` à faux sur l'emplacement, ou laisser au moins 40 px entre une carte à ombre et le bord. Couper par le bord seulement quand c'est voulu (carte qui sort du cadre), et vérifier en capture qu'aucune ombre n'est tranchée net.
+
+**Couleurs, fenêtre, tags (retours de Louis du 08/12, page Nodal)**
+- **Plus aucun violet / indigo** (`#3745F1`, `#3746F1`, `#303CE2`, `#828CF7`, dégradés indigo) : ni surtitre, ni logo, ni onglet actif, ni chevron de FAQ, ni bannière, ni logotype du pied de page. Le bleu de marque est **`#4FB4F2`** (DA/Bleu). Le seul autre bleu permis est celui des tags « validé » de la banque d'illustrations (`#01A3E3`). Aucun autre bleu inventé (`#4F8BF5`, `#2563EB`…). Après avoir construit, chercher ces couleurs dans la page et les remplacer.
+- **Le hero n'a pas forcément de fenêtre de navigateur** (points rouge/jaune/vert + onglet). La garder seulement si l'illustration est vraiment « un site ou une appli ouverts ». Si l'illustration est une interface métier (une liste de devis, une carte), poser l'emplacement directement, sans cadre de navigateur.
+- **Pas de tags ou pastilles inventés** : des pilules du type « Heures gagnées · Tâches bouclées · Agents actifs » posées sous un texte n'existent dans aucune section de la banque. Ne mettre que les items que la fiche montre (mini-cartes, chiffres, boutons). Si la fiche montre des mini-cartes, ce sont des cartes avec icône et phrase, pas des pilules.
+- **Pied de page** : partir de R9 (6182:34) : marque bleue, pas de grand logotype indigo en bas. Les phrases de statut (« Tous les services fonctionnent », « Hébergé en France… ») ne restent que si le client les a données.
+- **Icônes** des sections (avantages, onglets, mini-cartes) : Heroicons au trait, depuis `../illustrateur/references/heroicons/` (`python heroicon.py <nom> <couleur>`), en `#4FB4F2` ou en gris comme dans la fiche. Jamais une autre bibliothèque.
 5. Écrire `sorties/<projet>/emplacements.md` (gabarit `gabarits/emplacements.md`) avec le nœud de chaque emplacement.
 6. Montrer la capture et `emplacements.md` à Louis. La suite : `brief-illustration` (qui lit `emplacements.md`), puis `illustrateur`.
+
+## Phase B en page web (08/12)
+Même travail que la phase B dans Figma, mais la page sort en HTML. La banque de sections (fiches 6182:5) est exportée et vérifiée dans `web/` : chaque section est la copie exacte de sa fiche, convertie en HTML/CSS/SVG, avec son écart mesuré contre le rendu Figma (`web/sections.json`). Mode d'emploi, codes et scores : `web/LISEZ-MOI.md`.
+- **Composer** avec `web/page.py` : `Page(nom)` → `.section(code, textes=…, masquer=…, styles=…, illustrations=…)` → `.espace()` → `.ecrire()` → `.rendu()`. On pose les sections de la banque, on change leurs textes, on masque ou recolore des calques. C'est le pendant de « cloner les items depuis la fiche » : **jamais une section ou un item refait à la main en CSS**.
+- Les règles de la phase B s'appliquent pareil : couleurs (plus d'indigo, bleu `#4FB4F2`), pas de tags inventés, bandes hachurées seulement là où la fiche en montre, R9 pour le pied de page, emplacements sans fond sur le hero.
+- **Illustrations** : un emplacement = un calque nommé de la section ; `illustrations={'<calque>': 'sortie/04-A.html'}` y met l'illustration faite par `illustrateur` avec son kit web (`../illustrateur/web/`).
+- **Contrôle** : `p.rendu('page.png')` puis regarder la capture avec le Contrôle ci-dessous, comme le `get_screenshot` de Figma.
+- Une section qui manque dans `sections.json` se convertit depuis sa fiche Figma : `web/LISEZ-MOI.md` § « Refaire l'export ».
 
 ## Une seule section (la copie existe déjà)
 Pour « fais-moi une section » quand Louis donne le texte. **Pas de phase A, pas de plan de page, pas de nouvelle page 1440 complète.** Les points ci-dessous sont des repères : passer ceux que la demande règle déjà, et changer l'ordre si l'idée d'image vient avant la structure.
@@ -102,7 +124,9 @@ Si la section est déjà construite et qu'il ne manque que les illustrations, ne
 Quand Louis ajoute une référence (page Inspiration, ses sites) : la découper (ci-dessus), ajouter son `anatomie/<type>.md`, son aperçu dans `apercus/`, et une fiche dans `layouts.md` avec **pour / contre** et la note de Louis s'il y en a une (les notes posées en texte sur les images se lisent avec `get_design_context` ; les commentaires Figma ne se lisent pas).
 
 ## Contrôle (page entière)
-- [ ] Grille : contenu entre 150 et 1290, rails, traits `#D6D0C8`, jointures rondes à tous les croisements, bandes hachurées entre les sections.
+- [ ] Grille : contenu entre 150 et 1290, rails, traits `#D6D0C8`, jointures rondes à tous les croisements ; bandes hachurées seulement où la fiche de la banque en met.
+- [ ] Couleurs : aucun violet / indigo nulle part (chercher `#3745F1`, `#3746F1`, `#303CE2`) ; un seul bleu de marque `#4FB4F2`.
+- [ ] Rien d'inventé : pas de tags ou pilules absents de la fiche, pas de fenêtre de navigateur par habitude, icônes Heroicons.
 - [ ] Hero centré, illustration en dessous ; aucun gauche/droite hors d'une case.
 - [ ] Rythme : jamais deux layouts de même forme à la suite ; ≥ 6 layouts ; un bloc saturé ; seul le pied de page sombre.
 - [ ] Typo : uniquement les rôles de `grille-et-items.md` §2 ; aucune taille inventée.

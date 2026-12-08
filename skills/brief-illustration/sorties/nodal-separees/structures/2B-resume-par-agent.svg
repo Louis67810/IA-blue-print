@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="597" viewBox="0 0 569 597">
+<defs><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient><linearGradient id="fr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5F3F0" stop-opacity="0"/><stop offset="1" stop-color="#F5F3F0" stop-opacity="1"/></linearGradient></defs>
+<rect width="569" height="597" fill="#F5F3F0"/>
+<text x="10" y="14" font-family="monospace" font-size="9" fill="#B5AEA6">2B · réf. figma-04-03 · 569 × 597 · plan, pas illustration</text>
+<rect x="96" y="70" width="320" height="500" rx="14" fill="#FFFFFF" stroke="#E3DDD5" stroke-width="1" opacity="1"/>
+<text x="120" y="102" font-family="Inter Tight, Inter, sans-serif" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="start" opacity="1">Point du mardi 9 décembre</text>
+<text x="120" y="120" font-family="Inter Tight, Inter, sans-serif" font-size="10" font-weight="500" fill="#707070" text-anchor="start" opacity="1">Envoyé à 7:30</text>
+<line x1="120" y1="138" x2="392" y2="138" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<text x="120" y="160" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Factures · 06:12</text>
+<text x="120" y="178" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="start" opacity="1">6 factures saisies dans la compta.</text>
+<rect x="120" y="190" width="180" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="164" r="19" fill="#FFFFFF" stroke="#DCD5CC" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="164" r="7.9799999999999995" fill="none" stroke="#2E9E5B" stroke-width="2" opacity="1"/>
+<line x1="120" y1="238" x2="392" y2="238" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<text x="120" y="260" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Relances · 06:40</text>
+<text x="120" y="278" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="start" opacity="1">3 clients relancés. Garage Vidal a payé.</text>
+<rect x="120" y="290" width="170" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="264" r="19" fill="#FFFFFF" stroke="#DCD5CC" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="264" r="7.9799999999999995" fill="none" stroke="#C8892A" stroke-width="2" opacity="1"/>
+<line x1="120" y1="338" x2="392" y2="338" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<text x="120" y="360" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">Agenda · 07:05</text>
+<text x="120" y="378" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="start" opacity="1">2 rendez-vous confirmés pour jeudi.</text>
+<rect x="120" y="390" width="160" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="364" r="19" fill="#FFFFFF" stroke="#DCD5CC" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="364" r="7.9799999999999995" fill="none" stroke="#E5689E" stroke-width="2" opacity="1"/>
+<line x1="120" y1="438" x2="392" y2="438" stroke="#EEE9E3" stroke-width="1" opacity="1"/>
+<text x="120" y="460" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="500" fill="#1A1A1A" text-anchor="start" opacity="1">À valider</text>
+<text x="120" y="478" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#707070" text-anchor="start" opacity="1">Devis Benali · cuisine</text>
+<rect x="120" y="490" width="150" height="6" rx="3.0" fill="#E6E1DA" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="464" r="19" fill="#FFFFFF" stroke="#DCD5CC" stroke-width="1" opacity="1"/>
+<circle cx="457" cy="464" r="7.9799999999999995" fill="none" stroke="#4FB4F2" stroke-width="2" opacity="1"/>
+<rect x="300" y="452" width="92" height="28" rx="14" fill="#1A1A1A" stroke="none" stroke-width="1" opacity="1"/>
+<text x="336" y="470" font-family="Inter Tight, Inter, sans-serif" font-size="11" font-weight="500" fill="#FFFFFF" text-anchor="middle" opacity="1">Valider</text>
+<rect x="0" y="510" width="569" height="87" fill="url(#fb)"/>
+</svg>

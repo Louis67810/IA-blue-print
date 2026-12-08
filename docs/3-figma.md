@@ -21,6 +21,8 @@ Les autres pages « Test · … » sont d'anciens essais. Les visuels LinkedIn p
 
 Les ids ne valent que dans leur fichier.
 
+**Version web (08/12)** : la banque de composants (6110:17) et la banque de sections (6182:5) sont exportées en HTML/SVG dans `illustrateur/web/` et `mise-en-page/web/`. Quand la banque change dans Figma, refaire l'export (marche à suivre dans les deux `LISEZ-MOI.md`) ; sinon le web ne voit pas la modification.
+
 ## Le style en bref
 - Fond sable `#F7F5F3`, variantes `#F3F0ED` et `#EFEBE7`. Traits `#D6D0C8`. Encre `#1A1A1A`. Texte `#595959`, secondaire `#707070`.
 - **Bleu de marque : `#4FB4F2`** (style `DA/Bleu`), relevé le 03/12/2026. L'ancien indigo `#3745F1` reste dans des travaux et des fichiers plus vieux : ne pas le reprendre.
