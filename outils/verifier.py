@@ -72,7 +72,7 @@ for t in tous:
     if not re.search(r"\.(md|py|mjs|js|json|html|css|txt|ts|log)$", t) or t == "outils/verifier.py":
         continue
     txt = lire(os.path.join(R, t))
-    if SECRET.search(txt):
+    if SECRET.search(re.sub(r"data:[\w/+.-]+;base64,[A-Za-z0-9+/=]+", "", txt)):  # images et polices intégrées : pas des secrets
         pb.append(f"secret possible : {t}")
     if PERSO.search(txt) and not any(i in "/" + t for i in IGNORE):
         pb.append(f"chemin propre à un ordinateur : {t}")

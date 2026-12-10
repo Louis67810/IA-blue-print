@@ -71,14 +71,15 @@ Puis **s'arrêter** et montrer le plan à Louis.
 
 ## Phase B : structure dans Figma
 1. Créer une page Figma « Test · <projet> (<date>) » et un cadre 1440 de fond `#F7F5F3`, avec la grille 12 colonnes (marge 150, gouttière 20) et les deux rails.
-2. Pour chaque section, ouvrir `anatomie/<type>.md` du layout choisi et la reproduire **item par item** :
+2. Pour chaque section, **regarder d'abord la référence visuelle** (retour du 10/12) : l'image `web/sections/<code>.png` (le rendu exact de la section de la fiche, une image par section ; L74a, L74b… quand une fiche en a plusieurs) et, dans Figma, `get_screenshot` de la section posée dans la fiche. On reproduit ce qu'on voit : proportions, place des blocs, traits, jointures, densité, alignements. L'anatomie dit *comment* c'est fait, l'image dit *à quoi ça doit ressembler*. Puis ouvrir `anatomie/<type>.md` du layout choisi et la reproduire **item par item** :
    - cloner les items (en-tête, cartes, rangée de chiffres, onglets…) **depuis la copie posée dans la fiche de la banque de sections** (page 6182:5, fiche `6182:NN` de `banque-sections.md`), par leurs nœuds (`clone_node` + `reparent_nodes`), jamais une section entière quand la landing doit être nouvelle (règle du 08/11). **Jamais depuis les nœuds d'origine du template** (`4001:…`, `6001:…`, `6027:…` cités en « Source » ou « Section(s) de référence ») ni depuis une ancienne page de test : ils gardent l'ancien indigo. Voir l'encadré « Couleurs » ci-dessous ;
    - poser les traits `#D6D0C8` et une **jointure ronde** (6077:11) à chaque croisement. **Bande hachurée** : seulement là où la fiche de la banque en montre une, au même endroit ; jamais par défaut entre toutes les sections, jamais dans une section, ni collée à une bannière ou au pied de page (retour du 08/12) ;
    - respecter les espacements (en-tête → grille 60, surtitre → titre 8, titre → intro 16) et les rôles typo de `grille-et-items.md` §2 ;
    - écrire les textes de `contenu.md` (Inter ; recréer les textes Switzer / Inter Tight) ;
    - à la place de chaque illustration : un **emplacement** gris nommé `Illustration · L × H · <n°>-<lettre> · <bénéfice>` à la taille exacte du layout.
 3. Décors (motifs, lumière, bandes) : cloner les nœuds de `grille-et-items.md` §6. **Tuiles bleues et barres de lumière : uniquement avec les outils de `../illustration-systeme/motifs/TEXTURES.md`** (taille exacte de l'emplacement, jamais un cadre étiré). Pas de section sombre au milieu.
-4. `get_screenshot` de la page entière ; vérifier avec le Contrôle ci-dessous ; corriger (2 tours au plus).
+4. `get_screenshot` de la page entière ; vérifier avec le Contrôle ci-dessous ; corriger (2 tours au plus). **Comparer chaque section à sa référence** : capture de la section construite à côté de `web/sections/<code>.png`, et corriger ce qui s'en écarte sans raison (une différence voulue par le contenu se dit dans `emplacements.md`).
+   **Pour Louis** : sur la page de test, poser à droite de chaque section (x = 1440 + 160) un clone de la section de la fiche, nommé `Référence · <code>`, verrouillé (`lock_nodes`), pour qu'il compare d'un coup d'œil. Ne jamais cloner d'items depuis ces copies.
 
 **Ressources de composants (retour du 08/12)** : la mise en page a accès à **toute la banque de composants d'illustration** (page Figma 6110:17, index `../illustrateur/references/banque.md`). Tout ce qui est un composant (curseur nommé **6110:786**, flèche seule 6175:475, tags, boutons, cadre double, rond blanc d'icône 6295:411…) se prend là par `create_instance` ou `clone_node`, jamais refait à la main (une flèche + un rectangle orange posés à côté ne font pas un curseur nommé).
 
@@ -130,6 +131,7 @@ Quand Louis ajoute une référence (page Inspiration, ses sites) : la découper 
 - [ ] Hero centré, illustration en dessous ; aucun gauche/droite hors d'une case.
 - [ ] Rythme : jamais deux layouts de même forme à la suite ; ≥ 6 layouts ; un bloc saturé ; seul le pied de page sombre.
 - [ ] Typo : uniquement les rôles de `grille-et-items.md` §2 ; aucune taille inventée.
+- [ ] Chaque section ressemble à sa référence (`web/sections/<code>.png`) : mêmes proportions, même place des blocs ; la référence est posée à côté, nommée et verrouillée.
 - [ ] Textes : ceux de `contenu.md`, aux bonnes longueurs ; pas de texte qui déborde.
 - [ ] Chaque illustration est un emplacement nommé, à la bonne taille, listé dans `emplacements.md`.
 - [ ] Pas de lueur gratuite, pas de texture de fond inventée.
