@@ -1,0 +1,31 @@
+<svg width="350.0" height="345.0" viewBox="0.0 0.0 350.0 345.0" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_dddd_6019_49)">
+<path d="M271 12H79C71.268 12 65 18.268 65 26V103C65 110.732 71.268 117 79 117H271C278.732 117 285 110.732 285 103V26C285 18.268 278.732 12 271 12Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_dddd_6019_49" x="0" y="0" width="350" height="345" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="10"/>
+<feGaussianBlur stdDeviation="11"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.376 0 0 0 0 0.255 0 0 0 0 0.141 0 0 0 0.14 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_6019_49"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="41"/>
+<feGaussianBlur stdDeviation="20.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.376 0 0 0 0 0.255 0 0 0 0 0.141 0 0 0 0.12 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_6019_49" result="effect2_dropShadow_6019_49"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="91"/>
+<feGaussianBlur stdDeviation="27.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.376 0 0 0 0 0.255 0 0 0 0 0.141 0 0 0 0.07 0"/>
+<feBlend mode="normal" in2="effect2_dropShadow_6019_49" result="effect3_dropShadow_6019_49"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="163"/>
+<feGaussianBlur stdDeviation="32.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.376 0 0 0 0 0.255 0 0 0 0 0.141 0 0 0 0.02 0"/>
+<feBlend mode="normal" in2="effect3_dropShadow_6019_49" result="effect4_dropShadow_6019_49"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect4_dropShadow_6019_49" result="shape"/>
+</filter>
+</defs>
+</svg>

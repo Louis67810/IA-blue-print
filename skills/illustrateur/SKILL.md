@@ -47,7 +47,7 @@ Le brief n'est pas tout : **l'image de référence est l'inspiration principale*
 |---|---|
 | `references/banque.md` | les 61 composants et les pièces à cloner (id, taille, origine, usage), les styles DA/…, les pièges Figma |
 | `references/banque/*.jpg` | les images de la page de la banque |
-| `web/` | **le kit web** : les mêmes pièces en HTML/SVG (`kit.py`, `pieces.json`, `catalogue.png`, `LISEZ-MOI.md`) |
+| `web/` | **le kit web** : les mêmes pièces en HTML/SVG (`kit.py`, `pieces.json`, `catalogue.png`, `LISEZ-MOI.md`) et les 17 illustrations finies de la Section 1, clonables entières ou par blocs (`illustrations.json`, `illustrations/catalogue.png`) |
 | `../brief-illustration/references/da.md` | la vision de la DA |
 | `../brief-illustration/references/regles.md` | les règles de Louis (R1 à R23, interdits) |
 | `../brief-illustration/references/da/*.jpg` | les illustrations de la Section 1, pour comparer |
@@ -62,6 +62,8 @@ Le brief n'est pas tout : **l'image de référence est l'inspiration principale*
 
 ## Sortie web (08/12)
 Si Louis veut l'illustration **sur le web** (page HTML, site, sans Figma) ou si Figwright n'est pas ouvert, la même méthode s'applique avec le kit `web/` : mêmes pièces (exportées de la banque 6110:17 et vérifiées contre Figma), mêmes styles, mêmes règles. `create_instance` devient `il.piece(slug, x, y, …)` ; la capture de contrôle est `il.rendu(...)`. Tout est dans `web/LISEZ-MOI.md` ; les slugs se voient sur `web/catalogue.png`. Une illustration déjà dessinée dans Figma passe en web avec `web/outils/figma_vers_web.py` (moins de 1 % d'écart sur les deux essais Nodal). Quand la banque Figma change, refaire le kit (`web/LISEZ-MOI.md` § « Mettre à jour »).
+
+Retour du 11/12 : sur le web, le style décrochait parce que l'agent recomposait en HTML libre ce que, dans Figma, il clone d'une illustration finie. Sur le web aussi, **partir d'une illustration finie de la Section 1 (`il.illustration`) ou de ses blocs (`il.bloc` : une carte, une rangée, un panneau, un socle)**, compléter avec les pièces, et n'écrire du HTML libre qu'en dernier recours, avec les classes de `kit.css`.
 
 ## Retours de Louis du 04/12 (après les six illustrations Délesto)
 Règles et contre-exemples complets : `../brief-illustration/references/regles.md` (R24 à R29) et `exemples.md` (E36 à E41).

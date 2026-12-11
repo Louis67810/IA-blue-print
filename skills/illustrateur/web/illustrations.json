@@ -1,0 +1,3911 @@
+[
+ {
+  "slug": "bento-hub-4-cases",
+  "titre": "Section bento 4 cases : courbe, carte d'alerte, carte du monde et langues, pilule + liste à interrupteurs",
+  "figma": "6002:714",
+  "largeur": 1139,
+  "hauteur": 1303,
+  "ecart_figma_pct": 1.72,
+  "textes": [
+   "Benefits",
+   "Advanced AI\nDriven Support Hub",
+   "Conversation Trends",
+   "+18%",
+   "Avg Response Efficiency",
+   "Jan 5, 18:42",
+   "Intent",
+   "Order Issue",
+   "Confidence",
+   "92%",
+   "Resolution Boost",
+   "+14%",
+   "60",
+   "40",
+   "20",
+   "0",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec",
+   "Jan",
+   "Feb",
+   "Insight",
+   "Conversation Intelligence",
+   "Botwise analyzes customer intent and context to deliver accurate responses and smarter automated conversations.",
+   "High Risk",
+   "Fraud Detected",
+   "Cancel Order",
+   "Security",
+   "AI Fraud Prevention"
+  ],
+  "blocs": [
+   {
+    "figma": "6002:715",
+    "nom": "Frame 2147240231",
+    "x": 0,
+    "y": 0,
+    "largeur": 1139,
+    "hauteur": 135,
+    "niveau": 1,
+    "textes": [
+     "Benefits",
+     "Advanced AI\nDriven Support Hub"
+    ]
+   },
+   {
+    "figma": "6002:718",
+    "nom": "Frame 2147240237",
+    "x": 0,
+    "y": 195,
+    "largeur": 1139,
+    "hauteur": 1108,
+    "niveau": 1,
+    "textes": [
+     "Conversation Trends",
+     "+18%",
+     "Avg Response Efficiency",
+     "Jan 5, 18:42",
+     "Intent",
+     "Order Issue",
+     "Confidence",
+     "92%"
+    ]
+   },
+   {
+    "figma": "6002:719",
+    "nom": "Frame 2147240235",
+    "x": 0,
+    "y": 195,
+    "largeur": 1139,
+    "hauteur": 554,
+    "niveau": 2,
+    "textes": [
+     "Conversation Trends",
+     "+18%",
+     "Avg Response Efficiency",
+     "Jan 5, 18:42",
+     "Intent",
+     "Order Issue",
+     "Confidence",
+     "92%"
+    ]
+   },
+   {
+    "figma": "6002:720",
+    "nom": "Frame 2147240233",
+    "x": 0,
+    "y": 195,
+    "largeur": 568,
+    "hauteur": 554,
+    "niveau": 3,
+    "textes": [
+     "Conversation Trends",
+     "+18%",
+     "Avg Response Efficiency",
+     "Jan 5, 18:42",
+     "Intent",
+     "Order Issue",
+     "Confidence",
+     "92%"
+    ]
+   },
+   {
+    "figma": "6002:721",
+    "nom": "Frame 2147240233",
+    "x": 0,
+    "y": 195,
+    "largeur": 568,
+    "hauteur": 398,
+    "niveau": 4,
+    "textes": [
+     "Conversation Trends",
+     "+18%",
+     "Avg Response Efficiency",
+     "Jan 5, 18:42",
+     "Intent",
+     "Order Issue",
+     "Confidence",
+     "92%"
+    ]
+   },
+   {
+    "figma": "6002:773",
+    "nom": "Frame 2147240231",
+    "x": 0,
+    "y": 593,
+    "largeur": 568,
+    "hauteur": 156,
+    "niveau": 4,
+    "textes": [
+     "Insight",
+     "Conversation Intelligence",
+     "Botwise analyzes customer intent and context to deliver accurate responses and smarter automated conversations."
+    ]
+   },
+   {
+    "figma": "6002:785",
+    "nom": "Frame 2147240236",
+    "x": 571.0,
+    "y": 195,
+    "largeur": 568,
+    "hauteur": 554,
+    "niveau": 3,
+    "textes": [
+     "High Risk",
+     "Fraud Detected",
+     "Cancel Order",
+     "Security",
+     "AI Fraud Prevention",
+     "Detect suspicious activity instantly and prevent fraudulent actions across all customer interactions."
+    ]
+   },
+   {
+    "figma": "6002:786",
+    "nom": "Frame 2147240232",
+    "x": 571.0,
+    "y": 195,
+    "largeur": 568,
+    "hauteur": 398,
+    "niveau": 4,
+    "textes": [
+     "High Risk",
+     "Fraud Detected",
+     "Cancel Order"
+    ]
+   },
+   {
+    "figma": "6002:1097",
+    "nom": "Frame 2147240233",
+    "x": 571.0,
+    "y": 593,
+    "largeur": 568,
+    "hauteur": 156,
+    "niveau": 4,
+    "textes": [
+     "Security",
+     "AI Fraud Prevention",
+     "Detect suspicious activity instantly and prevent fraudulent actions across all customer interactions."
+    ]
+   },
+   {
+    "figma": "6002:1108",
+    "nom": "Frame 2147240238",
+    "x": 0,
+    "y": 749,
+    "largeur": 1139,
+    "hauteur": 554,
+    "niveau": 2,
+    "textes": [
+     "नमस्ते",
+     "你好",
+     "\rПривет",
+     "Hello",
+     "Hola",
+     "Olá",
+     "Hello",
+     "Global"
+    ]
+   },
+   {
+    "figma": "6002:1109",
+    "nom": "Frame 2147240236",
+    "x": 0,
+    "y": 749,
+    "largeur": 568,
+    "hauteur": 554,
+    "niveau": 3,
+    "textes": [
+     "नमस्ते",
+     "你好",
+     "\rПривет",
+     "Hello",
+     "Hola",
+     "Olá",
+     "Hello",
+     "Global"
+    ]
+   },
+   {
+    "figma": "6002:1110",
+    "nom": "Frame 2147240235",
+    "x": 0,
+    "y": 749,
+    "largeur": 568,
+    "hauteur": 398,
+    "niveau": 4,
+    "textes": [
+     "नमस्ते",
+     "你好",
+     "\rПривет",
+     "Hello",
+     "Hola",
+     "Olá",
+     "Hello"
+    ]
+   },
+   {
+    "figma": "6002:4403",
+    "nom": "Frame 2147240233",
+    "x": 0,
+    "y": 1147,
+    "largeur": 568,
+    "hauteur": 156,
+    "niveau": 4,
+    "textes": [
+     "Global",
+     "Understand Every Language",
+     "Automatically detect, translate, and respond to customer queries across multiple languages instantly."
+    ]
+   },
+   {
+    "figma": "6002:4416",
+    "nom": "Frame 2147240237",
+    "x": 571,
+    "y": 749,
+    "largeur": 568,
+    "hauteur": 554,
+    "niveau": 3,
+    "textes": [
+     "Email",
+     "Handle support emails",
+     "Live Chat",
+     "Assist users instantly",
+     "CRM",
+     "Sync customer data",
+     "Botwise",
+     "Your AI Agent"
+    ]
+   },
+   {
+    "figma": "6002:4417",
+    "nom": "Frame 2147240232",
+    "x": 571,
+    "y": 749,
+    "largeur": 568,
+    "hauteur": 398,
+    "niveau": 4,
+    "textes": [
+     "Email",
+     "Handle support emails",
+     "Live Chat",
+     "Assist users instantly",
+     "CRM",
+     "Sync customer data",
+     "Botwise",
+     "Your AI Agent"
+    ]
+   },
+   {
+    "figma": "6002:4515",
+    "nom": "Frame 2147240233",
+    "x": 571,
+    "y": 1147,
+    "largeur": 568,
+    "hauteur": 156,
+    "niveau": 4,
+    "textes": [
+     "Support",
+     "Publish Across Channels",
+     "Publish your AI agent to multiple platforms quickly without complex integrations or delays."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "boite-de-reception-sur-socle",
+  "titre": "Panneau de boîte de réception dans un cadre double, posé sur un socle, fond d'appli flouté",
+  "figma": "6002:360",
+  "largeur": 569,
+  "hauteur": 597,
+  "ecart_figma_pct": 0.51,
+  "textes": [
+   "AI Assistant",
+   "Powered by GPT-4, AI learns from your past interactions and drafts accurate responses on behalf of your agents",
+   "Insights",
+   "New",
+   "Knowledge Base",
+   "Response Examples",
+   "Preferences",
+   "From Aug 11 to Aug 18, 2024",
+   "Total Comments",
+   "985",
+   "-5% than last week",
+   "Hidden Comments",
+   "354",
+   "+2 % than last week",
+   "Replied Comments",
+   "1",
+   "+2% than last week",
+   "Top FAQs",
+   "Insights into the most common questions asked in the comments on your ads and posts.",
+   "Does this curb your appetite?",
+   "Customers frequently inquire whether the product effectively suppresses appetite. Many users are looking for clarity on this potential benefit.",
+   "• \"Does this curb your appetite?\"\n• \"It definitely curbs your appetite.\"\n• \"Can you lose weight with this without exercising a lot?\"",
+   "Can you lose weight without exercising?",
+   "Top Concerns",
+   "Understand the key issues your audience is facing so you can address them.",
+   "1. Does this curb your appetite?",
+   "Customers frequently inquire whether the product effectively suppresses appetite. Many users are looking for clarity on this potential benefit.",
+   "• \"Does this curb your appetite?\"\n• \"It definitely curbs your appetite.\"\n• \"Can you lose weight with this without exercising a lot?\"",
+   "Can you lose weight without exercising?",
+   "Suggestions for Improvement"
+  ],
+  "blocs": [
+   {
+    "figma": "6002:361",
+    "nom": "Frame 2147261027",
+    "x": 30,
+    "y": 30,
+    "largeur": 539,
+    "hauteur": 567,
+    "niveau": 1,
+    "textes": [
+     "AI Assistant",
+     "Powered by GPT-4, AI learns from your past interactions and drafts accurate responses on behalf of your agents",
+     "Insights",
+     "New",
+     "Knowledge Base",
+     "Response Examples",
+     "Preferences",
+     "From Aug 11 to Aug 18, 2024"
+    ]
+   },
+   {
+    "figma": "6002:362",
+    "nom": "Group 1597880868",
+    "x": 30,
+    "y": 30,
+    "largeur": 539,
+    "hauteur": 567,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:364",
+    "nom": "Group 1597880869",
+    "x": 30,
+    "y": 30,
+    "largeur": 1149,
+    "hauteur": 718.1,
+    "niveau": 2,
+    "textes": [
+     "AI Assistant",
+     "Powered by GPT-4, AI learns from your past interactions and drafts accurate responses on behalf of your agents",
+     "Insights",
+     "New",
+     "Knowledge Base",
+     "Response Examples",
+     "Preferences",
+     "From Aug 11 to Aug 18, 2024"
+    ]
+   },
+   {
+    "figma": "6002:365",
+    "nom": "Insights",
+    "x": 30,
+    "y": 30,
+    "largeur": 1149,
+    "hauteur": 718.1,
+    "niveau": 3,
+    "textes": [
+     "AI Assistant",
+     "Powered by GPT-4, AI learns from your past interactions and drafts accurate responses on behalf of your agents",
+     "Insights",
+     "New",
+     "Knowledge Base",
+     "Response Examples",
+     "Preferences",
+     "From Aug 11 to Aug 18, 2024"
+    ]
+   },
+   {
+    "figma": "6002:366",
+    "nom": "Frame 1321314896",
+    "x": 74.7,
+    "y": 30,
+    "largeur": 1104.3,
+    "hauteur": 718.1,
+    "niveau": 4,
+    "textes": [
+     "AI Assistant",
+     "Powered by GPT-4, AI learns from your past interactions and drafts accurate responses on behalf of your agents",
+     "Insights",
+     "New",
+     "Knowledge Base",
+     "Response Examples",
+     "Preferences",
+     "From Aug 11 to Aug 18, 2024"
+    ]
+   },
+   {
+    "figma": "6002:520",
+    "nom": "Primary Navigation - Collapsed",
+    "x": 30,
+    "y": 30,
+    "largeur": 44.7,
+    "hauteur": 718.1,
+    "niveau": 4,
+    "textes": [
+     "S"
+    ]
+   },
+   {
+    "figma": "6002:585",
+    "nom": "Live Chat Button",
+    "x": 1121.6,
+    "y": 690.7,
+    "largeur": 38.3,
+    "hauteur": 38.3,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:589",
+    "nom": "Frame 2147261035",
+    "x": 0,
+    "y": 0,
+    "largeur": 569,
+    "hauteur": 597,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6002:590",
+    "nom": "Frame 2147261036",
+    "x": 0,
+    "y": 0,
+    "largeur": 569,
+    "hauteur": 597,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6002:591",
+    "nom": "Frame 2147261274",
+    "x": -102,
+    "y": 29,
+    "largeur": 803,
+    "hauteur": 561,
+    "niveau": 1,
+    "textes": [
+     "Search",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment.",
+     "1m ago",
+     "High Priority",
+     "Auto Checked",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6002:592",
+    "nom": "Frame 2147261262",
+    "x": -102,
+    "y": 468,
+    "largeur": 803,
+    "hauteur": 122,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:601",
+    "nom": "Group",
+    "x": 174,
+    "y": 429,
+    "largeur": 238.4,
+    "hauteur": 51,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:607",
+    "nom": "Frame 2147261261",
+    "x": 140,
+    "y": 80,
+    "largeur": 307,
+    "hauteur": 356,
+    "niveau": 2,
+    "textes": [
+     "Search",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment.",
+     "1m ago",
+     "High Priority",
+     "Auto Checked",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6002:608",
+    "nom": "Frame 2147261037",
+    "x": 144,
+    "y": 84,
+    "largeur": 299,
+    "hauteur": 348,
+    "niveau": 3,
+    "textes": [
+     "Search",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment.",
+     "1m ago",
+     "High Priority",
+     "Auto Checked",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6002:609",
+    "nom": "Frame 2147261194",
+    "x": 154,
+    "y": 94,
+    "largeur": 279,
+    "hauteur": 279,
+    "niveau": 4,
+    "textes": [
+     "Search",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment.",
+     "1m ago",
+     "High Priority",
+     "Auto Checked",
+     "Shopify - Order #8421",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6002:655",
+    "nom": "Frame 2147260924",
+    "x": 235,
+    "y": 390,
+    "largeur": 117,
+    "hauteur": 22,
+    "niveau": 4,
+    "textes": [
+     "Auto Categorized"
+    ]
+   },
+   {
+    "figma": "6002:660",
+    "nom": "Frame 2147261192",
+    "x": 337,
+    "y": 29,
+    "largeur": 110,
+    "hauteur": 37,
+    "niveau": 2,
+    "textes": [
+     "Filters"
+    ]
+   },
+   {
+    "figma": "6002:661",
+    "nom": "Frame 2147261195",
+    "x": 347,
+    "y": 37,
+    "largeur": 56,
+    "hauteur": 21,
+    "niveau": 3,
+    "textes": [
+     "Filters"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bouclier-et-avatars",
+  "titre": "Bouclier en relief au centre de lignes en éventail, plateau d'avatars dessous",
+  "figma": "6002:669",
+  "largeur": 569,
+  "hauteur": 597,
+  "ecart_figma_pct": 2.86,
+  "textes": [],
+  "blocs": [
+   {
+    "figma": "6002:670",
+    "nom": "Frame 2147261260",
+    "x": -117,
+    "y": 290,
+    "largeur": 803,
+    "hauteur": 219,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6002:679",
+    "nom": "Frame 2147261258",
+    "x": -1,
+    "y": 68,
+    "largeur": 129,
+    "hauteur": 271,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6002:684",
+    "nom": "Frame 2147261259",
+    "x": 569,
+    "y": 68,
+    "largeur": 129,
+    "hauteur": 271,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6002:690",
+    "nom": "Frame 2147261024",
+    "x": 156.9,
+    "y": 68,
+    "largeur": 254.3,
+    "hauteur": 270.6,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6002:696",
+    "nom": "Frame 2147240272",
+    "x": 244.0,
+    "y": 170,
+    "largeur": 81,
+    "hauteur": 67,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:709",
+    "nom": "Frame 2147261023",
+    "x": 180.5,
+    "y": 465.4,
+    "largeur": 208,
+    "hauteur": 58,
+    "niveau": 1,
+    "textes": []
+   }
+  ]
+ },
+ {
+  "slug": "capture-logos-vers-telephone",
+  "titre": "Rangée de logos bombés reliés par des câbles fins à une pastille de marque, téléphone en bas qui reçoit (étape Capture)",
+  "figma": "4001:51967",
+  "largeur": 569,
+  "hauteur": 442,
+  "ecart_figma_pct": 0.88,
+  "textes": [
+   "9:41",
+   "@system_report",
+   "Weekly Support Summary is ready.",
+   "+128 conversations • 92% resolved",
+   "5m ago"
+  ],
+  "blocs": [
+   {
+    "figma": "4001:51986",
+    "nom": "Frame 2147260447",
+    "x": 0,
+    "y": 0,
+    "largeur": 569,
+    "hauteur": 442,
+    "niveau": 1,
+    "textes": [
+     "9:41",
+     "@system_report",
+     "Weekly Support Summary is ready.",
+     "+128 conversations • 92% resolved",
+     "5m ago"
+    ]
+   },
+   {
+    "figma": "4001:51987",
+    "nom": "Frame 2147261044",
+    "x": 78,
+    "y": 28,
+    "largeur": 414,
+    "hauteur": 148,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "4001:51988",
+    "nom": "Frame 2147261041",
+    "x": 470,
+    "y": 72,
+    "largeur": 185,
+    "hauteur": 104,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:51992",
+    "nom": "Frame 2147261040",
+    "x": 99.5,
+    "y": 72,
+    "largeur": 185,
+    "hauteur": 104,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:51996",
+    "nom": "Frame 2147261039",
+    "x": 78,
+    "y": 28,
+    "largeur": 414,
+    "hauteur": 44,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:51997",
+    "nom": "Frame 2147261012",
+    "x": 78,
+    "y": 28,
+    "largeur": 44,
+    "hauteur": 44,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:51999",
+    "nom": "Frame 2147261016",
+    "x": 152,
+    "y": 28,
+    "largeur": 44,
+    "hauteur": 44,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52002",
+    "nom": "Frame 2147261018",
+    "x": 226,
+    "y": 28,
+    "largeur": 44,
+    "hauteur": 44,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52005",
+    "nom": "Frame 2147261017",
+    "x": 300,
+    "y": 28,
+    "largeur": 44,
+    "hauteur": 44,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52011",
+    "nom": "Frame 2147261019",
+    "x": 374,
+    "y": 28,
+    "largeur": 44,
+    "hauteur": 44,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52013",
+    "nom": "Frame 2147261021",
+    "x": 448,
+    "y": 28,
+    "largeur": 44,
+    "hauteur": 44,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52015",
+    "nom": "Frame 2147240173",
+    "x": 236,
+    "y": 209,
+    "largeur": 76,
+    "hauteur": 97.9,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "4001:52016",
+    "nom": "Frame 2147240057",
+    "x": 240,
+    "y": 213,
+    "largeur": 68,
+    "hauteur": 89.9,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52017",
+    "nom": "Frame 2147240174",
+    "x": 244,
+    "y": 217,
+    "largeur": 60,
+    "hauteur": 81.9,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52028",
+    "nom": "iPhone 17",
+    "x": 104.7,
+    "y": 242,
+    "largeur": 360.2,
+    "hauteur": 742.0,
+    "niveau": 2,
+    "textes": [
+     "9:41",
+     "@system_report",
+     "Weekly Support Summary is ready.",
+     "+128 conversations • 92% resolved",
+     "5m ago"
+    ]
+   },
+   {
+    "figma": "4001:52029",
+    "nom": "Btns",
+    "x": 104.7,
+    "y": 375.2,
+    "largeur": 360.2,
+    "hauteur": 168.6,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52040",
+    "nom": "Screen",
+    "x": 119.4,
+    "y": 254.3,
+    "largeur": 331.0,
+    "hauteur": 717.4,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52041",
+    "nom": "cntr",
+    "x": 237.1,
+    "y": 263.6,
+    "largeur": 95.4,
+    "hauteur": 27.7,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52048",
+    "nom": "Group 1597880871",
+    "x": 107.0,
+    "y": 256,
+    "largeur": 353.1,
+    "hauteur": 48.5,
+    "niveau": 3,
+    "textes": [
+     "9:41"
+    ]
+   },
+   {
+    "figma": "4001:52049",
+    "nom": "Time",
+    "x": 107.0,
+    "y": 256,
+    "largeur": 126.2,
+    "hauteur": 48.5,
+    "niveau": 4,
+    "textes": [
+     "9:41"
+    ]
+   },
+   {
+    "figma": "4001:52051",
+    "nom": "Levels",
+    "x": 333.8,
+    "y": 256,
+    "largeur": 126.2,
+    "hauteur": 48.5,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52058",
+    "nom": "Frame 2147261175",
+    "x": 142.0,
+    "y": 333,
+    "largeur": 286,
+    "hauteur": 82.5,
+    "niveau": 3,
+    "textes": [
+     "@system_report",
+     "Weekly Support Summary is ready.",
+     "+128 conversations • 92% resolved",
+     "5m ago"
+    ]
+   },
+   {
+    "figma": "4001:52059",
+    "nom": "Frame 2147261174",
+    "x": 149.0,
+    "y": 362.2,
+    "largeur": 272,
+    "hauteur": 53.3,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52064",
+    "nom": "Frame 2147260764",
+    "x": 142.0,
+    "y": 333,
+    "largeur": 286,
+    "hauteur": 67.3,
+    "niveau": 4,
+    "textes": [
+     "@system_report",
+     "Weekly Support Summary is ready.",
+     "+128 conversations • 92% resolved",
+     "5m ago"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "connecteurs-a-ajouter",
+  "titre": "Pastille de marque reliée à une pile de rangées de connecteurs (logo, lignes squelette, bouton +), curseur",
+  "figma": "6002:4968",
+  "largeur": 569,
+  "hauteur": 442,
+  "ecart_figma_pct": 0.72,
+  "textes": [
+   "WhatsApp",
+   "Connect to Botwise "
+  ],
+  "blocs": [
+   {
+    "figma": "6002:4973",
+    "nom": "Frame 2147240173",
+    "x": 242.1,
+    "y": 105.5,
+    "largeur": 64,
+    "hauteur": 85.9,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6002:4974",
+    "nom": "Frame 2147240057",
+    "x": 246.1,
+    "y": 109.5,
+    "largeur": 56,
+    "hauteur": 77.9,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4975",
+    "nom": "Frame 2147240174",
+    "x": 250.1,
+    "y": 113.5,
+    "largeur": 48,
+    "hauteur": 69.9,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4976",
+    "nom": "Frame 2147240054",
+    "x": 250.1,
+    "y": 113.5,
+    "largeur": 48,
+    "hauteur": 69.9,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4986",
+    "nom": "Frame 2147261264",
+    "x": -148,
+    "y": 146.5,
+    "largeur": 866,
+    "hauteur": 254,
+    "niveau": 1,
+    "textes": [
+     "WhatsApp",
+     "Connect to Botwise "
+    ]
+   },
+   {
+    "figma": "6002:4987",
+    "nom": "Frame 2147260975",
+    "x": 460,
+    "y": 146.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4988",
+    "nom": "Frame 2147260977",
+    "x": 420,
+    "y": 211.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4989",
+    "nom": "Frame 2147260979",
+    "x": 380,
+    "y": 278.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4990",
+    "nom": "Frame 2147260981",
+    "x": 420,
+    "y": 342.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4991",
+    "nom": "Frame 2147260976",
+    "x": -68,
+    "y": 146.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4992",
+    "nom": "Frame 2147260978",
+    "x": -108,
+    "y": 211.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4993",
+    "nom": "Frame 2147260980",
+    "x": -148,
+    "y": 278.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4994",
+    "nom": "Frame 2147260982",
+    "x": -108,
+    "y": 342.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4995",
+    "nom": "Frame 2147261265",
+    "x": 116,
+    "y": 146.5,
+    "largeur": 339,
+    "hauteur": 254,
+    "niveau": 2,
+    "textes": [
+     "WhatsApp",
+     "Connect to Botwise "
+    ]
+   },
+   {
+    "figma": "6002:4996",
+    "nom": "Frame 2147260973",
+    "x": 196,
+    "y": 146.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4997",
+    "nom": "Frame 1707479838",
+    "x": 206,
+    "y": 156.5,
+    "largeur": 204,
+    "hauteur": 38,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:5009",
+    "nom": "Frame 2147260971",
+    "x": 156,
+    "y": 212.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 3,
+    "textes": [
+     "WhatsApp",
+     "Connect to Botwise "
+    ]
+   },
+   {
+    "figma": "6002:5010",
+    "nom": "Frame 1707479838",
+    "x": 166,
+    "y": 222.5,
+    "largeur": 129,
+    "hauteur": 38,
+    "niveau": 4,
+    "textes": [
+     "WhatsApp",
+     "Connect to Botwise "
+    ]
+   },
+   {
+    "figma": "6002:5019",
+    "nom": "Frame 2147260974",
+    "x": 116,
+    "y": 278.5,
+    "largeur": 258,
+    "hauteur": 58,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:5020",
+    "nom": "Frame 1707479838",
+    "x": 126,
+    "y": 288.5,
+    "largeur": 204,
+    "hauteur": 38,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:5032",
+    "nom": "Frame 2147261266",
+    "x": 156,
+    "y": 344.5,
+    "largeur": 258,
+    "hauteur": 56,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:5033",
+    "nom": "Frame 2147260972",
+    "x": 156,
+    "y": 344.5,
+    "largeur": 258,
+    "hauteur": 56,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:5045",
+    "nom": "Frame 2147261263",
+    "x": 353,
+    "y": 213.0,
+    "largeur": 95,
+    "hauteur": 95,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:5046",
+    "nom": "Frame 2147237498",
+    "x": 374,
+    "y": 234.0,
+    "largeur": 53,
+    "hauteur": 53,
+    "niveau": 4,
+    "textes": []
+   }
+  ]
+ },
+ {
+  "slug": "document-de-notes",
+  "titre": "Fenêtre de notes avec onglets, liste à puces surlignée, deux curseurs nommés, carte audio en avant",
+  "figma": "6019:263",
+  "largeur": 569,
+  "hauteur": 597,
+  "ecart_figma_pct": 1.58,
+  "textes": [
+   "Notes",
+   "Notes",
+   "Résumé",
+   "Transcription",
+   "Point hebdo",
+   "27 janv. 2026 · 11 h 20",
+   "Les participants ont du mal à suivre les actions",
+   "après les réunions, entre plusieurs outils.",
+   "La prise de notes à la main distrait et fait rater des",
+   "points clés.",
+   "Les équipes préfèrent des résumés qui séparent",
+   "décisions, risques et prochaines étapes.",
+   "Chaque action doit être attribuée dès la fin de la",
+   "réunion.",
+   "Point hebdo",
+   "00:00:10",
+   "Robert",
+   "Alisa"
+  ],
+  "blocs": [
+   {
+    "figma": "6020:944",
+    "nom": "Câbles fins",
+    "x": -117,
+    "y": 423,
+    "largeur": 803,
+    "hauteur": 122,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:267",
+    "nom": "Document",
+    "x": 113.5,
+    "y": 79.5,
+    "largeur": 341,
+    "hauteur": 348,
+    "niveau": 1,
+    "textes": [
+     "Notes",
+     "Notes",
+     "Résumé",
+     "Transcription",
+     "Point hebdo",
+     "27 janv. 2026 · 11 h 20",
+     "Les participants ont du mal à suivre les actions",
+     "après les réunions, entre plusieurs outils."
+    ]
+   },
+   {
+    "figma": "6020:941",
+    "nom": "Feuille arrondie",
+    "x": 113.5,
+    "y": 79.5,
+    "largeur": 341,
+    "hauteur": 348,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:276",
+    "nom": "Bouton notes",
+    "x": 327.5,
+    "y": 100,
+    "largeur": 66.5,
+    "hauteur": 26,
+    "niveau": 2,
+    "textes": [
+     "Notes"
+    ]
+   },
+   {
+    "figma": "6019:280",
+    "nom": "Onglet actif",
+    "x": 158,
+    "y": 155,
+    "largeur": 62.6,
+    "hauteur": 26,
+    "niveau": 2,
+    "textes": [
+     "Résumé"
+    ]
+   },
+   {
+    "figma": "6019:286",
+    "nom": "Point 1",
+    "x": 163,
+    "y": 240.7,
+    "largeur": 255,
+    "hauteur": 33.8,
+    "niveau": 2,
+    "textes": [
+     "Les participants ont du mal à suivre les actions",
+     "après les réunions, entre plusieurs outils."
+    ]
+   },
+   {
+    "figma": "6019:290",
+    "nom": "Texte point 1",
+    "x": 177,
+    "y": 241.1,
+    "largeur": 241,
+    "hauteur": 31.8,
+    "niveau": 3,
+    "textes": [
+     "Les participants ont du mal à suivre les actions",
+     "après les réunions, entre plusieurs outils."
+    ]
+   },
+   {
+    "figma": "6019:293",
+    "nom": "Point 2",
+    "x": 163,
+    "y": 282.7,
+    "largeur": 268,
+    "hauteur": 31.8,
+    "niveau": 2,
+    "textes": [
+     "La prise de notes à la main distrait et fait rater des",
+     "points clés."
+    ]
+   },
+   {
+    "figma": "6019:295",
+    "nom": "Texte point 2",
+    "x": 174,
+    "y": 282.7,
+    "largeur": 257,
+    "hauteur": 31.8,
+    "niveau": 3,
+    "textes": [
+     "La prise de notes à la main distrait et fait rater des",
+     "points clés."
+    ]
+   },
+   {
+    "figma": "6019:298",
+    "nom": "Point 3",
+    "x": 163,
+    "y": 323.9,
+    "largeur": 264,
+    "hauteur": 33.9,
+    "niveau": 2,
+    "textes": [
+     "Les équipes préfèrent des résumés qui séparent",
+     "décisions, risques et prochaines étapes."
+    ]
+   },
+   {
+    "figma": "6019:302",
+    "nom": "Texte point 3",
+    "x": 177,
+    "y": 324.4,
+    "largeur": 250,
+    "hauteur": 31.8,
+    "niveau": 3,
+    "textes": [
+     "Les équipes préfèrent des résumés qui séparent",
+     "décisions, risques et prochaines étapes."
+    ]
+   },
+   {
+    "figma": "6019:305",
+    "nom": "Point 4",
+    "x": 163,
+    "y": 366,
+    "largeur": 259,
+    "hauteur": 31.8,
+    "niveau": 2,
+    "textes": [
+     "Chaque action doit être attribuée dès la fin de la",
+     "réunion."
+    ]
+   },
+   {
+    "figma": "6019:307",
+    "nom": "Texte point 4",
+    "x": 174,
+    "y": 366,
+    "largeur": 248,
+    "hauteur": 31.8,
+    "niveau": 3,
+    "textes": [
+     "Chaque action doit être attribuée dès la fin de la",
+     "réunion."
+    ]
+   },
+   {
+    "figma": "6019:310",
+    "nom": "Carte audio",
+    "x": 264.9,
+    "y": 386.6,
+    "largeur": 229,
+    "hauteur": 86,
+    "niveau": 1,
+    "textes": [
+     "Point hebdo",
+     "00:00:10"
+    ]
+   },
+   {
+    "figma": "6020:953",
+    "nom": "Curseur Robert",
+    "x": 392,
+    "y": 215,
+    "largeur": 92.5,
+    "hauteur": 44.8,
+    "niveau": 1,
+    "textes": [
+     "Robert"
+    ]
+   },
+   {
+    "figma": "6020:957",
+    "nom": "Curseur Alisa",
+    "x": 62,
+    "y": 330,
+    "largeur": 82.5,
+    "hauteur": 44.8,
+    "niveau": 1,
+    "textes": [
+     "Alisa"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "exporter-et-partager",
+  "titre": "Trois documents (docx, csv, pdf) reliés à une étiquette, bouton bleu à menu sélectionné, curseur Hugo, réseaux dessous",
+  "figma": "6019:186",
+  "largeur": 569,
+  "hauteur": 597,
+  "ecart_figma_pct": 0.67,
+  "textes": [
+   "Plusieurs formats disponibles",
+   "Copier le lien d’équipe",
+   "OU",
+   "Partager",
+   "Notes.docx",
+   "Notes.csv",
+   "Notes.pdf",
+   "Hugo"
+  ],
+  "blocs": [
+   {
+    "figma": "6020:897",
+    "nom": "Liens · reflet blanc",
+    "x": 144,
+    "y": 202,
+    "largeur": 284,
+    "hauteur": 276,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:190",
+    "nom": "Liens · trait gris",
+    "x": 143,
+    "y": 202,
+    "largeur": 284,
+    "hauteur": 276,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:491",
+    "nom": "Frame 2147260767",
+    "x": 157,
+    "y": 478,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:492",
+    "nom": "Frame 2147260765",
+    "x": 157,
+    "y": 478,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:493",
+    "nom": "Frame 2147260764",
+    "x": 157,
+    "y": 478,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:494",
+    "nom": "Frame 2147260766",
+    "x": 163.4,
+    "y": 484.4,
+    "largeur": 32.0,
+    "hauteur": 32.0,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:498",
+    "nom": "Frame 2147260768",
+    "x": 366,
+    "y": 478,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:499",
+    "nom": "Frame 2147260765",
+    "x": 366,
+    "y": 478,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:500",
+    "nom": "Frame 2147260764",
+    "x": 366,
+    "y": 478,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:501",
+    "nom": "Frame 2147260766",
+    "x": 372.4,
+    "y": 484.4,
+    "largeur": 32.0,
+    "hauteur": 32.0,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:507",
+    "nom": "Frame 2147260769",
+    "x": 253.9,
+    "y": 481,
+    "largeur": 61,
+    "hauteur": 61,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:508",
+    "nom": "Frame 2147260765",
+    "x": 253.9,
+    "y": 481.0,
+    "largeur": 61,
+    "hauteur": 61,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:509",
+    "nom": "Frame 2147260764",
+    "x": 253.9,
+    "y": 481.0,
+    "largeur": 61,
+    "hauteur": 61,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:510",
+    "nom": "Frame 2147260766",
+    "x": 262.6,
+    "y": 489.7,
+    "largeur": 43.6,
+    "hauteur": 43.6,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:224",
+    "nom": "Sélection formats",
+    "x": 147,
+    "y": 259,
+    "largeur": 274,
+    "hauteur": 42,
+    "niveau": 1,
+    "textes": [
+     "Plusieurs formats disponibles"
+    ]
+   },
+   {
+    "figma": "6019:230",
+    "nom": "Poignées",
+    "x": 147,
+    "y": 259,
+    "largeur": 274,
+    "hauteur": 42,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:235",
+    "nom": "Bouton copier le lien",
+    "x": 184,
+    "y": 322,
+    "largeur": 220.3,
+    "hauteur": 38,
+    "niveau": 1,
+    "textes": [
+     "Copier le lien d’équipe"
+    ]
+   },
+   {
+    "figma": "6019:244",
+    "nom": "Bouton partager",
+    "x": 236,
+    "y": 396,
+    "largeur": 102.5,
+    "hauteur": 36,
+    "niveau": 1,
+    "textes": [
+     "Partager"
+    ]
+   },
+   {
+    "figma": "6020:905",
+    "nom": "Fichier docx",
+    "x": 79.5,
+    "y": 47.5,
+    "largeur": 127,
+    "hauteur": 159,
+    "niveau": 1,
+    "textes": [
+     "Notes.docx"
+    ]
+   },
+   {
+    "figma": "6020:915",
+    "nom": "Fichier csv",
+    "x": 221.5,
+    "y": 47.5,
+    "largeur": 127,
+    "hauteur": 159,
+    "niveau": 1,
+    "textes": [
+     "Notes.csv"
+    ]
+   },
+   {
+    "figma": "6020:925",
+    "nom": "Fichier pdf",
+    "x": 363.5,
+    "y": 47.5,
+    "largeur": 127,
+    "hauteur": 159,
+    "niveau": 1,
+    "textes": [
+     "Notes.pdf"
+    ]
+   },
+   {
+    "figma": "6020:936",
+    "nom": "Curseur Hugo",
+    "x": 392,
+    "y": 345,
+    "largeur": 82.5,
+    "hauteur": 44.8,
+    "niveau": 1,
+    "textes": [
+     "Hugo"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hub-messages-unifie",
+  "titre": "Socle à trois pastilles (logo actif au centre), relié à une liste de rangées avec compteurs, curseur, avec légende",
+  "figma": "6018:98",
+  "largeur": 378.3,
+  "hauteur": 528,
+  "ecart_figma_pct": 2.45,
+  "textes": [
+   "User Requests",
+   "140+",
+   "Order Queries",
+   "85+",
+   "Customer Issues",
+   "60+",
+   "Escalations",
+   "50+",
+   "Refund Requests",
+   "34+",
+   "Social",
+   "Unified Message Hub",
+   "View and manage all conversations easily within one unified inbox"
+  ],
+  "blocs": [
+   {
+    "figma": "6018:99",
+    "nom": "Frame 2147260777",
+    "x": 0,
+    "y": 0,
+    "largeur": 380,
+    "hauteur": 372,
+    "niveau": 1,
+    "textes": [
+     "User Requests",
+     "140+",
+     "Order Queries",
+     "85+",
+     "Customer Issues",
+     "60+",
+     "Escalations",
+     "50+"
+    ]
+   },
+   {
+    "figma": "6018:100",
+    "nom": "Frame 2147260749",
+    "x": 44.1,
+    "y": 124,
+    "largeur": 292.8,
+    "hauteur": 238,
+    "niveau": 2,
+    "textes": [
+     "User Requests",
+     "140+",
+     "Order Queries",
+     "85+",
+     "Customer Issues",
+     "60+",
+     "Escalations",
+     "50+"
+    ]
+   },
+   {
+    "figma": "6018:101",
+    "nom": "Group 43016",
+    "x": 79.1,
+    "y": 141.4,
+    "largeur": 218.7,
+    "hauteur": 203.6,
+    "niveau": 3,
+    "textes": [
+     "User Requests",
+     "140+",
+     "Order Queries",
+     "85+",
+     "Customer Issues",
+     "60+",
+     "Escalations",
+     "50+"
+    ]
+   },
+   {
+    "figma": "6018:102",
+    "nom": "Frame 2147260739",
+    "x": 116.3,
+    "y": 141.4,
+    "largeur": 147.8,
+    "hauteur": 27.1,
+    "niveau": 4,
+    "textes": [
+     "User Requests",
+     "140+"
+    ]
+   },
+   {
+    "figma": "6018:109",
+    "nom": "Frame 2147260736",
+    "x": 101.6,
+    "y": 178.8,
+    "largeur": 177.4,
+    "hauteur": 32.1,
+    "niveau": 4,
+    "textes": [
+     "Order Queries",
+     "85+"
+    ]
+   },
+   {
+    "figma": "6018:119",
+    "nom": "Frame 2147260737",
+    "x": 101.6,
+    "y": 275.1,
+    "largeur": 177.4,
+    "hauteur": 32.1,
+    "niveau": 4,
+    "textes": [
+     "Customer Issues",
+     "60+"
+    ]
+   },
+   {
+    "figma": "6018:126",
+    "nom": "Frame 2147260738",
+    "x": 116.3,
+    "y": 317.9,
+    "largeur": 147.8,
+    "hauteur": 27.1,
+    "niveau": 4,
+    "textes": [
+     "Escalations",
+     "50+"
+    ]
+   },
+   {
+    "figma": "6018:134",
+    "nom": "Frame 2147260775",
+    "x": 79.1,
+    "y": 219.3,
+    "largeur": 218.7,
+    "hauteur": 45.7,
+    "niveau": 4,
+    "textes": [
+     "Refund Requests",
+     "34+"
+    ]
+   },
+   {
+    "figma": "6018:145",
+    "nom": "Frame 2147260734",
+    "x": 53.4,
+    "y": 240.3,
+    "largeur": 273.9,
+    "hauteur": 116.3,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:148",
+    "nom": "Frame 2147260735",
+    "x": 53.4,
+    "y": 245.7,
+    "largeur": 273.9,
+    "hauteur": 116.3,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:152",
+    "nom": "Frame 2147260764",
+    "x": -4,
+    "y": -2,
+    "largeur": 389,
+    "hauteur": 106,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6018:153",
+    "nom": "Frame",
+    "x": -4,
+    "y": -2,
+    "largeur": 389,
+    "hauteur": 123,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:154",
+    "nom": "Group",
+    "x": -3,
+    "y": -0.9,
+    "largeur": 388,
+    "hauteur": 145.9,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6018:171",
+    "nom": "Frame 2147260769",
+    "x": 93,
+    "y": 22,
+    "largeur": 194.6,
+    "hauteur": 65,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:172",
+    "nom": "Frame 2147260767",
+    "x": 93,
+    "y": 32.1,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6018:179",
+    "nom": "Frame 2147260766",
+    "x": 157.8,
+    "y": 22,
+    "largeur": 65,
+    "hauteur": 65,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6018:197",
+    "nom": "Frame 2147260768",
+    "x": 242.8,
+    "y": 32.1,
+    "largeur": 44.8,
+    "hauteur": 44.8,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6018:205",
+    "nom": "Frame 2147239888",
+    "x": 0,
+    "y": 372,
+    "largeur": 378.3,
+    "hauteur": 156,
+    "niveau": 1,
+    "textes": [
+     "Social",
+     "Unified Message Hub",
+     "View and manage all conversations easily within one unified inbox"
+    ]
+   },
+   {
+    "figma": "6018:206",
+    "nom": "Frame 2147239884",
+    "x": 40,
+    "y": 372,
+    "largeur": 65,
+    "hauteur": 20,
+    "niveau": 2,
+    "textes": [
+     "Social"
+    ]
+   },
+   {
+    "figma": "6018:215",
+    "nom": "Frame 2147239885",
+    "x": 40,
+    "y": 404,
+    "largeur": 298.3,
+    "hauteur": 74,
+    "niveau": 2,
+    "textes": [
+     "Unified Message Hub",
+     "View and manage all conversations easily within one unified inbox"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "messages-multicanal",
+  "titre": "Pile de messages de canaux (WhatsApp, Instagram, Shopify, X) en cascade, avec légende de carte",
+  "figma": "6018:218",
+  "largeur": 378.3,
+  "hauteur": 527,
+  "ecart_figma_pct": 2.31,
+  "textes": [
+   "_RK@fit",
+   "Is this product available?",
+   "@danielcarter",
+   "Your service is amazing!",
+   "Arun Antony",
+   "Hi, I need help with my order.",
+   "Order #5276",
+   "Need help tracking my shipment.",
+   "Messaging",
+   "Multi Channel Messaging",
+   "Manage customer conversations across multiple platforms automatically."
+  ],
+  "blocs": [
+   {
+    "figma": "6018:219",
+    "nom": "Frame 2147239888",
+    "x": 0,
+    "y": 0,
+    "largeur": 378.3,
+    "hauteur": 371,
+    "niveau": 1,
+    "textes": [
+     "_RK@fit",
+     "Is this product available?",
+     "@danielcarter",
+     "Your service is amazing!",
+     "Arun Antony",
+     "Hi, I need help with my order.",
+     "Order #5276",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:220",
+    "nom": "Frame 2147260760",
+    "x": 29.7,
+    "y": 38.5,
+    "largeur": 319,
+    "hauteur": 333,
+    "niveau": 2,
+    "textes": [
+     "_RK@fit",
+     "Is this product available?",
+     "@danielcarter",
+     "Your service is amazing!",
+     "Arun Antony",
+     "Hi, I need help with my order.",
+     "Order #5276",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:222",
+    "nom": "Frame 2147261256",
+    "x": 63.9,
+    "y": 54.5,
+    "largeur": 303.0,
+    "hauteur": 263.2,
+    "niveau": 3,
+    "textes": [
+     "_RK@fit",
+     "Is this product available?",
+     "@danielcarter",
+     "Your service is amazing!",
+     "Arun Antony",
+     "Hi, I need help with my order.",
+     "Order #5276",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:223",
+    "nom": "Frame 2147260762",
+    "x": 63.9,
+    "y": 54.5,
+    "largeur": 303.0,
+    "hauteur": 263.2,
+    "niveau": 4,
+    "textes": [
+     "_RK@fit",
+     "Is this product available?",
+     "@danielcarter",
+     "Your service is amazing!",
+     "Arun Antony",
+     "Hi, I need help with my order.",
+     "Order #5276",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:248",
+    "nom": "Frame 2147260761",
+    "x": 136.7,
+    "y": 44.5,
+    "largeur": 212,
+    "hauteur": 366,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:252",
+    "nom": "Frame 2147239889",
+    "x": -0.0,
+    "y": 371,
+    "largeur": 378.3,
+    "hauteur": 156,
+    "niveau": 1,
+    "textes": [
+     "Messaging",
+     "Multi Channel Messaging",
+     "Manage customer conversations across multiple platforms automatically."
+    ]
+   },
+   {
+    "figma": "6018:253",
+    "nom": "Frame 2147239884",
+    "x": 40.0,
+    "y": 371,
+    "largeur": 89,
+    "hauteur": 20,
+    "niveau": 2,
+    "textes": [
+     "Messaging"
+    ]
+   },
+   {
+    "figma": "6018:261",
+    "nom": "Frame 2147239885",
+    "x": 40.0,
+    "y": 403,
+    "largeur": 298.3,
+    "hauteur": 74,
+    "niveau": 2,
+    "textes": [
+     "Multi Channel Messaging",
+     "Manage customer conversations across multiple platforms automatically."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "nuage-d-integrations",
+  "titre": "Nuage en relief contenant une rangée de logos bombés, relié à une pastille de marque",
+  "figma": "6018:354",
+  "largeur": 569,
+  "hauteur": 597,
+  "ecart_figma_pct": 3.47,
+  "textes": [],
+  "blocs": [
+   {
+    "figma": "6018:356",
+    "nom": "Frame 2147261200",
+    "x": 230,
+    "y": 358,
+    "largeur": 111,
+    "hauteur": 169,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6018:366",
+    "nom": "Frame 2147240173",
+    "x": 236,
+    "y": 527,
+    "largeur": 76,
+    "hauteur": 97.9,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6018:367",
+    "nom": "Frame 2147240057",
+    "x": 240,
+    "y": 531,
+    "largeur": 68,
+    "hauteur": 89.9,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:368",
+    "nom": "Frame 2147240174",
+    "x": 244,
+    "y": 535,
+    "largeur": 60,
+    "hauteur": 81.9,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6018:391",
+    "nom": "Frame 2147261200",
+    "x": 260,
+    "y": 361,
+    "largeur": 49,
+    "hauteur": 86,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6018:392",
+    "nom": "Group 1597880880",
+    "x": 261,
+    "y": 360,
+    "largeur": 48,
+    "hauteur": 88,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:394",
+    "nom": "Group 1597880879",
+    "x": 260,
+    "y": 361,
+    "largeur": 49,
+    "hauteur": 86,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:403",
+    "nom": "fi_2929984",
+    "x": 60,
+    "y": 123,
+    "largeur": 449,
+    "hauteur": 351,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6018:404",
+    "nom": "Group",
+    "x": 78,
+    "y": 105,
+    "largeur": 412.6,
+    "hauteur": 267.2,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6018:406",
+    "nom": "Frame 2147238542",
+    "x": 78,
+    "y": 105,
+    "largeur": 412.6,
+    "hauteur": 267.2,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:412",
+    "nom": "Frame 2147238775",
+    "x": 108.8,
+    "y": 135.7,
+    "largeur": 351,
+    "hauteur": 205.7,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:418",
+    "nom": "Frame 2147261201",
+    "x": 115.8,
+    "y": 226.0,
+    "largeur": 337,
+    "hauteur": 109,
+    "niveau": 4,
+    "textes": []
+   }
+  ]
+ },
+ {
+  "slug": "points-forts-trame",
+  "titre": "Fenêtre à onglets avec barres surlignées, pastille étoile en haut, étiquettes flottantes, carte d'anneaux de pourcentage",
+  "figma": "6019:6",
+  "largeur": 569,
+  "hauteur": 639,
+  "ecart_figma_pct": 0.33,
+  "textes": [
+   "Points forts",
+   "Résumé",
+   "Idées clés",
+   "Notes lues",
+   "86 %",
+   "Surlignage juste",
+   "90 %",
+   "80 %",
+   "Notes capturées",
+   "notes.pdf",
+   "Point surligné"
+  ],
+  "blocs": [
+   {
+    "figma": "6019:10",
+    "nom": "Liens",
+    "x": 118,
+    "y": 97,
+    "largeur": 166,
+    "hauteur": 124,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:460",
+    "nom": "Frame 2147261262",
+    "x": -117,
+    "y": 424,
+    "largeur": 803,
+    "hauteur": 122,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:14",
+    "nom": "Marque 3",
+    "x": 247.5,
+    "y": 23,
+    "largeur": 74,
+    "hauteur": 74,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:18",
+    "nom": "Étoile",
+    "x": 258.5,
+    "y": 37,
+    "largeur": 52,
+    "hauteur": 52,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:20",
+    "nom": "Cadre double 7",
+    "x": 135,
+    "y": 123,
+    "largeur": 299,
+    "hauteur": 301,
+    "niveau": 1,
+    "textes": [
+     "Points forts",
+     "Résumé",
+     "Idées clés"
+    ]
+   },
+   {
+    "figma": "6019:22",
+    "nom": "Carte 8",
+    "x": 139.5,
+    "y": 127.5,
+    "largeur": 290,
+    "hauteur": 292,
+    "niveau": 2,
+    "textes": [
+     "Points forts",
+     "Résumé",
+     "Idées clés"
+    ]
+   },
+   {
+    "figma": "6019:30",
+    "nom": "Onglet 17",
+    "x": 183.5,
+    "y": 178.5,
+    "largeur": 80.6,
+    "hauteur": 26,
+    "niveau": 3,
+    "textes": [
+     "Points forts"
+    ]
+   },
+   {
+    "figma": "6019:35",
+    "nom": "Lignes",
+    "x": 183.5,
+    "y": 220.5,
+    "largeur": 228,
+    "hauteur": 181,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6019:46",
+    "nom": "Cadre double 34",
+    "x": 170.5,
+    "y": 451.5,
+    "largeur": 229,
+    "hauteur": 114,
+    "niveau": 1,
+    "textes": [
+     "Notes lues",
+     "86 %",
+     "Surlignage juste",
+     "90 %"
+    ]
+   },
+   {
+    "figma": "6019:48",
+    "nom": "Carte 35",
+    "x": 175,
+    "y": 456,
+    "largeur": 220,
+    "hauteur": 105,
+    "niveau": 2,
+    "textes": [
+     "Notes lues",
+     "86 %",
+     "Surlignage juste",
+     "90 %"
+    ]
+   },
+   {
+    "figma": "6019:50",
+    "nom": "Avatar 38",
+    "x": 189,
+    "y": 468,
+    "largeur": 30,
+    "hauteur": 30,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6019:52",
+    "nom": "Silhouette",
+    "x": 189,
+    "y": 468,
+    "largeur": 30,
+    "hauteur": 30,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6019:67",
+    "nom": "Étiquette 59",
+    "x": 68,
+    "y": 221,
+    "largeur": 168,
+    "hauteur": 52.5,
+    "niveau": 1,
+    "textes": [
+     "80 %",
+     "Notes capturées"
+    ]
+   },
+   {
+    "figma": "6019:73",
+    "nom": "Poignées",
+    "x": 65,
+    "y": 218,
+    "largeur": 174,
+    "hauteur": 58.5,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:78",
+    "nom": "Étiquette 71",
+    "x": 96,
+    "y": 371,
+    "largeur": 107.9,
+    "hauteur": 36,
+    "niveau": 1,
+    "textes": [
+     "notes.pdf"
+    ]
+   },
+   {
+    "figma": "6019:83",
+    "nom": "Étiquette 74",
+    "x": 388,
+    "y": 307,
+    "largeur": 131.2,
+    "hauteur": 36,
+    "niveau": 1,
+    "textes": [
+     "Point surligné"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "relais-humain",
+  "titre": "Pilule de passage de relais au-dessus d'une grille d'assistance humaine (étape Action)",
+  "figma": "4001:52274",
+  "largeur": 569,
+  "hauteur": 442,
+  "ecart_figma_pct": 1.32,
+  "textes": [
+   "Botwise smart Handoff",
+   "Human Assist"
+  ],
+  "blocs": [
+   {
+    "figma": "4001:52293",
+    "nom": "Frame 2147260448",
+    "x": 0,
+    "y": 0,
+    "largeur": 569,
+    "hauteur": 442,
+    "niveau": 1,
+    "textes": [
+     "Botwise smart Handoff",
+     "Human Assist"
+    ]
+   },
+   {
+    "figma": "4001:52294",
+    "nom": "Frame 2147261065",
+    "x": 173.1,
+    "y": 84,
+    "largeur": 223.2,
+    "hauteur": 37,
+    "niveau": 2,
+    "textes": [
+     "Botwise smart Handoff"
+    ]
+   },
+   {
+    "figma": "4001:52295",
+    "nom": "Frame 2147237437",
+    "x": 173.1,
+    "y": 84,
+    "largeur": 223.2,
+    "hauteur": 37,
+    "niveau": 3,
+    "textes": [
+     "Botwise smart Handoff"
+    ]
+   },
+   {
+    "figma": "4001:52300",
+    "nom": "Frame 2147261063",
+    "x": 462.6,
+    "y": 126,
+    "largeur": 375,
+    "hauteur": 42,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52301",
+    "nom": "Group 43012",
+    "x": 402.4,
+    "y": 115.6,
+    "largeur": 656.2,
+    "hauteur": 63.9,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52304",
+    "nom": "Group 43010",
+    "x": 411.2,
+    "y": 122.0,
+    "largeur": 477.8,
+    "hauteur": 46.1,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52322",
+    "nom": "Frame 2147261064",
+    "x": 462.6,
+    "y": 80,
+    "largeur": 375,
+    "hauteur": 42,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52323",
+    "nom": "Group 43012",
+    "x": 402.4,
+    "y": 69.6,
+    "largeur": 656.2,
+    "hauteur": 63.9,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52326",
+    "nom": "Group 43010",
+    "x": 411.6,
+    "y": 76,
+    "largeur": 477,
+    "hauteur": 46,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52344",
+    "nom": "Frame 2147261062",
+    "x": 97,
+    "y": 201,
+    "largeur": 383.3,
+    "hauteur": 167.9,
+    "niveau": 2,
+    "textes": [
+     "Human Assist"
+    ]
+   },
+   {
+    "figma": "4001:52346",
+    "nom": "Frame 2147261061",
+    "x": 111,
+    "y": 240,
+    "largeur": 355.3,
+    "hauteur": 114.9,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52347",
+    "nom": "Frame 2147261059",
+    "x": 111,
+    "y": 240,
+    "largeur": 355.3,
+    "hauteur": 54.8,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "4001:52363",
+    "nom": "Frame 2147261060",
+    "x": 111,
+    "y": 300.1,
+    "largeur": 355.3,
+    "hauteur": 54.8,
+    "niveau": 4,
+    "textes": []
+   }
+  ]
+ },
+ {
+  "slug": "reponse-rapide-chrono",
+  "titre": "Pilule de statut IA posée sur une pile de messages estompée, cadran chronomètre dessous, avec légende",
+  "figma": "6018:264",
+  "largeur": 378.3,
+  "hauteur": 527,
+  "ecart_figma_pct": 2.18,
+  "textes": [
+   "00:03",
+   "3 notifications",
+   "_RK@fit",
+   "Your service is amazing!",
+   "@danielcarter",
+   "Your service is amazing!",
+   "Order  #1002",
+   "Need help tracking my shipment.",
+   "Botwise Generating Fast Reply...",
+   "Notification",
+   "Quick response",
+   "Deliver faster responses using intelligent chatbot automation."
+  ],
+  "blocs": [
+   {
+    "figma": "6018:265",
+    "nom": "Frame 2147239891",
+    "x": 0,
+    "y": 0,
+    "largeur": 378.3,
+    "hauteur": 371,
+    "niveau": 1,
+    "textes": [
+     "00:03",
+     "3 notifications",
+     "_RK@fit",
+     "Your service is amazing!",
+     "@danielcarter",
+     "Your service is amazing!",
+     "Order  #1002",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:276",
+    "nom": "Frame 2147261150",
+    "x": 70.3,
+    "y": 181.9,
+    "largeur": 238.4,
+    "hauteur": 89.7,
+    "niveau": 2,
+    "textes": [
+     "00:03",
+     "3 notifications"
+    ]
+   },
+   {
+    "figma": "6018:277",
+    "nom": "Group",
+    "x": 70.3,
+    "y": 181.5,
+    "largeur": 238.4,
+    "hauteur": 51,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:289",
+    "nom": "Frame 2147261139",
+    "x": 71.3,
+    "y": 0.5,
+    "largeur": 237,
+    "hauteur": 144,
+    "niveau": 2,
+    "textes": [
+     "_RK@fit",
+     "Your service is amazing!",
+     "@danielcarter",
+     "Your service is amazing!",
+     "Order  #1002",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:290",
+    "nom": "Frame 2147261140",
+    "x": 107.3,
+    "y": 30.5,
+    "largeur": 47,
+    "hauteur": 84,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:293",
+    "nom": "Frame 2147261141",
+    "x": 273.3,
+    "y": 30.5,
+    "largeur": 47,
+    "hauteur": 84,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6018:300",
+    "nom": "Frame 2147261149",
+    "x": 99.3,
+    "y": 69.2,
+    "largeur": 182,
+    "hauteur": 66.6,
+    "niveau": 3,
+    "textes": [
+     "_RK@fit",
+     "Your service is amazing!",
+     "@danielcarter",
+     "Your service is amazing!",
+     "Order  #1002",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:301",
+    "nom": "Frame 2147261148",
+    "x": 113.3,
+    "y": 64.2,
+    "largeur": 154.1,
+    "hauteur": 43.3,
+    "niveau": 4,
+    "textes": [
+     "_RK@fit",
+     "Your service is amazing!",
+     "@danielcarter",
+     "Your service is amazing!"
+    ]
+   },
+   {
+    "figma": "6018:316",
+    "nom": "Frame 2147261145",
+    "x": 99.3,
+    "y": 98.7,
+    "largeur": 182,
+    "hauteur": 37,
+    "niveau": 4,
+    "textes": [
+     "Order  #1002",
+     "Need help tracking my shipment."
+    ]
+   },
+   {
+    "figma": "6018:327",
+    "nom": "Frame 2147260739",
+    "x": 46.3,
+    "y": 144.5,
+    "largeur": 286,
+    "hauteur": 42,
+    "niveau": 2,
+    "textes": [
+     "Botwise Generating Fast Reply..."
+    ]
+   },
+   {
+    "figma": "6018:344",
+    "nom": "Frame 2147239888",
+    "x": -0.0,
+    "y": 371,
+    "largeur": 378.3,
+    "hauteur": 156,
+    "niveau": 1,
+    "textes": [
+     "Notification",
+     "Quick response",
+     "Deliver faster responses using intelligent chatbot automation."
+    ]
+   },
+   {
+    "figma": "6018:345",
+    "nom": "Frame 2147239884",
+    "x": 40.0,
+    "y": 371,
+    "largeur": 112,
+    "hauteur": 20,
+    "niveau": 2,
+    "textes": [
+     "Notification"
+    ]
+   },
+   {
+    "figma": "6018:351",
+    "nom": "Frame 2147239885",
+    "x": 40.0,
+    "y": 403,
+    "largeur": 298.3,
+    "hauteur": 74,
+    "niveau": 2,
+    "textes": [
+     "Quick response",
+     "Deliver faster responses using intelligent chatbot automation."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "reunion-enregistree",
+  "titre": "Fenêtre de visio (vignettes pastel), deux pilules d'import, carte de notes dessous, reliées par des câbles",
+  "figma": "6019:357",
+  "largeur": 569,
+  "hauteur": 597,
+  "ecart_figma_pct": 1.19,
+  "textes": [
+   "00:08:45",
+   "Importer l’audio",
+   "ou",
+   "Importer la vidéo",
+   "Notes",
+   "Points clés",
+   "Les équipes veulent des résumés qui séparent",
+   "décisions et prochaines étapes.",
+   "La précision de la transcription en direct est jugée",
+   "essentielle.",
+   "Les actions doivent être attribuées dès la fin."
+  ],
+  "blocs": [
+   {
+    "figma": "6020:961",
+    "nom": "Crochets · reflet blanc",
+    "x": 95,
+    "y": 101,
+    "largeur": 381,
+    "hauteur": 348,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:361",
+    "nom": "Crochets · trait gris",
+    "x": 94,
+    "y": 100,
+    "largeur": 381,
+    "hauteur": 348,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "6019:368",
+    "nom": "Visio",
+    "x": 132.5,
+    "y": 40.5,
+    "largeur": 304,
+    "hauteur": 252,
+    "niveau": 1,
+    "textes": [
+     "00:08:45"
+    ]
+   },
+   {
+    "figma": "6019:376",
+    "nom": "Enregistrement",
+    "x": 334.8,
+    "y": 55,
+    "largeur": 85.2,
+    "hauteur": 24,
+    "niveau": 2,
+    "textes": [
+     "00:08:45"
+    ]
+   },
+   {
+    "figma": "6019:380",
+    "nom": "Vignette A",
+    "x": 147,
+    "y": 100,
+    "largeur": 133.5,
+    "hauteur": 110,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:386",
+    "nom": "Vignette J",
+    "x": 288.5,
+    "y": 100,
+    "largeur": 133.5,
+    "hauteur": 110,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:392",
+    "nom": "Vignette P",
+    "x": 147,
+    "y": 220,
+    "largeur": 50.2,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:397",
+    "nom": "Vignette M",
+    "x": 203.2,
+    "y": 220,
+    "largeur": 50.2,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:402",
+    "nom": "Vignette P2",
+    "x": 259.4,
+    "y": 220,
+    "largeur": 50.2,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:407",
+    "nom": "Vignette L",
+    "x": 315.6,
+    "y": 220,
+    "largeur": 50.2,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:412",
+    "nom": "Vignette K",
+    "x": 371.8,
+    "y": 220,
+    "largeur": 50.2,
+    "hauteur": 58,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6019:417",
+    "nom": "Choix import",
+    "x": 140,
+    "y": 292,
+    "largeur": 330.4,
+    "hauteur": 44,
+    "niveau": 1,
+    "textes": [
+     "Importer l’audio",
+     "ou",
+     "Importer la vidéo"
+    ]
+   },
+   {
+    "figma": "6019:419",
+    "nom": "Importer audio",
+    "x": 145,
+    "y": 297,
+    "largeur": 142.1,
+    "hauteur": 34,
+    "niveau": 2,
+    "textes": [
+     "Importer l’audio"
+    ]
+   },
+   {
+    "figma": "6019:427",
+    "nom": "Importer vidéo",
+    "x": 316.5,
+    "y": 297,
+    "largeur": 148.9,
+    "hauteur": 34,
+    "niveau": 2,
+    "textes": [
+     "Importer la vidéo"
+    ]
+   },
+   {
+    "figma": "6019:435",
+    "nom": "Notes",
+    "x": 132.5,
+    "y": 360.5,
+    "largeur": 304,
+    "hauteur": 199.2,
+    "niveau": 1,
+    "textes": [
+     "Notes",
+     "Points clés",
+     "Les équipes veulent des résumés qui séparent",
+     "décisions et prochaines étapes.",
+     "La précision de la transcription en direct est jugée",
+     "essentielle.",
+     "Les actions doivent être attribuées dès la fin."
+    ]
+   },
+   {
+    "figma": "6019:449",
+    "nom": "Point clé 1",
+    "x": 168,
+    "y": 446.9,
+    "largeur": 241,
+    "hauteur": 30.1,
+    "niveau": 2,
+    "textes": [
+     "Les équipes veulent des résumés qui séparent",
+     "décisions et prochaines étapes."
+    ]
+   },
+   {
+    "figma": "6019:453",
+    "nom": "Point clé 2",
+    "x": 168,
+    "y": 485,
+    "largeur": 260,
+    "hauteur": 30.1,
+    "niveau": 2,
+    "textes": [
+     "La précision de la transcription en direct est jugée",
+     "essentielle."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "section-courbe-de-croissance",
+  "titre": "Section entière : courbe montante avec logos en jalons et légende chiffrée",
+  "figma": "6002:4764",
+  "largeur": 1141,
+  "hauteur": 685,
+  "ecart_figma_pct": 2.08,
+  "textes": [
+   "Growth Metrics",
+   "Botwise Platform Growth Metrics",
+   "Track how businesses automate conversations and scale customer support using Botwise AI.",
+   "Ecommerce",
+   "40%",
+   "support workload reduced",
+   "20K",
+   "Monthly order questions",
+   "90%",
+   "Instant replies"
+  ],
+  "blocs": [
+   {
+    "figma": "6002:4765",
+    "nom": "Frame 2147240099",
+    "x": 0,
+    "y": 0,
+    "largeur": 1141,
+    "hauteur": 135,
+    "niveau": 1,
+    "textes": [
+     "Growth Metrics",
+     "Botwise Platform Growth Metrics",
+     "Track how businesses automate conversations and scale customer support using Botwise AI."
+    ]
+   },
+   {
+    "figma": "6002:4766",
+    "nom": "Frame 2147239882",
+    "x": 97,
+    "y": 0,
+    "largeur": 451,
+    "hauteur": 135,
+    "niveau": 2,
+    "textes": [
+     "Growth Metrics",
+     "Botwise Platform Growth Metrics"
+    ]
+   },
+   {
+    "figma": "6002:4770",
+    "nom": "Frame 2147240323",
+    "x": 0,
+    "y": 195,
+    "largeur": 1141,
+    "hauteur": 490,
+    "niveau": 1,
+    "textes": [
+     "Ecommerce",
+     "40%",
+     "support workload reduced",
+     "20K",
+     "Monthly order questions",
+     "90%",
+     "Instant replies"
+    ]
+   },
+   {
+    "figma": "6002:4772",
+    "nom": "Frame 2147240322",
+    "x": 0.5,
+    "y": 195,
+    "largeur": 1140,
+    "hauteur": 490,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4799",
+    "nom": "Frame 2147240380",
+    "x": 0,
+    "y": 598,
+    "largeur": 228,
+    "hauteur": 85.5,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4800",
+    "nom": "Frame 2147240375",
+    "x": 0,
+    "y": 598,
+    "largeur": 228,
+    "hauteur": 85.5,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4804",
+    "nom": "Frame 2147260483",
+    "x": 91,
+    "y": 600,
+    "largeur": 46,
+    "hauteur": 46,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4809",
+    "nom": "Frame 2147240376",
+    "x": 228.5,
+    "y": 531.5,
+    "largeur": 227.5,
+    "hauteur": 152.5,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4813",
+    "nom": "Frame 2147260817",
+    "x": 309.0,
+    "y": 535.0,
+    "largeur": 66,
+    "hauteur": 66,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4824",
+    "nom": "Frame 2147240377",
+    "x": 456.5,
+    "y": 444,
+    "largeur": 227.5,
+    "hauteur": 239.5,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4825",
+    "nom": "Frame 2147260484",
+    "x": 456.0,
+    "y": 443.8,
+    "largeur": 228,
+    "hauteur": 240,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4828",
+    "nom": "Frame 2147240374",
+    "x": 544.0,
+    "y": 471,
+    "largeur": 46,
+    "hauteur": 46,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4836",
+    "nom": "Frame 2147240378",
+    "x": 684,
+    "y": 332.5,
+    "largeur": 228,
+    "hauteur": 351,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4840",
+    "nom": "Frame 2147240374",
+    "x": 775,
+    "y": 365.0,
+    "largeur": 46,
+    "hauteur": 46,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4851",
+    "nom": "Frame 2147240379",
+    "x": 912,
+    "y": 194.5,
+    "largeur": 227,
+    "hauteur": 489,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4855",
+    "nom": "Frame 2147240376",
+    "x": 1003,
+    "y": 244.0,
+    "largeur": 46,
+    "hauteur": 46,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4860",
+    "nom": "Frame 2147260479",
+    "x": 78,
+    "y": 225,
+    "largeur": 199,
+    "hauteur": 251,
+    "niveau": 2,
+    "textes": [
+     "Ecommerce",
+     "40%",
+     "support workload reduced",
+     "20K",
+     "Monthly order questions",
+     "90%",
+     "Instant replies"
+    ]
+   },
+   {
+    "figma": "6002:4861",
+    "nom": "Frame 2147260543",
+    "x": 78,
+    "y": 225,
+    "largeur": 199,
+    "hauteur": 44,
+    "niveau": 3,
+    "textes": [
+     "Ecommerce"
+    ]
+   },
+   {
+    "figma": "6002:4863",
+    "nom": "Frame 2147260476",
+    "x": 78,
+    "y": 269,
+    "largeur": 199,
+    "hauteur": 207,
+    "niveau": 3,
+    "textes": [
+     "40%",
+     "support workload reduced",
+     "20K",
+     "Monthly order questions",
+     "90%",
+     "Instant replies"
+    ]
+   },
+   {
+    "figma": "6002:4864",
+    "nom": "Frame 2147260473",
+    "x": 78,
+    "y": 269,
+    "largeur": 199,
+    "hauteur": 69,
+    "niveau": 4,
+    "textes": [
+     "40%",
+     "support workload reduced"
+    ]
+   },
+   {
+    "figma": "6002:4869",
+    "nom": "Frame 2147260474",
+    "x": 78,
+    "y": 338,
+    "largeur": 199,
+    "hauteur": 69,
+    "niveau": 4,
+    "textes": [
+     "20K",
+     "Monthly order questions"
+    ]
+   },
+   {
+    "figma": "6002:4874",
+    "nom": "Frame 2147260475",
+    "x": 78,
+    "y": 407,
+    "largeur": 199,
+    "hauteur": 69,
+    "niveau": 4,
+    "textes": [
+     "90%",
+     "Instant replies"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "section-probleme-solution",
+  "titre": "Section entière : avant (courbe rouge, avatars) / après (courbe bleue, logos) séparés par une pastille de marque",
+  "figma": "6002:4539",
+  "largeur": 1139,
+  "hauteur": 719,
+  "ecart_figma_pct": 4.36,
+  "textes": [
+   "System",
+   "Your support systems\naren’t unified",
+   "Unread",
+   "12+",
+   "Avg Reply",
+   "2h delay",
+   "Too Many Disconnected Tools",
+   "You manage multiple disconnected tools that\nconstantly break workflows.",
+   "Problem",
+   "Resolved",
+   "12+ cleared",
+   "Avg Reply",
+   "0.3 Sec",
+   "One Intelligent Unified Platform",
+   "Unify conversations, automation, and actions into\none intelligent system.",
+   "SOLUTION"
+  ],
+  "blocs": [
+   {
+    "figma": "6002:4540",
+    "nom": "Frame 2147239882",
+    "x": 0,
+    "y": 0,
+    "largeur": 1139,
+    "hauteur": 135,
+    "niveau": 1,
+    "textes": [
+     "System",
+     "Your support systems\naren’t unified"
+    ]
+   },
+   {
+    "figma": "6002:4543",
+    "nom": "Frame 2147240205",
+    "x": 0,
+    "y": 195,
+    "largeur": 1139,
+    "hauteur": 524,
+    "niveau": 1,
+    "textes": [
+     "Unread",
+     "12+",
+     "Avg Reply",
+     "2h delay",
+     "Too Many Disconnected Tools",
+     "You manage multiple disconnected tools that\nconstantly break workflows.",
+     "Problem",
+     "Resolved"
+    ]
+   },
+   {
+    "figma": "6002:4550",
+    "nom": "Frame 2147240055",
+    "x": 0,
+    "y": 195,
+    "largeur": 569,
+    "hauteur": 524,
+    "niveau": 2,
+    "textes": [
+     "Unread",
+     "12+",
+     "Avg Reply",
+     "2h delay",
+     "Too Many Disconnected Tools",
+     "You manage multiple disconnected tools that\nconstantly break workflows.",
+     "Problem"
+    ]
+   },
+   {
+    "figma": "6002:4551",
+    "nom": "Frame 2147240182",
+    "x": -0.5,
+    "y": 196,
+    "largeur": 569.5,
+    "hauteur": 395,
+    "niveau": 3,
+    "textes": [
+     "Unread",
+     "12+",
+     "Avg Reply",
+     "2h delay"
+    ]
+   },
+   {
+    "figma": "6002:4552",
+    "nom": "Frame 2147261114",
+    "x": -0.5,
+    "y": 240,
+    "largeur": 335,
+    "hauteur": 47,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4600",
+    "nom": "Frame 2147261092",
+    "x": -0.5,
+    "y": 391,
+    "largeur": 570,
+    "hauteur": 200,
+    "niveau": 4,
+    "textes": [
+     "Unread",
+     "12+",
+     "Avg Reply",
+     "2h delay"
+    ]
+   },
+   {
+    "figma": "6002:4627",
+    "nom": "Frame 2147240175",
+    "x": 344.4,
+    "y": 195.0,
+    "largeur": 224.6,
+    "hauteur": 551,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4629",
+    "nom": "Frame 2147240176",
+    "x": 344.4,
+    "y": 195.0,
+    "largeur": 224.6,
+    "hauteur": 551,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4638",
+    "nom": "Frame 2147239885",
+    "x": 0,
+    "y": 591,
+    "largeur": 569,
+    "hauteur": 128,
+    "niveau": 3,
+    "textes": [
+     "Too Many Disconnected Tools",
+     "You manage multiple disconnected tools that\nconstantly break workflows."
+    ]
+   },
+   {
+    "figma": "6002:4641",
+    "nom": "Frame 2147240180",
+    "x": 465,
+    "y": 215,
+    "largeur": 105,
+    "hauteur": 29,
+    "niveau": 3,
+    "textes": [
+     "Problem"
+    ]
+   },
+   {
+    "figma": "6002:4642",
+    "nom": "Frame 2147240178",
+    "x": 465,
+    "y": 215,
+    "largeur": 105,
+    "hauteur": 29,
+    "niveau": 4,
+    "textes": [
+     "Problem"
+    ]
+   },
+   {
+    "figma": "6002:4655",
+    "nom": "Frame 2147240056",
+    "x": 570,
+    "y": 195,
+    "largeur": 569,
+    "hauteur": 524,
+    "niveau": 2,
+    "textes": [
+     "Resolved",
+     "12+ cleared",
+     "Avg Reply",
+     "0.3 Sec",
+     "One Intelligent Unified Platform",
+     "Unify conversations, automation, and actions into\none intelligent system.",
+     "SOLUTION"
+    ]
+   },
+   {
+    "figma": "6002:4656",
+    "nom": "Frame 2147261125",
+    "x": 569.5,
+    "y": 196,
+    "largeur": 569.5,
+    "hauteur": 395,
+    "niveau": 3,
+    "textes": [
+     "Resolved",
+     "12+ cleared",
+     "Avg Reply",
+     "0.3 Sec"
+    ]
+   },
+   {
+    "figma": "6002:4657",
+    "nom": "Frame 2147261128",
+    "x": 815.0,
+    "y": 227,
+    "largeur": 78,
+    "hauteur": 78,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4692",
+    "nom": "Frame 2147261092",
+    "x": 569.5,
+    "y": 391,
+    "largeur": 570,
+    "hauteur": 200,
+    "niveau": 4,
+    "textes": [
+     "Resolved",
+     "12+ cleared",
+     "Avg Reply",
+     "0.3 Sec"
+    ]
+   },
+   {
+    "figma": "6002:4719",
+    "nom": "Frame 2147240175",
+    "x": 795.5,
+    "y": 195,
+    "largeur": 225,
+    "hauteur": 551,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4721",
+    "nom": "Frame 2147240176",
+    "x": 795.5,
+    "y": 195,
+    "largeur": 224.6,
+    "hauteur": 551,
+    "niveau": 4,
+    "textes": []
+   },
+   {
+    "figma": "6002:4730",
+    "nom": "Frame 2147239885",
+    "x": 570,
+    "y": 591,
+    "largeur": 569,
+    "hauteur": 128,
+    "niveau": 3,
+    "textes": [
+     "One Intelligent Unified Platform",
+     "Unify conversations, automation, and actions into\none intelligent system."
+    ]
+   },
+   {
+    "figma": "6002:4733",
+    "nom": "Frame 2147240181",
+    "x": 570.5,
+    "y": 215,
+    "largeur": 114,
+    "hauteur": 29,
+    "niveau": 3,
+    "textes": [
+     "SOLUTION"
+    ]
+   },
+   {
+    "figma": "6002:4734",
+    "nom": "Frame 2147240179",
+    "x": 570.5,
+    "y": 215,
+    "largeur": 114,
+    "hauteur": 29,
+    "niveau": 4,
+    "textes": [
+     "SOLUTION"
+    ]
+   },
+   {
+    "figma": "6002:4751",
+    "nom": "Frame 2147240173",
+    "x": 523.5,
+    "y": 375,
+    "largeur": 76,
+    "hauteur": 97.9,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "6002:4752",
+    "nom": "Frame 2147240057",
+    "x": 527.5,
+    "y": 379,
+    "largeur": 68,
+    "hauteur": 89.9,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "6002:4753",
+    "nom": "Frame 2147240174",
+    "x": 531.5,
+    "y": 383,
+    "largeur": 60,
+    "hauteur": 81.9,
+    "niveau": 4,
+    "textes": []
+   }
+  ]
+ },
+ {
+  "slug": "telephone-conversation-ia",
+  "titre": "Téléphone avec conversation client / IA, pilule d'analyse et étiquettes d'état (étape Respond)",
+  "figma": "4001:52144",
+  "largeur": 569,
+  "hauteur": 442,
+  "ecart_figma_pct": 1.27,
+  "textes": [
+   "9:41",
+   "Where is my order?\nIt’s delayed.",
+   "Botwise Analyzing intent…",
+   "Order #8421",
+   " Delivery Status",
+   "Delayed",
+   "Location: Chicago",
+   "Last Update: 2 hrs ago",
+   "Your order is delayed due to transit issues. It will arrive tomorrow."
+  ],
+  "blocs": [
+   {
+    "figma": "4001:52145",
+    "nom": "Frame 2147261223",
+    "x": 97,
+    "y": 31,
+    "largeur": 375,
+    "hauteur": 493,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "4001:52146",
+    "nom": "Frame 2147261224",
+    "x": 92,
+    "y": 27,
+    "largeur": 385,
+    "hauteur": 505,
+    "niveau": 1,
+    "textes": []
+   },
+   {
+    "figma": "4001:52147",
+    "nom": "Frame 2147261222",
+    "x": 100,
+    "y": 34,
+    "largeur": 369,
+    "hauteur": 487,
+    "niveau": 1,
+    "textes": [
+     "9:41",
+     "Where is my order?\nIt’s delayed.",
+     "Botwise Analyzing intent…",
+     "Order #8421",
+     " Delivery Status",
+     "Delayed",
+     "Location: Chicago",
+     "Last Update: 2 hrs ago"
+    ]
+   },
+   {
+    "figma": "4001:52148",
+    "nom": "Frame 2147261223",
+    "x": 108,
+    "y": 34,
+    "largeur": 353.1,
+    "hauteur": 48.5,
+    "niveau": 2,
+    "textes": [
+     "9:41"
+    ]
+   },
+   {
+    "figma": "4001:52149",
+    "nom": "Time",
+    "x": 108,
+    "y": 34,
+    "largeur": 126.2,
+    "hauteur": 48.5,
+    "niveau": 3,
+    "textes": [
+     "9:41"
+    ]
+   },
+   {
+    "figma": "4001:52151",
+    "nom": "Levels",
+    "x": 334.8,
+    "y": 34,
+    "largeur": 126.2,
+    "hauteur": 48.5,
+    "niveau": 3,
+    "textes": []
+   },
+   {
+    "figma": "4001:52158",
+    "nom": "Frame 2147261224",
+    "x": 124,
+    "y": 82.5,
+    "largeur": 321,
+    "hauteur": 336,
+    "niveau": 2,
+    "textes": []
+   },
+   {
+    "figma": "4001:52159",
+    "nom": "Frame 2147261225",
+    "x": 124,
+    "y": 82.5,
+    "largeur": 321,
+    "hauteur": 336,
+    "niveau": 2,
+    "textes": [
+     "Where is my order?\nIt’s delayed.",
+     "Botwise Analyzing intent…",
+     "Order #8421",
+     " Delivery Status",
+     "Delayed",
+     "Location: Chicago",
+     "Last Update: 2 hrs ago",
+     "Your order is delayed due to transit issues. It will arrive tomorrow."
+    ]
+   },
+   {
+    "figma": "4001:52160",
+    "nom": "Frame 2147261177",
+    "x": 144,
+    "y": 105.0,
+    "largeur": 168,
+    "hauteur": 58.0,
+    "niveau": 3,
+    "textes": [
+     "Where is my order?\nIt’s delayed."
+    ]
+   },
+   {
+    "figma": "4001:52165",
+    "nom": "Frame 2147261048",
+    "x": 178,
+    "y": 105.0,
+    "largeur": 134,
+    "hauteur": 58.0,
+    "niveau": 4,
+    "textes": [
+     "Where is my order?\nIt’s delayed."
+    ]
+   },
+   {
+    "figma": "4001:52167",
+    "nom": "Frame 2147261246",
+    "x": 173,
+    "y": 187.0,
+    "largeur": 223.1,
+    "hauteur": 39.0,
+    "niveau": 3,
+    "textes": [
+     "Botwise Analyzing intent…"
+    ]
+   },
+   {
+    "figma": "4001:52168",
+    "nom": "Frame 2147260739",
+    "x": 173,
+    "y": 187.0,
+    "largeur": 223.1,
+    "hauteur": 39.0,
+    "niveau": 4,
+    "textes": [
+     "Botwise Analyzing intent…"
+    ]
+   },
+   {
+    "figma": "4001:52176",
+    "nom": "Frame 2147261219",
+    "x": 207,
+    "y": 250.0,
+    "largeur": 214.0,
+    "hauteur": 62,
+    "niveau": 3,
+    "textes": [
+     "Order #8421",
+     " Delivery Status",
+     "Delayed",
+     "Location: Chicago",
+     "Last Update: 2 hrs ago"
+    ]
+   },
+   {
+    "figma": "4001:52177",
+    "nom": "Frame 2147261220",
+    "x": 220.0,
+    "y": 250.0,
+    "largeur": 201,
+    "hauteur": 26,
+    "niveau": 4,
+    "textes": [
+     "Order #8421",
+     " Delivery Status",
+     "Delayed"
+    ]
+   },
+   {
+    "figma": "4001:52184",
+    "nom": "Frame 2147261221",
+    "x": 207,
+    "y": 286.0,
+    "largeur": 214.0,
+    "hauteur": 26,
+    "niveau": 4,
+    "textes": [
+     "Location: Chicago",
+     "Last Update: 2 hrs ago"
+    ]
+   },
+   {
+    "figma": "4001:52189",
+    "nom": "Frame 2147261179",
+    "x": 160,
+    "y": 336.0,
+    "largeur": 265,
+    "hauteur": 58,
+    "niveau": 3,
+    "textes": [
+     "Your order is delayed due to transit issues. It will arrive tomorrow."
+    ]
+   },
+   {
+    "figma": "4001:52190",
+    "nom": "Frame 2147240248",
+    "x": 160,
+    "y": 336.0,
+    "largeur": 231,
+    "hauteur": 58,
+    "niveau": 4,
+    "textes": [
+     "Your order is delayed due to transit issues. It will arrive tomorrow."
+    ]
+   },
+   {
+    "figma": "4001:52199",
+    "nom": "cntr",
+    "x": 237,
+    "y": 46.6,
+    "largeur": 95.4,
+    "hauteur": 27.7,
+    "niveau": 2,
+    "textes": []
+   }
+  ]
+ }
+]

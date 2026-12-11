@@ -28,10 +28,12 @@ def choix(dossier):
         e = round(sum(d[40:]) / max(1, sum(d)) * 100, 2)
         # Grain en mode de fusion : le PNG isolé de Figma le montre gris (posé sur du vide), il ne vaut pas mieux ;
         # le SVG est servi sans ce grain (figma_html.sans_fusion). Mais si sans_fusion n'a rien retiré, la fusion
-        # fait partie du dessin (hachures en color-dodge sous un masque…) : on juge alors comme les autres.
+        # fait partie du dessin (hachures en color-dodge…) : le SVG est alors recopié en ligne dans la page
+        # (figma_html.enligne) pour se mélanger avec le fond ; l'écart mesuré ici, sur du vide, ne compte pas.
         fusion = 'mix-blend-mode' in open(f, encoding='utf8').read()
+        motif = '<pattern' in open(f, encoding='utf8').read()  # Figma exporte mal les motifs (taches) : PNG
         grain = fusion and open(sans_fusion(f), encoding='utf8').read() != open(f, encoding='utf8').read()
-        res[os.path.basename(f)[:-4].replace('-', ':')] = {'rendu': 'png' if e > SEUIL and not grain else 'svg', 'ecart': e,
+        res[os.path.basename(f)[:-4].replace('-', ':')] = {'rendu': 'png' if e > SEUIL and (not fusion or motif) else 'svg', 'ecart': e,
                                                            'fusion': fusion, 'grain': grain}
     json.dump(res, open(os.path.join(dossier, 'choix.json'), 'w'), indent=0)
     n = sum(1 for v in res.values() if v['rendu'] == 'png')

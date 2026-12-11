@@ -17,6 +17,8 @@ import base64, html as H, json, os, re, subprocess, tempfile, mimetypes
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 PIECES = {p['slug']: p for p in json.load(open(os.path.join(ICI, 'pieces.json'), encoding='utf8'))}
+_IF = os.path.join(ICI, 'illustrations.json')
+ILLUSTRATIONS = {d['slug']: d for d in json.load(open(_IF, encoding='utf8'))} if os.path.exists(_IF) else {}
 HERO = os.path.join(os.path.dirname(ICI), 'references', 'heroicons', 'outline')
 CHROMES = [r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe',
            r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -25,6 +27,25 @@ CHROMES = [r'C:\Program Files\Google\Chrome\Application\chrome.exe', r'C:\Progra
 def liste(famille=None):
     """Les pièces disponibles (slug, nom, taille). famille : 'tag', 'lien', 'objet', 'contenant'…"""
     return [(p['slug'], p['nom'], p['largeur'], p['hauteur']) for p in PIECES.values() if not famille or p['famille'] == famille]
+
+def illustrations():
+    """Les illustrations finies de la banque (Section 1…) : (slug, titre, taille, écart Figma %)."""
+    return [(d['slug'], d['titre'], d['largeur'], d['hauteur'], d['ecart_figma_pct']) for d in ILLUSTRATIONS.values()]
+
+def blocs(slug, niveau=None):
+    """Les blocs d'une illustration qu'on peut reprendre seuls : (id Figma, nom, x, y, largeur, hauteur, textes)."""
+    return [(b['figma'], b['nom'], b['x'], b['y'], b['largeur'], b['hauteur'], b['textes'])
+            for b in ILLUSTRATIONS[slug]['blocs'] if niveau is None or b['niveau'] <= niveau]
+
+def _element(frag, cle):
+    """Le HTML complet du premier <div> dont data-figma ou data-nom vaut cle (balises équilibrées)."""
+    m = re.search(r'<div[^>]*?data-(?:figma|nom)="' + re.escape(H.escape(cle, quote=True)) + r'"', frag)
+    if not m: return None
+    i, prof = m.start(), 0
+    for t in re.finditer(r'<div\b|</div>', frag[i:]):
+        prof += 1 if t.group(0) == '<div' else -1
+        if prof == 0: return frag[i:i + t.end()]
+    return None
 
 def _attr(s, cle, val):
     return s.replace('style="', f'style="{val};', 1) if cle == 'style' else s
@@ -50,6 +71,8 @@ class Illu:
             frag, k = self._remplace_texte(frag, avant, apres)
             if not k:
                 raise KeyError(f'{slug} : aucun texte ni calque « {avant} ». Textes : {[t["texte"] for t in p["textes"]]}')
+        if textes and '--hug:1' in frag:   # tag, bouton, pilule : la pièce suit la longueur du nouveau texte
+            frag = re.sub(r'width:[\d.]+px;(height:[\d.]+px);--hug:1', r'width:max-content;\1', frag)
         for cle, css in (styles or {}).items():
             frag = self._style(frag, cle, css, slug)
         for cle in (masquer or []):
@@ -64,6 +87,45 @@ class Illu:
         if tr: st += ';transform-origin:0 0;transform:' + ' '.join(tr)
         if opacite is not None: st += f';opacity:{opacite}'
         self.calques.append(f'<div class="p" data-calque="{H.escape(nom or p["nom"])}" style="{st}">{frag}</div>')
+        return self
+
+    def illustration(self, slug, x=0, y=0, textes=None, styles=None, masquer=None, echelle=None, opacite=None):
+        """Pose une illustration finie de la banque (kit.illustrations()), entière, puis on change ses textes,
+        on masque ou on restyle ses calques. C'est l'équivalent de cloner une illustration de la Section 1 dans Figma."""
+        d = ILLUSTRATIONS[slug]
+        frag = open(os.path.join(ICI, 'illustrations', slug + '.html'), encoding='utf8').read()
+        return self._pose(frag, slug, x, y, d['largeur'], d['hauteur'], textes, styles, masquer, echelle, opacite, d['titre'])
+
+    def bloc(self, slug, cle, x, y, textes=None, styles=None, masquer=None, echelle=None, opacite=None, nom=None):
+        """Reprend un seul bloc d'une illustration finie (une carte, une rangée, un panneau, un socle…) :
+        cle = id Figma ou nom du calque (kit.blocs(slug)). Posé en (x, y), coin haut gauche du bloc, ombres comprises."""
+        frag = open(os.path.join(ICI, 'illustrations', slug + '.html'), encoding='utf8').read()
+        el = _element(frag, cle)
+        if el is None:
+            raise KeyError(f'{slug} : aucun bloc « {cle} ». Blocs : {[(b[0], b[1]) for b in blocs(slug, 2)]}')
+        b = next((b for b in ILLUSTRATIONS[slug]['blocs'] if cle in (b['figma'], b['nom'])), None)
+        w, h = (b['largeur'], b['hauteur']) if b else (0, 0)
+        # le bloc quitte sa place dans l'illustration : position remise à 0 dans son nouveau cadre
+        def libere(m):
+            st = re.sub(r'(?:^|;)\s*(?:position|left|top|flex|flex-shrink|align-self|min-width|min-height)\s*:[^;]*', '', m.group(1))
+            return f'style="position:absolute;left:0;top:0;{st.lstrip(";")}"'
+        el = re.sub(r'style="([^"]*)"', libere, el, count=1)
+        return self._pose(el, slug, x, y, w, h, textes, styles, masquer, echelle, opacite, nom or (b['nom'] if b else cle))
+
+    def _pose(self, frag, slug, x, y, w, h, textes, styles, masquer, echelle, opacite, nom):
+        for avant, apres in (textes or {}).items():
+            frag, k = self._remplace_texte(frag, avant, apres)
+            if not k: raise KeyError(f'{slug} : aucun texte ni calque « {avant} »')
+        if textes:   # badges, tags, pilules : ils suivent la longueur du nouveau texte, comme dans Figma
+            frag = re.sub(r'width:[\d.]+px;(height:[\d.]+px);--hug:1', r'width:max-content;\1', frag)
+        for cle, css in (styles or {}).items():
+            frag = self._style(frag, cle, css, slug)
+        for cle in (masquer or []):
+            frag = self._style(frag, cle, 'display:none', slug)
+        st = f'left:{x}px;top:{y}px;width:{w}px;height:{h}px'
+        if echelle and echelle != 1: st += f';transform-origin:0 0;transform:scale({echelle})'
+        if opacite is not None: st += f';opacity:{opacite}'
+        self.calques.append(f'<div class="p" data-calque="{H.escape(nom)}" style="{st}">{frag}</div>')
         return self
 
     def _remplace_texte(self, frag, avant, apres):
@@ -85,7 +147,8 @@ class Illu:
     def _style(self, frag, cle, css, slug):
         motif = re.compile(r'<div[^>]*?data-(?:figma|nom)="' + re.escape(H.escape(cle, quote=True)) + r'"[^>]*?style="')
         if not motif.search(frag):
-            raise KeyError(f'{slug} : aucun calque « {cle} ». Calques : {[c["nom"] for c in PIECES[slug]["calques"]]}')
+            cal = [c['nom'] for c in PIECES[slug]['calques']] if slug in PIECES else [b['nom'] for b in ILLUSTRATIONS.get(slug, {}).get('blocs', [])]
+            raise KeyError(f'{slug} : aucun calque « {cle} ». Calques : {cal}')
         def f(m):
             return m.group(0) + css + ';'
         return motif.sub(f, frag, count=1)
@@ -125,11 +188,11 @@ class Illu:
         corps = self.fragment()
         if autonome:
             css = css_autonome(css)
-            corps = re.sub(r'src="(pieces/[^"]+)"', lambda m: f'src="{_data(os.path.join(ICI, m.group(1)))}"', corps)
+            corps = re.sub(r'src="((?:pieces|illustrations)/[^"]+)"', lambda m: f'src="{_data(os.path.join(ICI, m.group(1)))}"', corps)
         else:
             base = 'file:///' + ICI.replace(os.sep, '/') + '/'
             css = css.replace("url('polices/", f"url('{base}polices/")
-            corps = corps.replace('src="pieces/', f'src="{base}pieces/')
+            corps = corps.replace('src="pieces/', f'src="{base}pieces/').replace('src="illustrations/', f'src="{base}illustrations/')
         return (f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>{H.escape(self.nom)}</title>'
                 f'<style>{css}\nbody{{margin:0;padding:{marge}px;background:{fond_page}}}</style></head><body>\n{corps}\n</body></html>')
 

@@ -4527,7 +4527,7 @@
   "figma": "6182:1134",
   "largeur": 1141,
   "hauteur": 810,
-  "ecart_figma_pct": 1.91,
+  "ecart_figma_pct": 1.92,
   "manques": [
    "6182:1238 pas de SVG"
   ],
@@ -5270,7 +5270,7 @@
   "figma": "6182:1300",
   "largeur": 1141,
   "hauteur": 1216,
-  "ecart_figma_pct": 1.11,
+  "ecart_figma_pct": 1.12,
   "manques": [
    "6182:1352 pas de SVG"
   ],
@@ -6061,7 +6061,7 @@
   "figma": "6182:5235",
   "largeur": 1139,
   "hauteur": 1342,
-  "ecart_figma_pct": 2.36,
+  "ecart_figma_pct": 2.42,
   "manques": [
    "6182:5518 pas de SVG",
    "6182:5560 pas de SVG"
@@ -6959,7 +6959,7 @@
   "figma": "6182:5946",
   "largeur": 1140,
   "hauteur": 744,
-  "ecart_figma_pct": 2.01,
+  "ecart_figma_pct": 2.05,
   "manques": [],
   "textes": [
    {
@@ -7341,7 +7341,7 @@
   "figma": "6182:6123",
   "largeur": 1140,
   "hauteur": 760,
-  "ecart_figma_pct": 1.58,
+  "ecart_figma_pct": 1.4,
   "manques": [],
   "textes": [
    {
@@ -7883,7 +7883,7 @@
   "figma": "6182:6508",
   "largeur": 1139,
   "hauteur": 133,
-  "ecart_figma_pct": 1.49,
+  "ecart_figma_pct": 1.69,
   "manques": [],
   "textes": [
    {
@@ -8514,7 +8514,7 @@
   "figma": "6182:6654",
   "largeur": 1139,
   "hauteur": 923,
-  "ecart_figma_pct": 1.92,
+  "ecart_figma_pct": 1.93,
   "manques": [],
   "textes": [
    {
@@ -14750,7 +14750,7 @@
   "figma": "6182:10608",
   "largeur": 1141,
   "hauteur": 1214,
-  "ecart_figma_pct": 1.48,
+  "ecart_figma_pct": 1.5,
   "manques": [
    "6182:10657 pas de SVG"
   ],
@@ -15143,7 +15143,7 @@
   "figma": "6182:10988",
   "largeur": 1139,
   "hauteur": 1658,
-  "ecart_figma_pct": 1.45,
+  "ecart_figma_pct": 1.43,
   "manques": [],
   "textes": [
    {
@@ -17920,7 +17920,7 @@
   "figma": "6182:11885",
   "largeur": 1440,
   "hauteur": 599,
-  "ecart_figma_pct": 0.44,
+  "ecart_figma_pct": 0.45,
   "manques": [],
   "textes": [
    {

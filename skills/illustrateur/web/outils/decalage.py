@@ -52,4 +52,9 @@ def decalage(node, m):
             return dx, dy, 'formes', v
     if abs(m['w'] - node['width']) < 1 and abs(m['h'] - node['height']) < 1:
         return round(m['x'], 1), round(m['y'], 1), 'geometrie', 0
+    if node.get('rotation'):
+        # nœud tourné sans calque reconnaissable : on centre sa boîte visuelle tournée sur le dessin mesuré
+        (b,), _ = tourne([(0, 0, node['width'], node['height'])], node)
+        if abs(m['w'] - b[2]) < 6 and abs(m['h'] - b[3]) < 6:
+            return round(m['x'] + m['w'] / 2 - b[2] / 2, 1), round(m['y'] + m['h'] / 2 - b[3] / 2, 1), 'tourne', 0
     return 0.0, 0.0, 'defaut', 0

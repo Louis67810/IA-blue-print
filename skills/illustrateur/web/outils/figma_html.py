@@ -12,6 +12,16 @@ def a_fusion(f):
     plus avec ce qui est dessous (grain de papier trop foncé). On l'intègre alors en ligne dans la page."""
     return f.endswith('.svg') and 'mix-blend-mode' in open(f, encoding='utf8').read()
 
+def enligne(f, style, uid):
+    """Le SVG recopié dans la page (ids préfixés pour ne pas se mélanger aux autres SVG en ligne)."""
+    s = open(f, encoding='utf8').read()
+    s = re.sub(r'<\?xml[^>]*>', '', s)
+    p = 'e' + re.sub(r'\W', '', uid) + '_'
+    s = re.sub(r'id="([^"]+)"', lambda m: f'id="{p}{m.group(1)}"', s)
+    s = re.sub(r'url\(#([^)]+)\)', lambda m: f'url(#{p}{m.group(1)})', s)
+    s = re.sub(r'href="#([^"]+)"', lambda m: f'href="#{p}{m.group(1)}"', s)
+    return re.sub(r'<svg\b', f'<svg style="{style}" preserveAspectRatio="none"', s, count=1)
+
 def sans_fusion(f):
     """Copie du SVG sans les couches de grain en mode de fusion (soft-light, overlay… à faible opacité).
     Dans Figma elles se mélangent au papier blanc et n'y changent presque rien ; dans Chrome, isolées
@@ -200,7 +210,9 @@ class Conv:
         f = self.fond(n, w, h)
         if f: st.append(f'background:{f}')
         if n.get('cornerRadii'):
-            st.append('border-radius:' + ' '.join(f'{r}px' for r in n['cornerRadii']))
+            cr = n['cornerRadii']
+            if isinstance(cr, dict): cr = [cr.get(k, 0) for k in ('topLeft', 'topRight', 'bottomRight', 'bottomLeft')]
+            st.append('border-radius:' + ' '.join(f'{r}px' for r in cr))
         elif n.get('cornerRadius'):
             st.append(f"border-radius:{n['cornerRadius']}px")
         ombres = []
@@ -308,6 +320,10 @@ class Conv:
         kx, ky = d['W'] / sw, d['H'] / sh
         L, T = round(-d['dx'] - l * kx, 3), round(-d['dy'] - h * ky, 3)
         W, Hh = round(d['W'] + (l + r) * kx, 3), round(d['H'] + (h + b) * ky, 3)
+        if a_fusion(f) and '<pattern' not in open(f, encoding='utf8').read():
+            # mode de fusion qui fait partie du dessin (hachures en color-dodge…) : en <img> le SVG est isolé et la
+            # fusion ne voit que du vide ; en ligne dans la page, elle se mélange avec ce qui est dessous, comme dans Figma.
+            return enligne(f, f'position:absolute;left:{L}px;top:{T}px;width:{W}px;height:{Hh}px;overflow:visible;pointer-events:none', n['id'])
         return f'<img alt="" src="{self.src(f)}" style="position:absolute;left:{L}px;top:{T}px;width:{W}px;height:{Hh}px;max-width:none;pointer-events:none">'
 
     def src(self, f):
@@ -334,9 +350,13 @@ class Conv:
             if n['type'] == 'TEXT':
                 if n.get('textAutoResize') != 'WIDTH_AND_HEIGHT': st.append(f'width:{w}px')
                 if n.get('textAutoResize') == 'NONE': st.append(f'height:{h}px')
-            elif not (parent is None and self.hug_racine(n)):
+            elif self.hug_racine(n) and (parent is None or n.get('layoutSizingHorizontal') == 'HUG'):
+                # taille exacte de Figma, mais kit.piece la libère (largeur auto) quand on change le texte
+                st.append(f'width:{w}px;height:{h}px;--hug:1')
+            else:
                 st.append(f'width:{w}px;height:{h}px')
-        if n.get('rotation'):
+        if n.get('rotation') and n['type'] not in ('GROUP', 'BOOLEAN_OPERATION'):
+            # un groupe n'a pas de repère à lui : ses enfants portent déjà leur propre rotation (sinon elle compte deux fois)
             st.append(f"transform:rotate({-n['rotation']}deg);transform-origin:0 0")
 
     def flux(self, n):
@@ -348,7 +368,7 @@ class Conv:
         return all(c['type'] == 'TEXT' or not self.a_texte(c) for c in enf) and any(c['type'] == 'TEXT' for c in enf)
 
     def hug_racine(self, n):
-        return self.flux(n) and any(c['type'] == 'TEXT' and c.get('textAutoResize') == 'WIDTH_AND_HEIGHT' for c in n.get('children', []))
+        return self.flux(n) and any(c['type'] == 'TEXT' and (c.get('textAutoResize') == 'WIDTH_AND_HEIGHT' or c.get('layoutSizingHorizontal') == 'HUG') for c in n.get('children', []))
 
     def layout(self, n):
         lay = n.get('layout')
@@ -392,6 +412,11 @@ class Conv:
             self.place(n, parent, st, w, h)
             if not ('width' in ';'.join(st)): st.append(f'width:{w}px;height:{h}px')
             st += fusion_du_calque(n, st)
+            # flou d'arrière-plan : l'export n'en garde que le voile ; le flou de ce qui est dessous se fait en CSS
+            for e in self.effects(n):
+                if e['type'] == 'BACKGROUND_BLUR':
+                    r = n.get('cornerRadius') if isinstance(n.get('cornerRadius'), (int, float)) else 0
+                    st.append(f"backdrop-filter:blur({e['radius']/2}px);border-radius:{r}px")
             return f'<div data-figma="{n["id"]}" data-nom="{nom}" style="{";".join(st)}">{self.image(n)}</div>'
         st = []
         self.place(n, parent, st, w, h)

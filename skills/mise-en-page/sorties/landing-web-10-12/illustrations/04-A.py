@@ -1,35 +1,33 @@
 # 04-A · Alertes · « Prévenu avant la date limite » (568 × 398) — référence figma-48-01
+# Section 1 : téléphone de telephone-conversation-ia (conversation masquée, R40) + pile de messages de reponse-rapide-chrono.
 import os, sys; sys.path.insert(0, os.path.expanduser('~/.claude/skills/illustrateur/web')); import kit
 ICI = os.path.dirname(os.path.abspath(__file__))
 il = kit.Illu(568, 398, nom='04-A Alertes')
 
-# 1. Téléphone DA, centré, coupé par le bas de la case ; cadre blanc intérieur masqué (R40)
+# 1. Téléphone DA (illustration telephone-conversation-ia), centré, coupé par le bas ; écran blanc et conversation masqués
 E = 0.8
-px, py = 56, 398 - round(442 * E)          # bas de la pièce = bas de la case
-il.piece('telephone', px, py, echelle=E, masquer=['6110:505'])
-# 1a. Date de l'écran verrouillé
-il.texte('Lundi 29 janvier', 0, py + 70, role='secondaire', largeur=568,
+px, py = 284 - 284.5 * E, 398 - 442 * E
+il.illustration('telephone-conversation-ia', px, py, echelle=E, masquer=['4001:52158', '4001:52159'])
+il.texte('Lundi 29 janvier', 0, py + 60, role='secondaire', largeur=568,
          style='text-align:center;font-size:15px;color:var(--da-texte)')
 
-# 2. Deux notifications derrière (pile, comme la référence), pâles
-for k, (e, dy, op) in enumerate([(1.22, 26, 0.3), (1.32, 13, 0.5)]):
-    il.piece('message-de-canal-borde', 284 - 251.93 * e / 2, 158 + 46.248 * 1.4 - 46.248 * e + dy, echelle=e, opacite=op,
-             textes={'Order #5276': 'Abonnement CRM', 'Need help tracking my shipment.': 'Préavis à envoyer avant le 2 mai'},
-             masquer=['Frame 2147260757'], styles={'Frame 2147260750': 'display:none!important'})
-
-# 3. Notification (objet central) : débordante, tiers haut
-S, ny = 1.4, 158
-nx = 284 - 251.93 * S / 2
-il.piece('message-de-canal-borde', nx, ny, echelle=S,
-         textes={'Order #5276': 'Nettoyage des locaux', 'Need help tracking my shipment.': 'Préavis à envoyer avant le 14 mars'},
-         masquer=['Frame 2147260757'])
-# logo remplacé par la pastille plate + cloche bleue (seul accent)
-lx, ly, lt = nx + 4.868 * S, ny + 6.085 * S, 34.078 * S
-il.piece('pastille-icone-vide', lx, ly, echelle=lt / 32)
-il.icone('bell', lx + lt / 2 - 12, ly + lt / 2 - 12, 24, '#4FB4F2')
-# 3a. heure de la notification
-il.texte('maintenant', nx + 251.93 * S - 84, ny + 14, role='secondaire', largeur=70,
-         style='text-align:right;font-size:10px')
+# 2. Pile de notifications (bloc 6018:300 de reponse-rapide-chrono) : la nouvelle devant, deux pâles derrière (opacités du bloc)
+S = 1.85
+bx, by = 284 - 182 * S / 2, 132 + 9 * S
+il.bloc('reponse-rapide-chrono', '6018:300', bx, by, echelle=S,
+        textes={'6018:325': 'Nettoyage des locaux', '6018:326': 'Préavis à envoyer avant le 14 mars',
+                '6018:314': 'Abonnement CRM', '6018:315': 'Préavis avant le 2 mai',
+                '6018:307': 'Location copieurs', '6018:308': 'Préavis avant le 14 juin'},
+        masquer=['6018:317', '6018:310', '6018:303'])
+# logos de canaux remplacés : pastille plate + icône Heroicons (cloche bleue devant = seul accent, gris derrière)
+for (lx, ly, lt, ico, coul, op) in [(29.6, -3.87, 17.29, 'document-text', '#333333', 0.25),
+                                     (20.22, 12.38, 19.94, 'document-text', '#333333', 0.5),
+                                     (7.43, 35.86, 24.14, 'bell', '#4FB4F2', 1)]:
+    x, y, t = bx + lx * S, by + ly * S, lt * S
+    il.piece('pastille-icone-vide', x, y, echelle=t / 32, opacite=op)
+    it = round(t * 0.55)
+    il.icone(ico, x + (t - it) / 2, y + (t - it) / 2, it, coul)
+    if op < 1: il.calques[-1] = il.calques[-1].replace('line-height:0', f'line-height:0;opacity:{op}')
 
 il.ecrire(os.path.join(ICI, '04-A.html'))
 il.rendu(os.path.join(ICI, '04-A.png'))

@@ -1,64 +1,53 @@
-# 02-A · Hero · « Plus aucun contrat ne se renouvelle sans vous. »  (754 × 612, pas de fond)
-# Référence : figma-60-02 (petite carte pâle détectée en haut, grande carte d'action dessous).
+# 02-A · Hero · « Plus aucun contrat ne se renouvelle sans vous. »  (754 × 612, pas de fond)  · v2 (11/12)
+# Idée (briefs.md) : le contrat repéré en haut, pâle ; la carte « Préavis à envoyer avant le 30 juin » dessous,
+# avec le montant, la responsable et trois choix.
+# v2 : blocs de la Section 1 :
+#   - « Fichier pdf » d'exporter-et-partager (6019-186) pour le contrat repéré ;
+#   - « Notes » de reunion-enregistree (6019-357), carte à cadre double, pour la carte d'alerte ;
+#   - socle (« Group » 6002:601) et câbles fins (6002:592) de boite-de-reception-sur-socle (6002-360).
+# Pièces : câble avec segment actif + jointures, tag orange, boutons sable et noir.
+# Référence du brief : figma-60-02 (petite carte pâle en haut, grande carte d'action dessous).
 import os, sys
 sys.path.insert(0, os.path.expanduser('~/.claude/skills/illustrateur/web'))
 import kit
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 il = kit.Illu(754, 612, nom='02-A · Hero')
-AUTO = 'width:auto!important'   # un tag ou un bouton prend la largeur de son nouveau texte (comme l'auto-layout Figma)
+K = 1.45                     # la carte « Notes » (304 × 199) agrandie entière → 441 × 289
+CX, CY = 157, 243            # carte d'alerte
 
+# 1. Câbles fins et socle, tout au fond
+il.bloc('boite-de-reception-sur-socle', '6002:592', -25, 470, opacite=0.8)
+il.bloc('boite-de-reception-sur-socle', '6002:601', 186, CY + 289 - 8, echelle=1.6)
 
-def icone_plate(x, y, nom, cible=None):
-    """Pastille ronde plate (modèle vide 6267:724) + icône Heroicons grise 16 px, centrée."""
-    (cible or il).piece('pastille-icone-vide', x, y)
-    (cible or il).icone(nom, x + 8, y + 8, 16, '#333333')
+# 2. Câble actif du contrat vers l'alerte, sous les cartes
+il.piece('cable-avec-segment-actif', 377, 165)
+il.piece('jointure', 373, 161)
+il.piece('jointure', 410, 239)
 
-
-# 1. Lignes fines sous la carte (tout au fond)
-il.piece('lignes-fines-en-eventail', 0, 466, echelle=0.94, opacite=0.6)
-
-# 2. Câble actif contrat → alerte, sous les cartes, rond blanc à chaque bord de carte
-il.piece('cable-avec-segment-actif', 377, 128)
-il.piece('jointure', 373, 124)
-il.piece('jointure', 377 + 37 - 4, 202)
-
-# 3. Socle sous la carte d'alerte
-il.piece('socle-patte', 186, 520, echelle=1.6)
-
-# 4. Carte du contrat détecté (pâle, fondu vers le bas) : composée à part puis posée avec son fondu
-c = kit.Illu(290, 124, nom='Contrat détecté')
-c.html('<div class="p carte" style="left:0;top:0;width:290px;height:124px"></div>')
-c.piece('tag-orange-point', 20, 20, textes={'60+': 'Reconduction tacite'}, echelle=1.2,
-        styles={'Frame 2147261324': AUTO})
-icone_plate(20, 48, 'document-text', c)
-c.texte('Contrat_flotte_2024.pdf', 62, 55, role='titre-ligne', style='font-size:13px')
-c.piece('ligne-grise', 20, 92, taille=(200, 6))
-c.piece('ligne-grise', 20, 104, taille=(150, 6))
-il.html('<div class="p" data-calque="Contrat détecté (70 %, fondu bas)" style="left:232px;top:4px;width:290px;height:124px;'
-        'opacity:.7;-webkit-mask-image:linear-gradient(#000 55%,rgba(0,0,0,.25) 100%);mask-image:linear-gradient(#000 55%,rgba(0,0,0,.25) 100%)">'
+# 3. Contrat repéré : carte « Fichier pdf », pâle, fondu vers le bas (bloc composé à part, ombre comprise)
+c = kit.Illu(167, 199)
+c.bloc('exporter-et-partager', 'Fichier pdf', 20, 20, textes={'Notes.pdf': 'Flotte_2024.pdf'})
+il.html('<div class="p" data-calque="Contrat repéré (pâle, fondu bas)" style="left:293px;top:-14px;width:167px;height:199px;'
+        'opacity:.75;-webkit-mask-image:linear-gradient(#000 55%,rgba(0,0,0,.3) 92%);mask-image:linear-gradient(#000 55%,rgba(0,0,0,.3) 92%)">'
         + c.fragment() + '</div>')
+il.piece('tag-orange-point', 392, 16, echelle=1.2, textes={'60+': 'Reconduction tacite'})
 
-# 5. Carte d'alerte (objet central)
-X, Y = 107, 206
-il.html(f'<div class="p carte" data-calque="Carte d\'alerte" style="left:{X}px;top:{Y}px;width:540px;height:318px"></div>')
-icone_plate(131, 230, 'bell')
-il.texte('Préavis à envoyer avant le 30 juin', 173, 229, role='titre-ligne', style='font-size:16px;font-weight:600')
-il.texte('Assurance flotte · échéance le 1er sept.', 173, 251, role='secondaire', style='font-size:12px')
-il.html('<div class="p creux" data-calque="Panneau intérieur" style="left:131px;top:286px;width:492px;height:124px;border-radius:12px"></div>')
-il.texte('18 420 € par an', 155, 304, role='chiffre-cle', style='font-size:28px;font-weight:500')
-# responsable : avatar à initiales (pièce manquante → pastille vide + initiales)
-il.html('<div class="p rangee" data-calque="Avatar LM" style="left:155px;top:358px;width:32px;height:32px;border-radius:999px"></div>')
-il.texte('LM', 155, 367, style='width:32px;text-align:center;font-size:11px;color:#595959')
-il.texte('Léa Martin, responsable', 197, 366, role='titre-ligne', style='font-size:12px;color:#595959')
-il.piece('tag-gris-coche', 495, 363, echelle=1.2, textes={'60+': 'Dates vérifiées'},
-         styles={'Frame 2147261319': AUTO})
-# trois choix
-il.piece('bouton-sable', 131, 440, textes={'Join Waitlist': 'Garder'})
-il.piece('bouton-sable', 251, 440, textes={'Join Waitlist': 'Renégocier'}, styles={'Button': 'min-width:132px;' + AUTO})
-il.piece('bouton-noir-chevron', 395, 438, textes={'Send message': 'Résilier'})
-il.piece('tag-gris-coche', 549, 454, echelle=1.1, textes={'60+': 'Lettre prête'},
-         styles={'Frame 2147261319': AUTO})
+# 4. Carte d'alerte : carte « Notes » à cadre double
+il.bloc('reunion-enregistree', 'Notes', CX, CY, echelle=K, textes={
+    'Notes': 'Préavis à envoyer avant le 30 juin',
+    'Points clés': 'Assurance flotte · 18 420 € par an',
+    'Les équipes veulent des résumés qui séparent': 'Échéance le 1er sept., reconduction tacite',
+    'décisions et prochaines étapes.': 'd’un an si rien n’est envoyé.',
+    'La précision de la transcription en direct est jugée': 'Responsable : Léa Martin · dates vérifiées',
+    'essentielle.': ' ',
+}, masquer=['Point clé 3'], styles={'Titre notes': 'font-weight:600!important'})
+
+# 5. Les trois choix, à la place du dernier point
+by = CY + round(162 * K)
+il.piece('bouton-sable', CX + 30, by, textes={'Join Waitlist': 'Garder'})
+il.piece('bouton-sable', CX + 122, by, textes={'Join Waitlist': 'Renégocier'})
+il.piece('bouton-noir-chevron', CX + 240, by - 2, textes={'Send message': 'Résilier'})
 
 il.ecrire(os.path.join(ICI, '02-A.html'))
 il.rendu(os.path.join(ICI, '02-A.png'))

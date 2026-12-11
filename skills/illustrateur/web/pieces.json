@@ -343,7 +343,7 @@
    "largeur_totale": 244,
    "hauteur_totale": 311
   },
-  "ecart_figma_pct": 3.57,
+  "ecart_figma_pct": 3.5,
   "textes": [
    {
     "figma": "4001:2270",
@@ -1178,7 +1178,7 @@
    "largeur_totale": 569,
    "hauteur_totale": 597
   },
-  "ecart_figma_pct": 2.52,
+  "ecart_figma_pct": 0.0,
   "textes": [
    {
     "figma": "6110:269",
@@ -2921,7 +2921,7 @@
    "largeur_totale": 180,
    "hauteur_totale": 171
   },
-  "ecart_figma_pct": 1.3,
+  "ecart_figma_pct": 1.27,
   "textes": [
    {
     "figma": "6110:254",

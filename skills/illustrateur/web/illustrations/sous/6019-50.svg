@@ -1,0 +1,29 @@
+<svg width="47" height="47" viewBox="0 0 47 47" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_dd_6019_50)">
+<use xlink:href="#stroke0_6019_50" fill="#DA7D36"/>
+<mask id="stroke1_6019_50" maskUnits="userSpaceOnUse" x="6.48047" y="0" width="34" height="34" fill="black">
+<rect fill="white" x="6.48047" width="34" height="34"/>
+<use xlink:href="#stroke0_6019_50"/>
+</mask>
+<path d="M23.4805 2C31.7647 2 38.4805 8.71573 38.4805 17C38.4805 25.2843 31.7647 32 23.4805 32C15.1962 32 8.48047 25.2843 8.48047 17C8.48047 8.71573 15.1962 2 23.4805 2Z" stroke-width="4" stroke="white" mask="url(#stroke1_6019_50)"/>
+</g>
+<path d="M23.4805 18.7852C26.2419 18.7852 28.4805 16.5466 28.4805 13.7852C28.4805 11.0237 26.2419 8.78516 23.4805 8.78516C20.719 8.78516 18.4805 11.0237 18.4805 13.7852C18.4805 16.5466 20.719 18.7852 23.4805 18.7852Z" fill="black" fill-opacity="0.28"/>
+<path d="M12.7656 31.9992C13.6585 25.9277 17.7656 23.4277 23.4799 23.4277C29.1942 23.4277 33.3013 25.9277 34.1942 31.9992H12.7656Z" fill="black" fill-opacity="0.28"/>
+<defs>
+<filter id="filter0_dd_6019_50" x="0.000468731" y="0" width="46.96" height="46.96" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="6.48"/>
+<feGaussianBlur stdDeviation="3.24"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.043 0 0 0 0 0.11 0 0 0 0 0.29 0 0 0 0.04 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_6019_50"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.08"/>
+<feGaussianBlur stdDeviation="0.54"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.043 0 0 0 0 0.11 0 0 0 0 0.29 0 0 0 0.04 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_6019_50" result="effect2_dropShadow_6019_50"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_6019_50" result="shape"/>
+</filter>
+<path id="stroke0_6019_50" d="M38.4805 17C38.4805 8.71573 31.7647 2 23.4805 2C15.1962 2 8.48047 8.71573 8.48047 17C8.48047 25.2843 15.1962 32 23.4805 32C31.7647 32 38.4805 25.2843 38.4805 17Z"/>
+</defs>
+</svg>
