@@ -50,10 +50,12 @@ def main(filtre=None):
         hist = diff.histogram(); tot = sum(hist)
         fort = sum(hist[40:]) / tot * 100
         moy = sum(k * v for k, v in enumerate(hist)) / tot / 2.55
-        scores[d['slug']] = dict(id=i, ecart_moyen=round(moy, 2), pixels_differents=round(fort, 2), texte=a_du_texte(n), manque=c.manque)
+        # écart fin : ombres coupées, halos carrés, dégradés, arrondis (invisibles au seuil 40)
+        doux = sum(hist[8:]) / tot * 100
+        scores[d['slug']] = dict(id=i, ecart_moyen=round(moy, 2), pixels_differents=round(fort, 2), ecart_fin=round(doux, 2), texte=a_du_texte(n), manque=c.manque)
         pl = Image.new('RGB', (V.size[0] * 3 + 40, V.size[1] + 30), 'white')
-        pl.paste(Vf, (0, 30)); pl.paste(R, (V.size[0] + 20, 30)); pl.paste(diff.point(lambda v: 255 if v > 40 else 0).convert('RGB'), (V.size[0] * 2 + 40, 30))
-        ImageDraw.Draw(pl).text((4, 8), f"FIGMA | HTML | ECARTS  {d['slug']}  {round(fort,2)}%", fill=(0, 0, 0))
+        pl.paste(Vf, (0, 30)); pl.paste(R, (V.size[0] + 20, 30)); pl.paste(diff.point(lambda v: 255 if v > 40 else min(200, v * 12) if v >= 8 else 0).convert('RGB'), (V.size[0] * 2 + 40, 30))
+        ImageDraw.Draw(pl).text((4, 8), f"FIGMA | HTML | ECARTS  {d['slug']}  {round(fort,2)}% (fin {round(doux,2)}%)", fill=(0, 0, 0))
         pl.save(os.path.join(ICI, 'verif', d['slug'] + '.png')); os.remove(out)
         print(d['slug'], round(moy, 2), round(fort, 2), c.manque[:3], flush=True)
     anc = os.path.join(ICI, 'verif/scores.json')

@@ -9,9 +9,13 @@ import kit
 from figma_html import sans_fusion
 
 SEUIL = 1.5  # % de pixels nettement différents
+SEUIL_FIN = 4  # % de pixels un peu différents (> 8/255) : ombres coupées en carré, halos, dégradés, arrondis
+# calques que Figma a dû « récupérer » à l'export (coupés par leur parent) : leur PNG montre plus que ce qu'on voit
+EXCLUS = 'choix_exclus.json'
 
 def choix(dossier):
     res = {}
+    exclus = set(json.load(open(os.path.join(dossier, EXCLUS)))) if os.path.exists(os.path.join(dossier, EXCLUS)) else set()
     svgs = sorted(g for g in glob.glob(os.path.join(dossier, '*.svg')) if not g.endswith(('.web.svg', '.ombre.svg')))
     for f in svgs:
         png = f[:-4] + '.png'
@@ -26,6 +30,7 @@ def choix(dossier):
         b = Image.new('RGBA', V.size, (247, 245, 243, 255)); b.alpha_composite(V)
         d = ImageChops.difference(b.convert('RGB'), R).convert('L').histogram()
         e = round(sum(d[40:]) / max(1, sum(d)) * 100, 2)
+        e_fin = round(sum(d[8:]) / max(1, sum(d)) * 100, 2)
         # Grain en mode de fusion : le PNG isolé de Figma le montre gris (posé sur du vide), il ne vaut pas mieux ;
         # le SVG est servi sans ce grain (figma_html.sans_fusion). Mais si sans_fusion n'a rien retiré, la fusion
         # fait partie du dessin (hachures en color-dodge…) : le SVG est alors recopié en ligne dans la page
@@ -33,7 +38,9 @@ def choix(dossier):
         fusion = 'mix-blend-mode' in open(f, encoding='utf8').read()
         motif = '<pattern' in open(f, encoding='utf8').read()  # Figma exporte mal les motifs (taches) : PNG
         grain = fusion and open(sans_fusion(f), encoding='utf8').read() != open(f, encoding='utf8').read()
-        res[os.path.basename(f)[:-4].replace('-', ':')] = {'rendu': 'png' if e > SEUIL and (not fusion or motif) else 'svg', 'ecart': e,
+        nid = os.path.basename(f)[:-4].replace('-', ':')
+        mauvais = e > SEUIL or e_fin > SEUIL_FIN
+        res[nid] = {'rendu': 'png' if mauvais and (not fusion or motif) and nid not in exclus else 'svg', 'ecart': e, 'ecart_fin': e_fin,
                                                            'fusion': fusion, 'grain': grain}
     json.dump(res, open(os.path.join(dossier, 'choix.json'), 'w'), indent=0)
     n = sum(1 for v in res.values() if v['rendu'] == 'png')

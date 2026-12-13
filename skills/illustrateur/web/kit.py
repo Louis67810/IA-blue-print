@@ -5,6 +5,8 @@
     il.piece('cadre-double', 40, 60, taille=(380, 420))      # coordonnées et tailles en px Figma, coin haut gauche
     il.piece('tag-bleu-coche', 300, 120, textes={'Paid': 'Payée'})       # textes : ancien texte -> nouveau (ou nom du calque)
     il.piece('curseur-nomme', 330, 140, textes={'Hugo': 'Julie'}, styles={'Étiquette': 'background:#DA7D36'})
+    il.document(60, 40, 220, 270)                           # devis / facture : papier à la taille, pliure toujours à sa taille
+    il.liaison(283, 122, 52)                                # connexion droite : trait sable + segment bleu en dégradé, jointures
     il.icone('envelope', 52, 80, 16, '#333333')            # Heroicons outline, trait 1,5
     il.html('<div class="p carte" style="left:60px;top:90px;width:300px;height:180px"></div>')  # matière libre (kit.css)
     il.texte('Facture n° 2025-118', 80, 110, role='titre-ligne')
@@ -77,7 +79,17 @@ class Illu:
             frag = self._style(frag, cle, css, slug)
         for cle in (masquer or []):
             frag = self._style(frag, cle, 'display:none', slug)
+        if p.get('etirable') is False and ((taille and (abs(taille[0] - p['largeur']) > .5 or abs(taille[1] - p['hauteur']) > .5))
+                                           or (echelle and echelle > 1)):
+            # une pliure agrandie ou étirée grossit et se déforme : effet non voulu (Louis, 12/12)
+            raise ValueError(f'{slug} ne s\'agrandit et ne s\'étire jamais (la pliure se déformerait). '
+                             'Pour un document d\'une autre taille : il.document(x, y, largeur, hauteur) garde la pliure à sa taille.')
         sx = sy = 1
+        if taille and '--redim:1' in frag:
+            # pièce qui se redimensionne pour de vrai (arrondis, contour et ombres gardent leur taille)
+            frag = re.sub(r'width:[\d.]+px;height:[\d.]+px;--redim:1', f'width:{taille[0]}px;height:{taille[1]}px', frag, count=1)
+            p = dict(p, largeur=taille[0], hauteur=taille[1])
+            taille = None
         if taille: sx, sy = taille[0] / p['largeur'], taille[1] / p['hauteur']
         if echelle: sx = sy = echelle
         tr = []
@@ -87,6 +99,57 @@ class Illu:
         if tr: st += ';transform-origin:0 0;transform:' + ' '.join(tr)
         if opacite is not None: st += f';opacity:{opacite}'
         self.calques.append(f'<div class="p" data-calque="{H.escape(nom or p["nom"])}" style="{st}">{frag}</div>')
+        return self
+
+    def document(self, x, y, largeur=210, hauteur=160, opacite=None, nom='Document · coin corné'):
+        """Document à coin corné (devis, facture, synthèse) de n'importe quelle taille : le papier s'adapte,
+        la pliure garde toujours sa taille Figma (jamais agrandie ni étirée). Coin haut droit, papier coupé
+        en biais dessous : transparent derrière la pliure, sur tous les fonds. Le contenu se pose par-dessus.
+        Modèle : la correction de Louis du 12/12 (Figma 6346:533) : coins 8 px, coupe de 35 px aux jointures adoucies."""
+        if largeur < 130 or hauteur < 140:
+            raise ValueError('document : 130 × 140 minimum (la pliure et son ombre font 110 × 130 px)')
+        l, h = largeur, hauteur
+        self.n += 1
+        fid = f'ombre-doc-{self.n}'
+        papier = (f'M0 8A8 8 0 0 1 8 0H{l-35.311}C{l-34.791} 0 {l-34.291} 0.203 {l-33.918} 0.565L{l-0.565} 33.918'
+                  f'C{l-0.203} 34.291 {l} 34.791 {l} 35.311V{h-8}A8 8 0 0 1 {l-8} {h}H8A8 8 0 0 1 0 {h-8}Z')
+        # ombre du style Figma du papier (4 ombres portées #604124 ; écart-type = rayon Figma / 2)
+        ombres = [(10, 11, .14), (41, 20.5, .12), (91, 27.5, .07), (163, 32.5, .02)]
+        fl = ''.join(f'<feGaussianBlur in="SourceAlpha" stdDeviation="{s}"/><feOffset dy="{dy}" result="o{k}"/>'
+                     f'<feFlood flood-color="#604124" flood-opacity="{a}"/><feComposite in2="o{k}" operator="in" result="c{k}"/>'
+                     for k, (dy, s, a) in enumerate(ombres))
+        merge = ''.join(f'<feMergeNode in="c{k}"/>' for k in range(len(ombres))) + '<feMergeNode in="SourceGraphic"/>'
+        svg = (f'<svg width="{l}" height="{h}" viewBox="0 0 {l} {h}" style="position:absolute;left:0;top:0;overflow:visible">'
+               f'<defs><filter id="{fid}" filterUnits="userSpaceOnUse" x="-120" y="-60" width="{l+240}" height="{h+330}" '
+               f'color-interpolation-filters="sRGB">{fl}<feMerge>{merge}</feMerge></filter></defs>'
+               f'<path d="{papier}" fill="#FFFFFF" filter="url(#{fid})"/></svg>')
+        pli = (f'<img alt="" src="pieces/sous/document-pliure.png" style="position:absolute;left:{l-110}px;top:0;'
+               f'width:110px;height:130px;max-width:none">')
+        st = f'left:{x}px;top:{y}px;width:{l}px;height:{h}px' + (f';opacity:{opacite}' if opacite is not None else '')
+        self.calques.append(f'<div class="p" data-calque="{H.escape(nom)}" style="{st}">{svg}{pli}</div>')
+        return self
+
+    def liaison(self, x, y, longueur, sens='v', actif=True, jointures=True, couleur='#53B6F2'):
+        """Ligne de connexion droite entre deux blocs, comme les câbles de la banque : trait sable #E1DCD6,
+        segment actif en dégradé bleu qui s'efface aux deux bouts (jamais un aplat bleu), jointures aux extrémités.
+        (x, y) = point de départ ; sens 'v' (vers le bas) ou 'h' (vers la droite)."""
+        self.n += 1
+        gid = f'liaison-{self.n}'
+        v = sens == 'v'
+        w, h = (2, longueur) if v else (longueur, 2)
+        x2, y2 = (1, longueur) if v else (longueur, 1)
+        x1, y1 = (1, 0) if v else (0, 1)
+        grad = (f'<linearGradient id="{gid}" gradientUnits="userSpaceOnUse" x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}">'
+                f'<stop offset="0" stop-color="{couleur}" stop-opacity="0"/><stop offset=".5" stop-color="{couleur}"/>'
+                f'<stop offset="1" stop-color="{couleur}" stop-opacity="0"/></linearGradient>')
+        trait = f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#E1DCD6"/>'
+        if actif: trait += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="url(#{gid})" stroke-width="1.5"/>'
+        px, py = (x - 1, y) if v else (x, y - 1)
+        self.calques.append(f'<div class="p" data-calque="Liaison" style="left:{px}px;top:{py}px;width:{w}px;height:{h}px;line-height:0">'
+                            f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" style="overflow:visible"><defs>{grad}</defs>{trait}</svg></div>')
+        if jointures:
+            ex, ey = (x, y + longueur) if v else (x + longueur, y)
+            self.piece('jointure', x - 4, y - 4).piece('jointure', ex - 4, ey - 4)
         return self
 
     def illustration(self, slug, x=0, y=0, textes=None, styles=None, masquer=None, echelle=None, opacite=None):

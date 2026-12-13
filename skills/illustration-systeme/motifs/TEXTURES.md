@@ -67,3 +67,9 @@ leur forme et leur épaisseur relative.
 ## Vérifier
 `python tuiles.py L H sortie` écrit un aperçu navigateur exact (`sortie.apercu.svg`). Pour comparer à l'original :
 `save_screenshots` à l'échelle 2 du panneau Figma et du cadre de Louis, puis écart moyen et carte des différences (PIL).
+
+## En web (13/12/2026)
+Le système web (`mise-en-page/web/site`) génère le décor du hero avec ces outils à chaque page : `site.textures_hero(hauteur, largeur_tuiles, fond)`
+→ `tuiles.panneau(..., apercu=True)` en SVG (rendu navigateur exact) + `donnees/lumiere-hero-gauche.png` / `lumiere-hero-droite.png`
+(ombres de store de la landing Nodal v3, Figma 6360:4732 / 6360:4731, opacité 66 % comprise, 660 × 714 à droite et 582 × 715 à gauche, accrochées
+au coin haut). Ne plus utiliser de fichiers de tuiles figés pour un hero.

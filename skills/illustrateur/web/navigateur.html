@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Kit web · tout ce que les agents utilisent</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ui-fond:#F7F5F3;--ui-panneau:#FFFFFF;--ui-trait:#E4DED7;--ui-texte:#1A1A1A;--ui-doux:#707070;--ui-accent:#4FB4F2}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Inter Tight',sans-serif;font-weight:500;color:var(--ui-texte);background:var(--ui-fond);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+#barre{position:fixed;left:0;top:0;bottom:0;width:240px;background:var(--ui-panneau);border-right:1px solid var(--ui-trait);padding:20px 14px;overflow:auto}
+#barre h1{font-size:15px;margin:0 0 4px}
+#barre .sous{font-size:11px;color:var(--ui-doux);margin-bottom:16px;line-height:1.4}
+#barre input{width:100%;padding:8px 10px;border:1px solid var(--ui-trait);border-radius:8px;font:inherit;font-size:13px;margin-bottom:14px;background:var(--ui-fond)}
+#barre nav a{display:flex;justify-content:space-between;padding:7px 10px;border-radius:8px;font-size:13px;color:#444}
+#barre nav a:hover{background:var(--ui-fond)}
+#barre nav a.actif{background:#1A1A1A;color:#fff}
+#barre nav a span{color:#999;font-size:12px}
+#barre nav .groupe{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#999;margin:14px 10px 4px}
+main{margin-left:240px;padding:28px 36px 80px}
+h2{font-size:24px;margin:0 0 6px;letter-spacing:-.02em}
+.intro{color:var(--ui-doux);font-size:13px;max-width:820px;line-height:1.5;margin-bottom:22px}
+.puces{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.puces button{border:1px solid var(--ui-trait);background:#fff;border-radius:999px;padding:5px 11px;font:inherit;font-size:12px;cursor:pointer;color:#444}
+.puces button.actif{background:#1A1A1A;color:#fff;border-color:#1A1A1A}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.grille.large{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}
+.carte-ui{background:#fff;border:1px solid var(--ui-trait);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:border-color .15s}
+.carte-ui:hover{border-color:#999}
+.vue{height:220px;display:flex;align-items:center;justify-content:center;background:var(--ui-fond);position:relative;overflow:hidden}
+.grille.large .vue{height:340px}
+.legende{padding:10px 12px;border-top:1px solid var(--ui-trait);font-size:12px;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.legende b{font-weight:600;display:block;font-size:12.5px}
+.legende small{color:var(--ui-doux);font-size:11px}
+.ecart{font-size:11px;padding:2px 7px;border-radius:999px;white-space:nowrap}
+.ecart.bon{background:#E3F4E9;color:#1E7A43}.ecart.moyen{background:#FBEBDD;color:#A45A17}.ecart.haut{background:#FBE4E1;color:#B42318}
+.echelle{transform-origin:0 0;position:absolute;left:0;top:0}
+.boite{position:relative;flex-shrink:0}
+.calque-figma{position:absolute;left:0;top:0;pointer-events:none}
+.mode-figma .calque-web{visibility:hidden}
+.mode-web .calque-figma{display:none}
+.mode-superpose .calque-figma{opacity:var(--op,.5)}
+.mode-difference .calque-figma{mix-blend-mode:difference}
+.mode-difference{background:#000!important}
+/* détail */
+.outils{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.outils button{border:1px solid var(--ui-trait);background:#fff;border-radius:8px;padding:6px 11px;font:inherit;font-size:12px;cursor:pointer}
+.outils button.actif{background:#1A1A1A;color:#fff}
+.outils label{font-size:12px;color:var(--ui-doux);display:flex;gap:6px;align-items:center;margin-left:8px}
+.detail{display:grid;grid-template-columns:1fr 340px;gap:20px;align-items:start}
+.scene{background:var(--ui-fond);border:1px solid var(--ui-trait);border-radius:12px;padding:30px;overflow:auto;position:relative;min-height:300px;display:flex;justify-content:center}
+.scene.cote{gap:30px}
+.scene .etiq{position:absolute;top:8px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#999}
+.panneau{background:#fff;border:1px solid var(--ui-trait);border-radius:12px;padding:16px;font-size:12.5px;position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto}
+.panneau h3{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#999;margin:16px 0 8px}
+.panneau h3:first-child{margin-top:0}
+.panneau dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0}
+.panneau dt{color:var(--ui-doux)}.panneau dd{margin:0}
+pre{background:#1A1A1A;color:#EDEDED;padding:12px;border-radius:8px;font-size:11.5px;white-space:pre-wrap;word-break:break-all;margin:0;font-family:Consolas,monospace;position:relative}
+pre button{position:absolute;right:6px;top:6px;font-size:10px;border:0;border-radius:4px;padding:3px 6px;cursor:pointer}
+.liste-calques{display:flex;flex-direction:column;gap:2px}
+.liste-calques div{display:flex;justify-content:space-between;gap:8px;padding:5px 7px;border-radius:6px;cursor:default}
+.liste-calques div:hover{background:var(--ui-fond)}
+.liste-calques small{color:#999;font-size:10.5px;white-space:nowrap}
+.liste-calques input{margin:0}
+.surligne{outline:2px solid var(--ui-accent)!important;outline-offset:1px;background-color:rgba(79,180,242,.08)}
+.t[contenteditable]:hover{outline:1px dashed var(--ui-accent)}
+.astuce{font-size:11.5px;color:var(--ui-doux);line-height:1.45;margin-top:6px}
+/* couleurs, ombres, textes */
+.nuancier{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.nuance{background:#fff;border:1px solid var(--ui-trait);border-radius:12px;overflow:hidden;cursor:pointer}
+.nuance div{height:90px}
+.nuance p{margin:0;padding:9px 11px;font-size:12px}.nuance small{display:block;color:var(--ui-doux)}
+.ombres{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.ombre{background:var(--da-sable-fond);border:1px solid var(--ui-trait);border-radius:12px;padding:50px 30px 90px;display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.ombre .ech{width:150px;height:70px;background:#fff;border-radius:14px}
+.ombre p{margin:0;font-size:12px;position:relative;top:60px;text-align:center}
+.ligne-texte{background:#fff;border:1px solid var(--ui-trait);border-radius:12px;padding:16px 20px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer}
+.ligne-texte small{color:var(--ui-doux);font-size:11px;white-space:nowrap}
+.icones{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.icone{background:#fff;border:1px solid var(--ui-trait);border-radius:10px;padding:14px 6px 8px;text-align:center;cursor:pointer;font-size:10px;color:var(--ui-doux)}
+.icone img{width:24px;height:24px;display:block;margin:0 auto 8px}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1A1A1A;color:#fff;padding:9px 16px;border-radius:999px;font-size:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-bottom:26px}
+.chiffres a{background:#fff;border:1px solid var(--ui-trait);border-radius:12px;padding:16px}
+.chiffres b{font-size:30px;display:block;letter-spacing:-.03em}
+.chiffres span{font-size:12px;color:var(--ui-doux)}
+</style>
+</head>
+<body>
+<aside id="barre">
+  <h1>Kit web · DA</h1>
+  <div class="sous">Tout ce que les agents utilisent pour faire une page ou une illustration sur le web, comparé au rendu Figma.</div>
+  <input id="cherche" placeholder="Chercher (slug, nom, id Figma)…">
+  <nav id="nav"></nav>
+</aside>
+<main id="main"></main>
+<div id="toast"></div>
+<script>
+const SECTIONS = '../../mise-en-page/web/';
+const ICONES = '../references/heroicons/outline/';
+const D = {};
+const cache = {};
+async function texte(u){ if(!(u in cache)) cache[u] = fetch(u, {cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error(u); return r.text(); }); return cache[u]; }
+async function json(u){ return JSON.parse(await texte(u)); }
+const $ = (s,el=document)=>el.querySelector(s);
+const esc = s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(m){ const t=$('#toast'); t.textContent=m; t.style.opacity=1; clearTimeout(toast.t); toast.t=setTimeout(()=>t.style.opacity=0,1400); }
+function copie(s){ navigator.clipboard.writeText(s).then(()=>toast('Copié : '+s.slice(0,60))); }
+function badge(e){ if(e==null) return ''; const c = e<2?'bon':e<4?'moyen':'haut'; return `<span class="ecart ${c}" title="% de pixels différents du rendu Figma">${e} %</span>`; }
+
+async function charge(){
+  const [p,i,s,css] = await Promise.all([json('pieces.json'), json('illustrations.json'), json(SECTIONS+'sections.json'), texte('kit.css')]);
+  D.pieces=p; D.illus=i; D.sections=s;
+  D.vars = [...css.matchAll(/--(da-[a-z-]+):([^;]+);/g)].map(m=>({nom:m[1],val:m[2].trim()}));
+  D.ombres = [...css.matchAll(/--(ombre-[a-z-]+):([^;]+);/g)].map(m=>({nom:m[1],val:m[2].trim()}));
+  D.roles = [...css.matchAll(/\.illu \.(t-[a-z-]+)\{([^}]+)\}/g)].map(m=>({nom:m[1],css:m[2]}));
+  D.matieres = [...css.matchAll(/\.illu \.(carte|rangee|pilule|creux|squelette|trait)\{([^}]+)\}/g)].map(m=>({nom:m[1],css:m[2]}));
+  try{ const idx = await texte(ICONES); D.icones=[...new Set([...idx.matchAll(/href="([a-z0-9-]+)\.svg"/g)].map(m=>m[1]))]; }catch(e){ D.icones=[]; }
+  if(!D.icones.length) try{ D.icones = await json('icones.json'); }catch(e){}
+  nav(); route();
+}
+
+function nav(){
+  const f = {}; D.pieces.forEach(p=>f[p.famille]=(f[p.famille]||0)+1);
+  const n = (h,l,c)=>`<a href="#${h}" data-h="${h}">${l}<span>${c??''}</span></a>`;
+  $('#nav').innerHTML = n('accueil','Vue d’ensemble') +
+    '<div class="groupe">Styles</div>' + n('couleurs','Couleurs',D.vars.length) + n('ombres','Ombres',D.ombres.length) + n('textes','Textes et matières',D.roles.length+D.matieres.length) +
+    '<div class="groupe">Composants</div>' + n('pieces','Pièces',D.pieces.length) + n('illustrations','Illustrations finies',D.illus.length) + n('sections','Sections',D.sections.length) + n('icones','Icônes',D.icones.length);
+}
+window.addEventListener('hashchange', route);
+$('#cherche').addEventListener('input', e=>{ const q=e.target.value.trim(); if(q) location.hash='cherche/'+encodeURIComponent(q); else location.hash='accueil'; });
+
+function route(){
+  const [v,arg] = (location.hash.slice(1)||'accueil').split('/');
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('actif', a.dataset.h===v || (v==='piece'&&a.dataset.h==='pieces') || (v==='illustration'&&a.dataset.h==='illustrations') || (v==='section'&&a.dataset.h==='sections')));
+  const m=$('#main'); window.scrollTo(0,0);
+  ({accueil, couleurs, ombres, textes:textesVue, pieces, illustrations, sections, icones, piece:detailPiece, illustration:detailIllu, section:detailSection, cherche}[v]||accueil)(m, decodeURIComponent(arg||''));
+}
+
+/* ---------- rendus ---------- */
+function geomPiece(d){ const t=d.debord||{}; return {W:t.largeur_totale||d.largeur, H:t.hauteur_totale||d.hauteur, gx:t.gauche||0, gy:t.haut||0}; }
+async function rendPiece(d){
+  const g=geomPiece(d), b=document.createElement('div'); b.className='boite'; b.style.width=g.W+'px'; b.style.height=g.H+'px';
+  b.innerHTML = `<div class="calque-web illu" style="position:absolute;left:${g.gx}px;top:${g.gy}px;width:${d.largeur}px;height:${d.hauteur}px">${await texte('pieces/'+d.slug+'.html')}</div><img class="calque-figma" src="pieces/${d.slug}.png" style="width:${g.W}px;height:${g.H}px">`;
+  return b;
+}
+async function rendIllu(d){
+  const b=document.createElement('div'); b.className='boite'; b.style.width=d.largeur+'px'; b.style.height=d.hauteur+'px';
+  b.innerHTML = `<div class="calque-web illu" style="position:absolute;left:0;top:0;width:${d.largeur}px;height:${d.hauteur}px">${await texte('illustrations/'+d.slug+'.html')}</div><img class="calque-figma" src="illustrations/${d.slug}.figma.png" style="width:${d.largeur}px;height:${d.hauteur}px">`;
+  return b;
+}
+async function rendSection(d){
+  let h = await texte(SECTIONS+'sections/'+d.code+'.html');
+  h = h.replace(/src="sous\//g, `src="${SECTIONS}sections/sous/`).replace(/src="pieces\//g,'src="pieces/');
+  const b=document.createElement('div'); b.className='boite'; b.style.width=d.largeur+'px'; b.style.height=d.hauteur+'px';
+  b.innerHTML = `<div class="calque-web illu page" style="position:absolute;left:0;top:0;width:${d.largeur}px;height:${d.hauteur}px">${h}</div><img class="calque-figma" src="${SECTIONS}sections/${d.code}.png" style="width:${d.largeur}px;height:${d.hauteur}px">`;
+  return b;
+}
+function ajuste(boite, cadre, W, H, max=1){
+  const s = Math.min(max, (cadre.clientWidth-24)/W, (cadre.clientHeight-24)/H);
+  const e=document.createElement('div'); e.style.cssText=`width:${W*s}px;height:${H*s}px;position:relative`;
+  boite.classList.add('echelle'); boite.style.transform=`scale(${s})`; e.appendChild(boite); cadre.appendChild(e);
+}
+const obs = new IntersectionObserver(es=>es.forEach(async e=>{ if(!e.isIntersecting) return; obs.unobserve(e.target); const f=e.target._rend; try{ await f(); }catch(err){ e.target.textContent='introuvable'; } }), {rootMargin:'300px'});
+
+function carte(lien, titre, sous, ecart, W, H, rend){
+  const c=document.createElement('a'); c.className='carte-ui'; c.href='#'+lien;
+  c.innerHTML=`<div class="vue mode-web"></div><div class="legende"><div><b>${esc(titre)}</b><small>${esc(sous)}</small></div>${badge(ecart)}</div>`;
+  const v=$('.vue',c); v._rend = async()=>ajuste(await rend(), v, W, H); obs.observe(v); return c;
+}
+
+/* ---------- vues ---------- */
+function accueil(m){
+  const moy = a=>Math.round(a.reduce((s,x)=>s+(x.ecart_figma_pct||0),0)/a.length*100)/100;
+  m.innerHTML = `<h2>Vue d’ensemble</h2><p class="intro">Chaque élément ci-dessous est le <b>vrai fichier</b> que les agents posent sur le web (<code>kit.piece</code>, <code>kit.illustration</code>, <code>kit.bloc</code>, sections de <code>page.py</code>), exporté de Figma puis reconverti. Sur chaque fiche, tu peux basculer entre <b>Web</b>, <b>Figma</b>, <b>côte à côte</b>, <b>superposé</b> et <b>différence</b> (ce qui n’est pas noir diffère), cliquer un texte pour le changer, cacher un calque, et copier la ligne de code à donner à l’agent. Le pourcentage = pixels différents du rendu Figma.</p>
+  <div class="chiffres">
+   <a href="#pieces"><b>${D.pieces.length}</b><span>pièces · écart moyen ${moy(D.pieces)} %</span></a>
+   <a href="#illustrations"><b>${D.illus.length}</b><span>illustrations finies · ${D.illus.reduce((s,x)=>s+x.blocs.length,0)} blocs · écart moyen ${moy(D.illus)} %</span></a>
+   <a href="#sections"><b>${D.sections.length}</b><span>sections · écart moyen ${moy(D.sections)} %</span></a>
+   <a href="#couleurs"><b>${D.vars.length}</b><span>couleurs</span></a>
+   <a href="#ombres"><b>${D.ombres.length}</b><span>ombres</span></a>
+   <a href="#icones"><b>${D.icones.length}</b><span>icônes Heroicons</span></a>
+  </div>
+  <h2 style="font-size:17px">Les écarts les plus hauts, à regarder en premier</h2><p class="intro">Souvent de petites pièces où le lissage des lettres pèse lourd ; ouvre-les en mode « différence » pour juger.</p><div class="grille" id="pire"></div>`;
+  const tous = [...D.pieces.map(p=>['piece',p]),...D.illus.map(p=>['illustration',p]),...D.sections.map(p=>['section',p])].sort((a,b)=>(b[1].ecart_figma_pct||0)-(a[1].ecart_figma_pct||0)).slice(0,8);
+  tous.forEach(([t,d])=>$('#pire').appendChild(t==='piece'?cartePiece(d):t==='illustration'?carteIllu(d):carteSection(d)));
+}
+function couleurs(m){
+  m.innerHTML=`<h2>Couleurs</h2><p class="intro">Les couleurs de la DA (<code>kit.css</code>, variables <code>--da-*</code>), relevées sur les styles Figma. Clic = copier la variable.</p><div class="nuancier">${D.vars.map(v=>`<div class="nuance" onclick="copie('var(--${v.nom})')"><div style="background:${v.val}"></div><p>${v.nom.replace('da-','')}<small>${v.val} · --${v.nom}</small></p></div>`).join('')}</div>`;
+}
+function ombres(m){
+  m.innerHTML=`<h2>Ombres</h2><p class="intro">Les styles d’effet Figma (<code>--ombre-*</code>), posés sur une carte blanche et sur le sable du site. Clic = copier.</p><div class="ombres">${D.ombres.map(v=>`<div class="ombre" onclick="copie('box-shadow:var(--${v.nom})')"><div class="ech" style="box-shadow:${v.val}"></div><p>${v.nom.replace('ombre-','')}<br><small style="color:#999">--${v.nom}</small></p></div>`).join('')}</div>`;
+}
+function textesVue(m){
+  const ex={'t-titre-ligne':'Assurance flotte','t-secondaire':'Préavis à envoyer avant le 30 juin','t-micro':'Dates vérifiées','t-chiffre-cle':'18 420 €','t-mono':'NOTIFICATION'};
+  m.innerHTML=`<h2>Textes</h2><p class="intro">Rôles de texte (Inter Tight Medium partout, SemiBold seulement pour l’info clé). Clic = copier la classe.</p>
+  <div class="illu" style="position:static">${D.roles.map(r=>`<div class="ligne-texte" onclick="copie('${r.nom}')"><span class="${r.nom}" style="position:static">${ex[r.nom]||'Texte'}</span><small>.${r.nom} · ${esc(r.css.replace(/font-family:[^;]+;/,'').replace(/;/g,' · '))}</small></div>`).join('')}</div>
+  <h2 style="margin-top:30px">Matières</h2><p class="intro">Pour fabriquer ce qui n’est pas dans la banque, comme les styles DA dans Figma. À n’utiliser qu’en dernier recours : partir d’abord d’une illustration finie ou d’un bloc.</p>
+  <div class="ombres">${D.matieres.map(r=>`<div class="ombre illu" style="position:static" onclick="copie('${r.nom}')"><div class="${r.nom}" style="width:${r.nom==='trait'?'150px':'170px'};height:${r.nom==='squelette'?'10px':r.nom==='trait'?'1px':r.nom==='pilule'?'40px':'70px'};position:static"></div><p>.${r.nom}</p></div>`).join('')}</div>`;
+}
+function cartePiece(p){ return carte('piece/'+p.slug, p.slug, p.nom+' · '+p.famille+' · '+p.figma, p.ecart_figma_pct, geomPiece(p).W, geomPiece(p).H, ()=>rendPiece(p)); }
+function carteIllu(d){ return carte('illustration/'+d.slug, d.slug, d.titre, d.ecart_figma_pct, d.largeur, d.hauteur, ()=>rendIllu(d)); }
+function carteSection(d){ return carte('section/'+d.code, d.titre, d.figma+' · '+d.largeur+'×'+d.hauteur, d.ecart_figma_pct, d.largeur, d.hauteur, ()=>rendSection(d)); }
+function pieces(m, fam){
+  const fams=[...new Set(D.pieces.map(p=>p.famille))].sort();
+  m.innerHTML=`<h2>Pièces</h2><p class="intro">Les ${D.pieces.length} composants de la banque Figma (page 6110:17). <code>il.piece(slug, x, y)</code>.</p><div class="puces">${['tout',...fams].map(f=>`<button class="${(fam||'tout')===f?'actif':''}" onclick="location.hash='pieces/${f}'">${f}</button>`).join('')}</div><div class="grille" id="g"></div>`;
+  D.pieces.filter(p=>!fam||fam==='tout'||p.famille===fam).forEach(p=>$('#g').appendChild(cartePiece(p)));
+}
+function illustrations(m){
+  m.innerHTML=`<h2>Illustrations finies</h2><p class="intro">Les illustrations du site de base (Section 1 et « How it works »). À cloner entières (<code>il.illustration</code>) ou par blocs (<code>il.bloc</code>) : c’est le point de départ de toute illustration web.</p><div class="grille large" id="g"></div>`;
+  D.illus.forEach(d=>$('#g').appendChild(carteIllu(d)));
+}
+function sections(m){
+  m.innerHTML=`<h2>Sections</h2><p class="intro">La banque de sections de la mise en page (R = site de base, L = layouts), dont les sections sombres. Utilisées par <code>page.py</code>.</p><div class="grille large" id="g"></div>`;
+  D.sections.forEach(d=>$('#g').appendChild(carteSection(d)));
+}
+function icones(m){
+  m.innerHTML=`<h2>Icônes</h2><p class="intro">Heroicons au trait (outline), les seules autorisées. Clic = copier <code>il.icone(…)</code>.</p><div class="icones">${D.icones.map(n=>`<div class="icone" onclick="copie(&quot;il.icone('${n}', x, y, 16, '#333333')&quot;)"><img loading="lazy" src="${ICONES}${n}.svg">${n}</div>`).join('')}</div>`;
+}
+function cherche(m,q){
+  q=q.toLowerCase(); const ok=(...a)=>a.some(x=>String(x||'').toLowerCase().includes(q));
+  m.innerHTML=`<h2>« ${esc(q)} »</h2><div class="grille" id="g"></div><div class="icones" id="ic" style="margin-top:20px"></div>`;
+  D.pieces.filter(p=>ok(p.slug,p.nom,p.famille,p.figma,...(p.textes||[]).map(t=>t.texte))).forEach(p=>$('#g').appendChild(cartePiece(p)));
+  D.illus.filter(d=>ok(d.slug,d.titre,d.figma,...d.textes,...d.blocs.map(b=>b.nom+' '+b.figma))).forEach(d=>$('#g').appendChild(carteIllu(d)));
+  D.sections.filter(d=>ok(d.code,d.titre,d.figma)).forEach(d=>$('#g').appendChild(carteSection(d)));
+  $('#ic').innerHTML = D.icones.filter(n=>n.includes(q)).map(n=>`<div class="icone" onclick="copie(&quot;il.icone('${n}', x, y, 16, '#333333')&quot;)"><img src="${ICONES}${n}.svg">${n}</div>`).join('');
+}
+
+/* ---------- fiches détaillées ---------- */
+async function fiche(m, {titre, sous, ecart, W, H, rend, panneau, code}){
+  m.innerHTML=`<a href="javascript:history.back()" style="font-size:12px;color:#999">← retour</a><h2 style="margin-top:8px">${esc(titre)} ${badge(ecart)}</h2><p class="intro">${sous}</p>
+  <div class="outils" id="modes">${['web:Web','figma:Figma','cote:Côte à côte','superpose:Superposé','difference:Différence','clignote:Clignoter'].map(x=>{const [k,l]=x.split(':');return `<button data-m="${k}">${l}</button>`}).join('')}
+   <label>opacité Figma <input type="range" id="op" min="0" max="1" step=".05" value=".5"></label>
+   <label>zoom <select id="zoom"><option value="fit">ajusté</option><option value="1">100 %</option><option value="2">200 %</option></select></label>
+   <label><input type="checkbox" id="fond"> fond sombre</label></div>
+  <div class="detail"><div class="scene" id="scene"></div><div class="panneau" id="pan">${panneau}<h3>Code pour l’agent</h3><pre id="code"></pre></div></div>`;
+  const scene=$('#scene'); let web, mode='web', zoom='fit', clig;
+  const etat={textes:{}, masquer:new Set()};
+  const majCode=()=>{ $('#code').innerHTML = esc(code(etat))+'<button onclick="copie(this.parentNode.firstChild.textContent)">copier</button>'; };
+  async function dessine(){
+    clearInterval(clig); scene.innerHTML=''; scene.className='scene';
+    const make = async(cls)=>{ const b = await rend(); b.classList.add(...cls); const cadre=document.createElement('div'); cadre.style.cssText='position:relative'; const s = zoom==='fit'? Math.min(1.6,(scene.clientWidth-60)/(mode==='cote'?2*W+30:W)) : +zoom; const e=document.createElement('div'); e.style.cssText=`width:${W*s}px;height:${H*s}px;position:relative;flex-shrink:0`; b.classList.add('echelle'); b.style.transform=`scale(${s})`; e.appendChild(b); return [e,b]; };
+    if(mode==='cote'){ scene.classList.add('cote'); const [e1,b1]=await make(['mode-web']); const [e2]=await make(['mode-figma']); scene.append(e1,e2); web=b1; }
+    else { const [e,b]=await make(['mode-'+(mode==='clignote'?'web':mode)]); scene.append(e); web=b; if(mode==='clignote'){ let f=false; clig=setInterval(()=>{f=!f; b.classList.toggle('mode-web',!f); b.classList.toggle('mode-figma',f);},700);} }
+    scene.style.background = $('#fond').checked ? '#1A1A1A' : '';
+    web.style.setProperty('--op', $('#op').value);
+    // textes modifiables, calques masqués
+    const w=$('.calque-web',web);
+    w.querySelectorAll('.t').forEach(t=>{ const id=t.dataset.figma; if(id in etat.textes) t.textContent=etat.textes[id], libere(t);
+      t.contentEditable='plaintext-only'; t.spellcheck=false; t.oninput=()=>{ etat.textes[id]=t.textContent; libere(t); majCode(); }; });
+    etat.masquer.forEach(id=>{ const n=w.querySelector(`[data-figma="${id}"]`); if(n) n.style.visibility='hidden'; });
+    $('#modes').querySelectorAll('button').forEach(x=>x.classList.toggle('actif',x.dataset.m===mode));
+  }
+  function libere(t){ for(let n=t; n && !n.classList?.contains('calque-web'); n=n.parentElement) if(n.getAttribute && /--hug:1/.test(n.getAttribute('style')||'')) n.style.width='max-content'; }
+  $('#modes').onclick=e=>{ const k=e.target.dataset?.m; if(k){ mode=k; dessine(); } };
+  $('#op').oninput=e=>web&&web.style.setProperty('--op',e.target.value);
+  $('#zoom').onchange=e=>{ zoom=e.target.value; dessine(); };
+  $('#fond').onchange=dessine;
+  m._etat=etat; m._redessine=dessine; m._web=()=>web;
+  majCode(); await dessine(); m._majCode=majCode;
+}
+function listeCalques(items, avecCase=true){
+  return `<div class="liste-calques">${items.map(c=>`<div data-cible="${c.figma}" onmouseenter="survol('${c.figma}',1)" onmouseleave="survol('${c.figma}',0)">${avecCase?`<label style="display:flex;gap:6px;align-items:center"><input type="checkbox" checked onchange="masque('${c.figma}',!this.checked)">`:'<span>'}${esc(c.nom)}${avecCase?'</label>':'</span>'}<small>${c.extra||c.figma}</small></div>`).join('')}</div>`;
+}
+function survol(id,on){ const w=$('#main')._web?.(); if(!w) return; const n=$('.calque-web',w).querySelector(`[data-figma="${id}"]`); if(n) n.classList.toggle('surligne',!!on); }
+function masque(id,cache){ const m=$('#main'); cache? m._etat.masquer.add(id) : m._etat.masquer.delete(id); const n=$('.calque-web',m._web()).querySelector(`[data-figma="${id}"]`); if(n) n.style.visibility=cache?'hidden':''; m._majCode(); }
+function pyDict(o){ const e=Object.entries(o); return e.length? '{'+e.map(([k,v])=>`'${k}': ${JSON.stringify(v)}`).join(', ')+'}' : ''; }
+
+function detailPiece(m, slug){
+  const p=D.pieces.find(x=>x.slug===slug); if(!p) return accueil(m); const g=geomPiece(p);
+  fiche(m,{titre:p.slug, sous:`${esc(p.nom)} · famille ${p.famille} · nœud Figma ${p.figma} · rendu ${p.rendu} · ${p.largeur}×${p.hauteur} px (${g.W}×${g.H} avec l’ombre)`, ecart:p.ecart_figma_pct, W:g.W, H:g.H, rend:()=>rendPiece(p),
+   panneau:`<h3>Fiche</h3><dl><dt>slug</dt><dd>${p.slug}</dd><dt>Figma</dt><dd>${p.figma}</dd><dt>taille</dt><dd>${p.largeur} × ${p.hauteur}</dd><dt>débord d’ombre</dt><dd>${g.gx} à gauche, ${g.gy} en haut</dd><dt>rendu</dt><dd>${p.rendu}</dd></dl>
+     <p class="astuce">Clique un texte dans le rendu pour le changer : les tags et pilules s’élargissent comme dans Figma.</p>
+     ${(p.calques||[]).length?`<h3>Calques (survol = repérer, case = masquer)</h3>${listeCalques(p.calques.map(c=>({...c,extra:c.type})))}`:''}`,
+   code:e=>{ const a=[`'${p.slug}'`,'x','y']; const t=pyDict(e.textes); if(t) a.push('textes='+t); if(e.masquer.size) a.push('masquer='+JSON.stringify([...e.masquer])); return `il.piece(${a.join(', ')})`; }});
+}
+function detailIllu(m, slug){
+  const d=D.illus.find(x=>x.slug===slug); if(!d) return accueil(m);
+  fiche(m,{titre:d.slug, sous:`${esc(d.titre)} · nœud Figma ${d.figma} · ${d.largeur}×${d.hauteur} px`, ecart:d.ecart_figma_pct, W:d.largeur, H:d.hauteur, rend:()=>rendIllu(d),
+   panneau:`<h3>Blocs à cloner (${d.blocs.length})</h3><p class="astuce" style="margin:0 0 8px">Survol = repérer dans le rendu · case = masquer · clic sur le nom = copier <code>il.bloc</code>.</p>
+     <div class="liste-calques">${d.blocs.map(b=>`<div onmouseenter="survol('${b.figma}',1)" onmouseleave="survol('${b.figma}',0)" style="padding-left:${(b.niveau-1)*10+7}px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" checked onchange="masque('${b.figma}',!this.checked)"><span onclick="event.preventDefault();copie(&quot;il.bloc('${d.slug}', '${b.figma}', x, y)&quot;)" style="cursor:copy" title="${esc((b.textes||[]).join(' · '))}">${esc(b.nom)}</span></label><small>${Math.round(b.largeur)}×${Math.round(b.hauteur)}</small></div>`).join('')}</div>
+     <p class="astuce">Clique un texte dans le rendu pour le changer ; le code garde l’id Figma du texte.</p>`,
+   code:e=>{ const a=[`'${d.slug}'`]; const t=pyDict(e.textes); if(t) a.push('textes='+t); if(e.masquer.size) a.push('masquer='+JSON.stringify([...e.masquer])); return `il.illustration(${a.join(', ')})`; }});
+}
+function detailSection(m, code){
+  const d=D.sections.find(x=>x.code===code); if(!d) return accueil(m);
+  fiche(m,{titre:d.titre, sous:`section ${d.code} · fiche ${d.fiche||''} · nœud Figma ${d.figma} · ${d.largeur}×${d.hauteur} px${(d.manques||[]).length?' · manques : '+d.manques.join(', '):''}`, ecart:d.ecart_figma_pct, W:d.largeur, H:d.hauteur, rend:()=>rendSection(d),
+   panneau:`<h3>Textes (${(d.textes||[]).length})</h3>${listeCalques((d.textes||[]).map(t=>({figma:t.figma,nom:t.texte.slice(0,60),extra:t.nom.slice(0,24)})),false)}<p class="astuce">Clique un texte dans le rendu pour le changer.</p>`,
+   code:e=>{ const t=pyDict(e.textes); return `p.section('${d.code}'${t?', textes='+t:''})`; }});
+}
+charge().catch(e=>{ $('#main').innerHTML=`<h2>Impossible de charger le kit</h2><p class="intro">Ouvre ce navigateur avec <code>python outils/navigateur.py</code> (il lui faut un petit serveur local). ${esc(e.message)}</p>`; });
+</script>
+</body>
+</html>

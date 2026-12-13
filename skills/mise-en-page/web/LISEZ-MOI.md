@@ -1,5 +1,7 @@
 # Pages web avec la banque de sections (08/12)
 
+> **12/12 : pour livrer un vrai site, utiliser `site/site_web.py` (`site/LISEZ-MOI.md`)** : flux normal, responsive, un seul appel principal, traits propres, FAQ, pied, animations. Ce dossier (`page.py`, copies exactes des fiches en absolu à 1440) ne sert plus qu'à comparer une section à sa fiche Figma.
+
 La phase B de `mise-en-page`, mais en HTML au lieu de Figma. Les fiches de la banque de sections (page Figma 6182:5, voir `../references/banque-sections.md`) sont exportées ici : chaque section est **la copie exacte** de sa fiche, convertie en HTML/CSS/SVG par le convertisseur du kit d'illustration (`../../illustrateur/web/outils/figma_vers_web.py`), puis comparée pixel par pixel au rendu Figma.
 
 ## Fichiers

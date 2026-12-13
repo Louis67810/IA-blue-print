@@ -289,3 +289,10 @@ Un tag n'a pas une taille fixe (18 px de haut partout). Il **s'agrandit avec la 
 
 ### R45. Reprendre la référence, mais pas tout
 Suivre la structure de la référence (E50) ne veut pas dire reprendre **chaque** élément. Pour chaque élément de l'image, se demander : **est-il utile à notre idée ?** et **comment le dire dans le style de la DA ?** Certains éléments, repris tels quels, ne vont pas avec le style : les remplacer par la pièce de la DA qui joue ce rôle, ou les enlever. Dans le tableau « De l'image à notre illustration », une colonne dit « on garde ? » avec la raison.
+
+### R46. Surligner l'info clé dans l'interface (11/12)
+Louis aime les **textes surlignés** de la fenêtre de notes (Section 1, `6019:267`) et veut qu'on s'en serve **beaucoup plus**, toujours **dans une interface** (notes, document, liste, message, tableau) et dans le même contexte que là-bas : une bande derrière quelques mots qui fait ressortir l'info qui prouve le bénéfice, sans ajouter d'objet.
+- Couleurs : **sable `#F1DCC6`** (par défaut) ou **indigo `#828CF7` à 28 %** (une deuxième info, d'un autre type). Bande de 16 px de haut pour un texte de 11,5 px, qui commence 3 px avant la première lettre.
+- Un ou deux surlignages par illustration, sur des **mots**, jamais une ligne entière à chaque ligne. C'est une des micro-couleurs de R29.
+- La même fenêtre donne aussi le **double contour** (feuille blanche à ombre de carte, posée sur un cadre fin `#D6D0C8`), l'**onglet actif** blanc bordé et le **bouton « + Notes »** sable : ce sont maintenant des pièces de la banque (`fenetre-de-notes`, `feuille-double-contour`, `onglet-actif`, `bouton-plus-notes`).
+- Web : `.surligne-sable`, `.surligne-indigo`, texte de liste `.t-liste` (`illustrateur/web/kit.css`).

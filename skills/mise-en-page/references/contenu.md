@@ -14,6 +14,7 @@ Puis pause : Louis valide avant la phase B.
 1. **Lire la demande** et remplir la fiche : produit, cible, problème du lecteur, action voulue (s'inscrire, demander une démo…), preuves réelles (chiffres, clients, témoignages). Ce qui manque : le noter, ne pas l'inventer comme vrai.
 2. **Plan de page** : raconter dans un ordre qui fait avancer le lecteur : promesse → problème → solution → comment ça marche → preuves → objections → offre → dernière poussée. Partir de l'ordre de `grammaire` (§5 ci-dessous), puis l'adapter.
 3. **Une section = une idée.** Écrire « Le lecteur retient : … ». Si une section a deux idées, la couper en deux.
+3 bis. **Le hero se décide d'après ce que la page sert à faire** (règle de Louis du 13/12) : lire `heros.md`, choisir la famille (vidéo dans le navigateur, le fondamental montré tel quel, mi-illustration mi-démo, illustration pure, hero spécial), écrire ce qu'on montre, les vrais textes de ce qui marche, l'arrière-plan unique et la référence `hero-…`. Jamais un visuel au hasard.
 4. **Trouver la forme de l'idée** (§3), puis **choisir le layout** dans `layouts.md` : lire 2 ou 3 fiches possibles, comparer leurs pour / contre, prendre le meilleur pour cette idée et pour le rythme de la page (§4). Écrire en une phrase pourquoi.
 5. **Écrire les textes** dans les slots du layout, aux longueurs du §5. Français, phrases courtes, concrètes, pas de jargon.
 6. **Marquer les emplacements d'illustration** : pour chacun, le bénéfice et « Le lecteur se projette : … » (première ligne du futur brief, voir `brief-illustration` R1).
@@ -57,6 +58,7 @@ Puis pause : Louis valide avant la phase B.
 | Citation | 2 à 4 lignes | un résultat concret |
 
 ## 6. Grille de relecture du contenu
+- [ ] Le hero a une famille justifiée par la page (`heros.md`), un seul arrière-plan, et sa référence ; l'illustration éventuelle est confiée à l'illustrateur avec le chemin de l'image.
 - [ ] Chaque section a une seule idée, écrite.
 - [ ] Le layout de chaque section est justifié par son idée, pas par habitude.
 - [ ] Le plan suit une progression (promesse → preuve → action).

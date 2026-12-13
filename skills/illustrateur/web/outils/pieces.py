@@ -36,11 +36,15 @@ EXTRAS = {
  '6245:461': ('pilule-blanche', 'Pilule blanche à pastille', 'etat'),
  '6244:309': ('coin-corne-haut', 'Coin corné (haut droite)', 'document'),
  '4001:1503': ('coin-corne-bas', 'Coin corné réaliste (bas droite)', 'document'),
- '6244:113': ('document-pli-plat', 'Document à pli plat', 'document'),
  '6251:386': ('iphone-mail', 'iPhone réaliste · e-mail', 'appareil'),
  '4001:2256': ('iphone-conversation', 'iPhone réaliste · conversation', 'appareil'),
  '4001:2402': ('iphone-assistant', 'iPhone réaliste · assistant', 'appareil'),
  '6077:11': ('jointure-page', 'Jointure de grille (page)', 'page'),
+ '6334:485': ('document-coin-corne', 'Document · coin corné réaliste (devis)', 'document'),
+ '6019:267': ('fenetre-de-notes', 'Fenêtre de notes · double contour, onglets, points surlignés', 'contenant'),
+ '6020:941': ('feuille-double-contour', 'Feuille blanche à double contour (vide)', 'contenant'),
+ '6019:276': ('bouton-plus-notes', 'Bouton « + Notes » (sable)', 'bouton'),
+ '6019:280': ('onglet-actif', 'Onglet actif (blanc bordé)', 'controle'),
 }
 
 def slugify(s):

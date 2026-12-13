@@ -1,5 +1,5 @@
 """Banque d'illustrations web : les illustrations finies de Figma (Section 1, etc.), converties fidèlement,
-à cloner entières ou par blocs (une carte, une rangée, un panneau) avec kit.Illu.illustration / kit.Illu.bloc.
+à regarder (comment le designer assemble) et, au besoin, à reprendre par bloc (une rangée, un panneau) avec kit.Illu.bloc ; jamais à cloner entières.
     python construit_illustrations.py <dossier de travail> <noms.json>
 Le dossier contient .figwright/snapshots/<id>.json (design_diff), sous/ (exports SVG + PNG x2 des sous-arbres
 sans texte, voir figma_vers_web.py liste) et scores.json (écarts mesurés par figma_vers_web.construit).

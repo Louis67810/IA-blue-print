@@ -1,0 +1,241 @@
+[
+ {
+  "id": "hero-6359-24",
+  "cat": "heros",
+  "group": "Vidéo dans le navigateur",
+  "title": "Limova · agents IA",
+  "idea": "Vidéo d’usage dans la fenêtre de navigateur, sous une barre de prompt qu’on peut utiliser.",
+  "themes": [
+   "Vidéo + navigateur"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:24), sélection de Louis du 13/12",
+  "w": 823,
+  "h": 768,
+  "style": [
+   "Sombre"
+  ],
+  "th": "h/hero-6359-24-th.jpg",
+  "img": "h/hero-6359-24.jpg"
+ },
+ {
+  "id": "hero-6359-19",
+  "cat": "heros",
+  "group": "Mi-illustration, mi-démo",
+  "title": "Aurentia · prompt sur fond illustré",
+  "idea": "Barre de prompt qui marche (onglets Créer / Gérer / Scaler) posée sur une illustration chaude ; une carte d’agent dépasse en bas.",
+  "themes": [
+   "Prompt utilisable",
+   "illustration derrière"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:19), sélection de Louis du 13/12",
+  "w": 802,
+  "h": 618,
+  "style": [
+   "Clair"
+  ],
+  "th": "h/hero-6359-19-th.jpg",
+  "img": "h/hero-6359-19.jpg"
+ },
+ {
+  "id": "hero-6360-4826",
+  "cat": "heros",
+  "group": "Mi-illustration, mi-démo",
+  "title": "Nodal · carte du monde + recherche",
+  "idea": "Carte du monde en pixels + barre de recherche blanche par-dessus. Ici l’illustration EST l’arrière-plan : pas de tuiles / lumières en même temps (un seul arrière-plan).",
+  "themes": [
+   "Carte du monde",
+   "barre de recherche"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6360:4826), sélection de Louis du 13/12",
+  "w": 1440,
+  "h": 1679,
+  "style": [
+   "Clair"
+  ],
+  "th": "h/hero-6360-4826-th.jpg",
+  "img": "h/hero-6360-4826.jpg"
+ },
+ {
+  "id": "hero-6359-72",
+  "cat": "heros",
+  "group": "Produit montré tel quel",
+  "title": "Seamless · test direct du produit",
+  "idea": "Note de Louis : « directement test de produit ». La barre de recherche est le produit ; le décor (barres de lumière) reste un fond.",
+  "themes": [
+   "Recherche = produit"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:72), sélection de Louis du 13/12",
+  "w": 1571,
+  "h": 1092,
+  "style": [
+   "Sombre"
+  ],
+  "th": "h/hero-6359-72-th.jpg",
+  "img": "h/hero-6359-72.jpg"
+ },
+ {
+  "id": "hero-6359-70",
+  "cat": "heros",
+  "group": "Produit montré tel quel",
+  "title": "Seamless · inscription + cartes qui défilent",
+  "idea": "L’action fondamentale (s’inscrire) est le hero : formulaire, puis une rangée de fiches qui défile et se « décode ».",
+  "themes": [
+   "Formulaire",
+   "ticker"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:70), sélection de Louis du 13/12",
+  "w": 1563,
+  "h": 1092,
+  "style": [
+   "Sombre"
+  ],
+  "th": "h/hero-6359-70-th.jpg",
+  "img": "h/hero-6359-70.jpg"
+ },
+ {
+  "id": "hero-6359-27",
+  "cat": "heros",
+  "group": "Produit montré tel quel",
+  "title": "Copernic · onglets + fonctionnalité",
+  "idea": "Note de Louis : pas d’image en arrière-plan comme ici ; ce qui compte est le système d’onglets (toggle) + la carte qui montre la fonctionnalité.",
+  "themes": [
+   "Onglets",
+   "carte produit"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:27), sélection de Louis du 13/12",
+  "w": 957,
+  "h": 953,
+  "style": [
+   "Clair"
+  ],
+  "th": "h/hero-6359-27-th.jpg",
+  "img": "h/hero-6359-27.jpg"
+ },
+ {
+  "id": "hero-6359-39",
+  "cat": "heros",
+  "group": "Produit montré tel quel",
+  "title": "Invideo · interface + curseurs",
+  "idea": "Note de Louis : les curseurs nommés sur l’interface ont du sens si le produit parle d’agents autonomes ou de collaboration entre plusieurs personnes.",
+  "themes": [
+   "Interface",
+   "curseurs nommés"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:39), sélection de Louis du 13/12",
+  "w": 932,
+  "h": 1013,
+  "style": [
+   "Sombre"
+  ],
+  "th": "h/hero-6359-39-th.jpg",
+  "img": "h/hero-6359-39.jpg"
+ },
+ {
+  "id": "hero-6359-21",
+  "cat": "heros",
+  "group": "Produit montré tel quel",
+  "title": "Actions IA · tableau + agent",
+  "idea": "Tableau des actions préparées + bulle de l’agent qui demande le feu vert : le produit en train de travailler.",
+  "themes": [
+   "Tableau",
+   "bulle d’agent"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:21), sélection de Louis du 13/12",
+  "w": 966,
+  "h": 618,
+  "style": [
+   "Sombre"
+  ],
+  "th": "h/hero-6359-21-th.jpg",
+  "img": "h/hero-6359-21.jpg"
+ },
+ {
+  "id": "hero-6359-17",
+  "cat": "heros",
+  "group": "Illustration pure",
+  "title": "Dishop · téléphone + cartes annotées",
+  "idea": "Le produit en morceaux : téléphone au centre, deux cartes de chaque côté, étiquettes manuscrites.",
+  "themes": [
+   "Téléphone",
+   "cartes",
+   "annotations"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:17), sélection de Louis du 13/12",
+  "w": 621,
+  "h": 618,
+  "style": [
+   "Sombre"
+  ],
+  "th": "h/hero-6359-17-th.jpg",
+  "img": "h/hero-6359-17.jpg"
+ },
+ {
+  "id": "hero-6359-53",
+  "cat": "heros",
+  "group": "Illustration pure",
+  "title": "SMSVirtual · téléphone + ticker derrière",
+  "idea": "Note de Louis : illustration avec le défilement (ticker) derrière le téléphone.",
+  "themes": [
+   "Téléphone",
+   "ticker"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:53), sélection de Louis du 13/12",
+  "w": 1518,
+  "h": 1125,
+  "style": [
+   "Clair"
+  ],
+  "th": "h/hero-6359-53-th.jpg",
+  "img": "h/hero-6359-53.jpg"
+ },
+ {
+  "id": "hero-6359-50",
+  "cat": "heros",
+  "group": "Illustration pure",
+  "title": "Brandwise · agent au centre",
+  "idea": "Le logo-agent au centre, les tâches arrivent et repartent traitées le long de traits.",
+  "themes": [
+   "Hub",
+   "cartes reliées"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:50), sélection de Louis du 13/12",
+  "w": 1259,
+  "h": 1037,
+  "style": [
+   "Clair"
+  ],
+  "th": "h/hero-6359-50-th.jpg",
+  "img": "h/hero-6359-50.jpg"
+ },
+ {
+  "id": "hero-6359-47",
+  "cat": "heros",
+  "group": "Illustration pure",
+  "title": "Monochrome · cartes reliées",
+  "idea": "Les canaux (cartes) reliés par des traits fins, points de preuve en ligne au-dessus.",
+  "themes": [
+   "Cartes reliées",
+   "coches"
+  ],
+  "page": "",
+  "source": "Figma « Règles de design » (nœud 6359:47), sélection de Louis du 13/12",
+  "w": 1295,
+  "h": 1075,
+  "style": [
+   "Sombre"
+  ],
+  "th": "h/hero-6359-47-th.jpg",
+  "img": "h/hero-6359-47.jpg"
+ }
+]

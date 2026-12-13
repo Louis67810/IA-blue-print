@@ -14,6 +14,7 @@
    "hauteur_totale": 453
   },
   "ecart_figma_pct": 0.02,
+  "ecart_fin_pct": 0.05,
   "textes": [
    {
     "figma": "6110:733",
@@ -62,7 +63,9 @@
     "nom": "Contenu",
     "type": "FRAME"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 0.91
  },
  {
   "slug": "iphone-assistant",
@@ -70,7 +73,7 @@
   "famille": "appareil",
   "figma": "4001:2402",
   "largeur": 242.9,
-  "hauteur": 500.34,
+  "hauteur": 308,
   "rendu": "html",
   "debord": {
    "gauche": 0,
@@ -78,7 +81,8 @@
    "largeur_totale": 244,
    "hauteur_totale": 308
   },
-  "ecart_figma_pct": 3.31,
+  "ecart_figma_pct": 3.3,
+  "ecart_fin_pct": 8.34,
   "textes": [
    {
     "figma": "4001:2427",
@@ -327,7 +331,9 @@
     "nom": "Rc",
     "type": "RECTANGLE"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 7.8
  },
  {
   "slug": "iphone-conversation",
@@ -335,7 +341,7 @@
   "famille": "appareil",
   "figma": "4001:2256",
   "largeur": 242.9,
-  "hauteur": 500.34,
+  "hauteur": 311.0,
   "rendu": "html",
   "debord": {
    "gauche": 0.2,
@@ -343,7 +349,8 @@
    "largeur_totale": 244,
    "hauteur_totale": 311
   },
-  "ecart_figma_pct": 3.5,
+  "ecart_figma_pct": 3.6,
+  "ecart_fin_pct": 8.02,
   "textes": [
    {
     "figma": "4001:2270",
@@ -527,7 +534,9 @@
     "nom": "Rc",
     "type": "RECTANGLE"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 6.66
  },
  {
   "slug": "iphone-mail",
@@ -535,7 +544,7 @@
   "famille": "appareil",
   "figma": "6251:386",
   "largeur": 242.9,
-  "hauteur": 500.34,
+  "hauteur": 433,
   "rendu": "html",
   "debord": {
    "gauche": -0.0,
@@ -543,7 +552,8 @@
    "largeur_totale": 244,
    "hauteur_totale": 433
   },
-  "ecart_figma_pct": 3.69,
+  "ecart_figma_pct": 3.7,
+  "ecart_fin_pct": 7.34,
   "textes": [
    {
     "figma": "6251:411",
@@ -747,7 +757,9 @@
     "nom": "Rc",
     "type": "RECTANGLE"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 5.3
  },
  {
   "slug": "telephone",
@@ -763,7 +775,8 @@
    "largeur_totale": 569,
    "hauteur_totale": 442
   },
-  "ecart_figma_pct": 0.08,
+  "ecart_figma_pct": 0.11,
+  "ecart_fin_pct": 0.27,
   "textes": [
    {
     "figma": "6110:497",
@@ -827,7 +840,9 @@
     "nom": "Rectangle 3",
     "type": "RECTANGLE"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 0.26
  },
  {
   "slug": "bouton-noir",
@@ -844,6 +859,7 @@
    "hauteur_totale": 47
   },
   "ecart_figma_pct": 7.27,
+  "ecart_fin_pct": 12.05,
   "textes": [
    {
     "figma": "6245:424",
@@ -874,6 +890,7 @@
    "hauteur_totale": 51
   },
   "ecart_figma_pct": 7.85,
+  "ecart_fin_pct": 11.9,
   "textes": [
    {
     "figma": "6245:426",
@@ -905,6 +922,49 @@
   ]
  },
  {
+  "slug": "bouton-plus-notes",
+  "nom": "Bouton « + Notes » (sable)",
+  "famille": "bouton",
+  "figma": "6019:276",
+  "largeur": 66.5,
+  "hauteur": 26,
+  "rendu": "html",
+  "debord": {
+   "gauche": 0,
+   "haut": 0,
+   "largeur_totale": 67,
+   "hauteur_totale": 26
+  },
+  "ecart_figma_pct": 8.72,
+  "ecart_fin_pct": 11.86,
+  "textes": [
+   {
+    "figma": "6019:279",
+    "nom": "Notes bouton",
+    "texte": "Notes"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6019:277",
+    "nom": "Bouton notes fond",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:278",
+    "nom": "Plus",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:279",
+    "nom": "Notes bouton",
+    "type": "TEXT"
+   }
+  ],
+  "fond": false,
+  "ecart_fond_pct": 1.78
+ },
+ {
   "slug": "bouton-sable",
   "nom": "Bouton sable",
   "famille": "bouton",
@@ -919,6 +979,7 @@
    "hauteur_totale": 47
   },
   "ecart_figma_pct": 6.1,
+  "ecart_fin_pct": 8.04,
   "textes": [
    {
     "figma": "6245:422",
@@ -949,6 +1010,7 @@
    "hauteur_totale": 398
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.02,
   "textes": [],
   "calques": []
  },
@@ -957,8 +1019,8 @@
   "nom": "Carte du monde en points",
   "famille": "carte-et-graphique",
   "figma": "6175:432",
-  "largeur": 918.08,
-  "hauteur": 302.0,
+  "largeur": 914.2,
+  "hauteur": 254.0,
   "rendu": "svg",
   "debord": {
    "gauche": 4.8,
@@ -967,6 +1029,7 @@
    "hauteur_totale": 302
   },
   "ecart_figma_pct": 0.05,
+  "ecart_fin_pct": 0.08,
   "textes": [],
   "calques": []
  },
@@ -984,7 +1047,8 @@
    "largeur_totale": 580,
    "hauteur_totale": 234
   },
-  "ecart_figma_pct": 0.48,
+  "ecart_figma_pct": 0.39,
+  "ecart_fin_pct": 9.74,
   "textes": [
    {
     "figma": "6151:770",
@@ -1108,7 +1172,9 @@
     "nom": "Polygon 1",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 11.92
  },
  {
   "slug": "reperes-d-alerte",
@@ -1117,14 +1183,15 @@
   "figma": "6175:435",
   "largeur": 133,
   "hauteur": 26,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 1,
    "haut": 0,
    "largeur_totale": 137,
    "hauteur_totale": 27
   },
-  "ecart_figma_pct": 0.73,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -1143,6 +1210,7 @@
    "hauteur_totale": 55
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 1.33,
   "textes": [],
   "calques": []
  },
@@ -1161,8 +1229,359 @@
    "hauteur_totale": 404
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.01,
   "textes": [],
   "calques": []
+ },
+ {
+  "slug": "fenetre-de-notes",
+  "nom": "Fenêtre de notes · double contour, onglets, points surlignés",
+  "famille": "contenant",
+  "figma": "6019:267",
+  "largeur": 341,
+  "hauteur": 348,
+  "rendu": "html",
+  "debord": {
+   "gauche": 50.5,
+   "haut": 7.5,
+   "largeur_totale": 442,
+   "hauteur_totale": 497
+  },
+  "ecart_figma_pct": 2.11,
+  "ecart_fin_pct": 3.74,
+  "textes": [
+   {
+    "figma": "6019:275",
+    "nom": "Notes",
+    "texte": "Notes"
+   },
+   {
+    "figma": "6019:279",
+    "nom": "Notes bouton",
+    "texte": "Notes"
+   },
+   {
+    "figma": "6019:282",
+    "nom": "Résumé",
+    "texte": "Résumé"
+   },
+   {
+    "figma": "6019:283",
+    "nom": "Transcription",
+    "texte": "Transcription"
+   },
+   {
+    "figma": "6019:284",
+    "nom": "Point hebdo",
+    "texte": "Point hebdo"
+   },
+   {
+    "figma": "6019:285",
+    "nom": "Date",
+    "texte": "27 janv. 2026 · 11 h 20"
+   },
+   {
+    "figma": "6019:291",
+    "nom": "Les participants ont du mal à suivre les actions",
+    "texte": "Les participants ont du mal à suivre les actions"
+   },
+   {
+    "figma": "6019:292",
+    "nom": "après les réunions, entre plusieurs outils.",
+    "texte": "après les réunions, entre plusieurs outils."
+   },
+   {
+    "figma": "6019:296",
+    "nom": "La prise de notes à la main distrait et fait rater des",
+    "texte": "La prise de notes à la main distrait et fait rater des"
+   },
+   {
+    "figma": "6019:297",
+    "nom": "points clés.",
+    "texte": "points clés."
+   },
+   {
+    "figma": "6019:303",
+    "nom": "Les équipes préfèrent des résumés qui séparent",
+    "texte": "Les équipes préfèrent des résumés qui séparent"
+   },
+   {
+    "figma": "6019:304",
+    "nom": "décisions, risques et prochaines étapes.",
+    "texte": "décisions, risques et prochaines étapes."
+   },
+   {
+    "figma": "6019:308",
+    "nom": "Chaque action doit être attribuée dès la fin de la",
+    "texte": "Chaque action doit être attribuée dès la fin de la"
+   },
+   {
+    "figma": "6019:309",
+    "nom": "réunion.",
+    "texte": "réunion."
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6020:941",
+    "nom": "Feuille arrondie",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6020:942",
+    "nom": "Cadre double feuille",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6020:943",
+    "nom": "Carte feuille",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:268",
+    "nom": "Feuille",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:269",
+    "nom": "Coin plié",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:270",
+    "nom": "Séparateur en-tête",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:271",
+    "nom": "Gouttière",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:272",
+    "nom": "Icône notes",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:273",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:274",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:275",
+    "nom": "Notes",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:276",
+    "nom": "Bouton notes",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:277",
+    "nom": "Bouton notes fond",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:278",
+    "nom": "Plus",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:279",
+    "nom": "Notes bouton",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:280",
+    "nom": "Onglet actif",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:281",
+    "nom": "Onglet actif fond",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:282",
+    "nom": "Résumé",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:283",
+    "nom": "Transcription",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:284",
+    "nom": "Point hebdo",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:285",
+    "nom": "Date",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:286",
+    "nom": "Point 1",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:287",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:288",
+    "nom": "Surlignage sable",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:289",
+    "nom": "Surlignage sable 2",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:290",
+    "nom": "Texte point 1",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:291",
+    "nom": "Les participants ont du mal à suivre les actions",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:292",
+    "nom": "après les réunions, entre plusieurs outils.",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:293",
+    "nom": "Point 2",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:294",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:295",
+    "nom": "Texte point 2",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:296",
+    "nom": "La prise de notes à la main distrait et fait rater des",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:297",
+    "nom": "points clés.",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:298",
+    "nom": "Point 3",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:299",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:300",
+    "nom": "Surlignage indigo",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:301",
+    "nom": "Surlignage indigo 2",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:302",
+    "nom": "Texte point 3",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:303",
+    "nom": "Les équipes préfèrent des résumés qui séparent",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:304",
+    "nom": "décisions, risques et prochaines étapes.",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:305",
+    "nom": "Point 4",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:306",
+    "nom": "Vector",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:307",
+    "nom": "Texte point 4",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6019:308",
+    "nom": "Chaque action doit être attribuée dès la fin de la",
+    "type": "TEXT"
+   },
+   {
+    "figma": "6019:309",
+    "nom": "réunion.",
+    "type": "TEXT"
+   }
+  ],
+  "fond": false,
+  "ecart_fond_pct": 0.63
+ },
+ {
+  "slug": "feuille-double-contour",
+  "nom": "Feuille blanche à double contour (vide)",
+  "famille": "contenant",
+  "figma": "6020:941",
+  "largeur": 341,
+  "hauteur": 348,
+  "rendu": "html",
+  "debord": {
+   "gauche": 50.5,
+   "haut": 7.5,
+   "largeur_totale": 442,
+   "hauteur_totale": 497
+  },
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
+  "textes": [],
+  "calques": [
+   {
+    "figma": "",
+    "nom": "Contour",
+    "type": "FRAME"
+   },
+   {
+    "figma": "",
+    "nom": "Feuille",
+    "type": "FRAME"
+   }
+  ],
+  "manuel": true,
+  "redimensionnable": true
  },
  {
   "slug": "fond-d-appli-floute",
@@ -1179,6 +1598,7 @@
    "hauteur_totale": 597
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.03,
   "textes": [
    {
     "figma": "6110:269",
@@ -1414,6 +1834,7 @@
    "hauteur_totale": 460
   },
   "ecart_figma_pct": 0.7,
+  "ecart_fin_pct": 1.63,
   "textes": [
    {
     "figma": "6286:2287",
@@ -1542,7 +1963,9 @@
     "nom": "Vector",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 0.01
  },
  {
   "slug": "rangee-active-creux-sable",
@@ -1558,7 +1981,8 @@
    "largeur_totale": 219,
    "hauteur_totale": 48
   },
-  "ecart_figma_pct": 3.76,
+  "ecart_figma_pct": 3.65,
+  "ecart_fin_pct": 10.27,
   "textes": [
    {
     "figma": "6110:215",
@@ -1592,7 +2016,9 @@
     "nom": "Frame 2147260748",
     "type": "FRAME"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 13.01
  },
  {
   "slug": "rangee-bordee",
@@ -1608,7 +2034,8 @@
    "largeur_totale": 178,
    "hauteur_totale": 33
   },
-  "ecart_figma_pct": 1.06,
+  "ecart_figma_pct": 1.81,
+  "ecart_fin_pct": 6.41,
   "textes": [
    {
     "figma": "6110:225",
@@ -1667,7 +2094,9 @@
     "nom": "Description",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 7.55
  },
  {
   "slug": "rangee-carte-blanche",
@@ -1676,7 +2105,7 @@
   "figma": "6110:757",
   "largeur": 258,
   "hauteur": 58,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 13.0,
    "haut": 1.1,
@@ -1684,6 +2113,7 @@
    "hauteur_totale": 98
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -1702,6 +2132,7 @@
    "hauteur_totale": 52
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 4.41,
   "textes": [],
   "calques": []
  },
@@ -1719,7 +2150,8 @@
    "largeur_totale": 543,
    "hauteur_totale": 47
   },
-  "ecart_figma_pct": 3.42,
+  "ecart_figma_pct": 2.98,
+  "ecart_fin_pct": 5.78,
   "textes": [
    {
     "figma": "6151:4122",
@@ -1898,7 +2330,9 @@
     "nom": "Polygon 1",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 3.39
  },
  {
   "slug": "cadran-chronometre",
@@ -1914,7 +2348,8 @@
    "largeur_totale": 253,
    "hauteur_totale": 158
   },
-  "ecart_figma_pct": 3.55,
+  "ecart_figma_pct": 3.01,
+  "ecart_fin_pct": 3.46,
   "textes": [
    {
     "figma": "6172:332",
@@ -1983,7 +2418,9 @@
     "nom": "Description",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 2.98
  },
  {
   "slug": "infobulle-claire-d-alerte",
@@ -1999,7 +2436,8 @@
    "largeur_totale": 80,
    "hauteur_totale": 46
   },
-  "ecart_figma_pct": 3.36,
+  "ecart_figma_pct": 3.02,
+  "ecart_fin_pct": 6.49,
   "textes": [
    {
     "figma": "6150:647",
@@ -2042,7 +2480,7 @@
   "figma": "6175:415",
   "largeur": 44,
   "hauteur": 22,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 0,
    "haut": 0,
@@ -2050,6 +2488,7 @@
    "hauteur_totale": 32
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2060,14 +2499,15 @@
   "figma": "6175:416",
   "largeur": 44,
   "hauteur": 22,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 2,
    "haut": 0,
    "largeur_totale": 46,
    "hauteur_totale": 32
   },
-  "ecart_figma_pct": 0.31,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2086,6 +2526,7 @@
    "hauteur_totale": 183
   },
   "ecart_figma_pct": 3.12,
+  "ecart_fin_pct": 4.77,
   "textes": [
    {
     "figma": "6151:4063",
@@ -2214,7 +2655,47 @@
     "nom": "Rectangle 34625391",
     "type": "RECTANGLE"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 1.0
+ },
+ {
+  "slug": "onglet-actif",
+  "nom": "Onglet actif (blanc bordé)",
+  "famille": "controle",
+  "figma": "6019:280",
+  "largeur": 62.6,
+  "hauteur": 26,
+  "rendu": "html",
+  "debord": {
+   "gauche": 13.4,
+   "haut": 0.5,
+   "largeur_totale": 90,
+   "hauteur_totale": 53
+  },
+  "ecart_figma_pct": 1.21,
+  "ecart_fin_pct": 3.38,
+  "textes": [
+   {
+    "figma": "6019:282",
+    "nom": "Résumé",
+    "texte": "Résumé"
+   }
+  ],
+  "calques": [
+   {
+    "figma": "6019:281",
+    "nom": "Onglet actif fond",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6019:282",
+    "nom": "Résumé",
+    "type": "TEXT"
+   }
+  ],
+  "fond": false,
+  "ecart_fond_pct": 1.26
  },
  {
   "slug": "pilule-de-passage-de-relais",
@@ -2230,7 +2711,8 @@
    "largeur_totale": 250,
    "hauteur_totale": 99
   },
-  "ecart_figma_pct": 0.52,
+  "ecart_figma_pct": 0.68,
+  "ecart_fin_pct": 2.47,
   "textes": [
    {
     "figma": "6172:165",
@@ -2259,7 +2741,9 @@
     "nom": "Botwise smart Handoff",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 1.4
  },
  {
   "slug": "pilule-de-statut-sans-marque",
@@ -2276,6 +2760,7 @@
    "hauteur_totale": 182
   },
   "ecart_figma_pct": 1.21,
+  "ecart_fin_pct": 1.62,
   "textes": [
    {
     "figma": "6172:319",
@@ -2334,7 +2819,9 @@
     "nom": "Vector",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 0.82
  },
  {
   "slug": "plateau-en-perspective",
@@ -2351,6 +2838,7 @@
    "hauteur_totale": 145
   },
   "ecart_figma_pct": 0.35,
+  "ecart_fin_pct": 0.49,
   "textes": [],
   "calques": []
  },
@@ -2368,7 +2856,8 @@
    "largeur_totale": 100,
    "hauteur_totale": 70
   },
-  "ecart_figma_pct": 1.67,
+  "ecart_figma_pct": 2.03,
+  "ecart_fin_pct": 4.87,
   "textes": [
    {
     "figma": "6110:678",
@@ -2392,7 +2881,10 @@
     "nom": "Hugo",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 7.37,
+  "manuel": true
  },
  {
   "slug": "fleche-seule",
@@ -2409,6 +2901,7 @@
    "hauteur_totale": 161
   },
   "ecart_figma_pct": 0.09,
+  "ecart_fin_pct": 0.29,
   "textes": [],
   "calques": []
  },
@@ -2427,8 +2920,10 @@
    "hauteur_totale": 130
   },
   "ecart_figma_pct": 0.28,
+  "ecart_fin_pct": 57.82,
   "textes": [],
-  "calques": []
+  "calques": [],
+  "etirable": false
  },
  {
   "slug": "coin-corne-haut",
@@ -2445,103 +2940,154 @@
    "hauteur_totale": 192
   },
   "ecart_figma_pct": 0.26,
+  "ecart_fin_pct": 56.45,
   "textes": [],
-  "calques": []
+  "calques": [],
+  "etirable": false
  },
  {
-  "slug": "document-pli-plat",
-  "nom": "Document à pli plat",
+  "slug": "document-coin-corne",
+  "nom": "Document · coin corné réaliste (devis)",
   "famille": "document",
-  "figma": "6244:113",
-  "largeur": 180,
+  "figma": "6334:485",
+  "largeur": 180.73,
   "hauteur": 238,
   "rendu": "html",
   "debord": {
    "gauche": 65,
    "haut": 12,
    "largeur_totale": 310,
-   "hauteur_totale": 292
+   "hauteur_totale": 478
   },
-  "ecart_figma_pct": 1.01,
+  "ecart_figma_pct": 2.01,
+  "ecart_fin_pct": 41.41,
   "textes": [
    {
-    "figma": "6244:123",
+    "figma": "6334:475",
     "nom": "2 480,00 €",
     "texte": "2 480,00 €"
    },
    {
-    "figma": "6244:124",
+    "figma": "6334:476",
     "nom": "Titre devis",
     "texte": "Devis"
    },
    {
-    "figma": "6244:125",
+    "figma": "6334:477",
     "nom": "Cuisine Bernard",
     "texte": "Cuisine Bernard"
    }
   ],
   "calques": [
    {
-    "figma": "6244:114",
+    "figma": "6334:465",
+    "nom": "Document · Devis",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6337:492",
+    "nom": "Papier devis · coupé sous le coin",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6334:466",
     "nom": "Papier devis",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:115",
+    "figma": "6334:467",
     "nom": "Coin devis",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:116",
+    "figma": "6334:468",
     "nom": "Devis ligne 1",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:117",
+    "figma": "6334:469",
     "nom": "Devis montant 1",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:118",
+    "figma": "6334:470",
     "nom": "Devis ligne 2",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:119",
+    "figma": "6334:471",
     "nom": "Devis montant 2",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:120",
+    "figma": "6334:472",
     "nom": "Devis ligne 3",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:121",
+    "figma": "6334:473",
     "nom": "Devis montant 3",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:122",
+    "figma": "6334:474",
     "nom": "Filet devis",
     "type": "VECTOR"
    },
    {
-    "figma": "6244:123",
+    "figma": "6334:475",
     "nom": "2 480,00 €",
     "type": "TEXT"
    },
    {
-    "figma": "6244:124",
+    "figma": "6334:476",
     "nom": "Titre devis",
     "type": "TEXT"
    },
    {
-    "figma": "6244:125",
+    "figma": "6334:477",
     "nom": "Cuisine Bernard",
     "type": "TEXT"
+   },
+   {
+    "figma": "6334:478",
+    "nom": "Coin corné réaliste",
+    "type": "FRAME"
+   },
+   {
+    "figma": "6334:479",
+    "nom": "Rectangle 34624508",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6334:480",
+    "nom": "Mask Group",
+    "type": "GROUP"
+   },
+   {
+    "figma": "6334:481",
+    "nom": "Rectangle 70",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6334:482",
+    "nom": "Vector 91",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6334:483",
+    "nom": "Vector 90",
+    "type": "VECTOR"
+   },
+   {
+    "figma": "6334:484",
+    "nom": "Rectangle",
+    "type": "RECTANGLE"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 48.38,
+  "etirable": false
  },
  {
   "slug": "pilule-blanche",
@@ -2557,7 +3103,8 @@
    "largeur_totale": 199,
    "hauteur_totale": 99
   },
-  "ecart_figma_pct": 1.86,
+  "ecart_figma_pct": 2.06,
+  "ecart_fin_pct": 3.13,
   "textes": [
    {
     "figma": "6245:465",
@@ -2603,6 +3150,7 @@
    "hauteur_totale": 32
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 1.46,
   "textes": [],
   "calques": []
  },
@@ -2621,6 +3169,7 @@
    "hauteur_totale": 32
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2631,7 +3180,7 @@
   "figma": "6295:411",
   "largeur": 38,
   "hauteur": 38,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 8,
    "haut": 4.9,
@@ -2639,6 +3188,7 @@
    "hauteur_totale": 72
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2649,14 +3199,15 @@
   "figma": "6245:466",
   "largeur": 36,
   "hauteur": 36,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": -0.0,
    "haut": -0.0,
    "largeur_totale": 36,
    "hauteur_totale": 36
   },
-  "ecart_figma_pct": 0.48,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2667,14 +3218,15 @@
   "figma": "6295:501",
   "largeur": 54,
   "hauteur": 54,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 0.0,
    "haut": 0.0,
    "largeur_totale": 54,
    "hauteur_totale": 54
   },
-  "ecart_figma_pct": 0.47,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2685,7 +3237,7 @@
   "figma": "6245:450",
   "largeur": 34,
   "hauteur": 34,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 4.3,
    "haut": 3.5,
@@ -2693,6 +3245,7 @@
    "hauteur_totale": 44
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2703,14 +3256,15 @@
   "figma": "6245:449",
   "largeur": 48,
   "hauteur": 48,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 13.3,
    "haut": 13.3,
    "largeur_totale": 76,
    "hauteur_totale": 76
   },
-  "ecart_figma_pct": 1.32,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -2729,6 +3283,7 @@
    "hauteur_totale": 28
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 2.87,
   "textes": [],
   "calques": []
  },
@@ -2746,7 +3301,8 @@
    "largeur_totale": 274,
    "hauteur_totale": 91
   },
-  "ecart_figma_pct": 1.33,
+  "ecart_figma_pct": 1.27,
+  "ecart_fin_pct": 2.94,
   "textes": [
    {
     "figma": "6110:595",
@@ -2780,7 +3336,9 @@
     "nom": "Chevron",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 1.08
  },
  {
   "slug": "courbe-et-zone",
@@ -2796,7 +3354,8 @@
    "largeur_totale": 571,
    "hauteur_totale": 251
   },
-  "ecart_figma_pct": 7.94,
+  "ecart_figma_pct": 7.15,
+  "ecart_fin_pct": 21.94,
   "textes": [
    {
     "figma": "6110:570",
@@ -2905,7 +3464,9 @@
     "nom": "Polygon 1",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 25.63
  },
  {
   "slug": "etiquette-d-etat",
@@ -2921,7 +3482,8 @@
    "largeur_totale": 180,
    "hauteur_totale": 171
   },
-  "ecart_figma_pct": 1.27,
+  "ecart_figma_pct": 1.16,
+  "ecart_fin_pct": 1.42,
   "textes": [
    {
     "figma": "6110:254",
@@ -2975,7 +3537,9 @@
     "nom": "Rectangle 34625250",
     "type": "RECTANGLE"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 0.73
  },
  {
   "slug": "infobulle-sombre",
@@ -2983,7 +3547,7 @@
   "famille": "interface",
   "figma": "6110:775",
   "largeur": 144,
-  "hauteur": 231,
+  "hauteur": 190,
   "rendu": "html",
   "debord": {
    "gauche": 17,
@@ -2991,7 +3555,8 @@
    "largeur_totale": 178,
    "hauteur_totale": 193
   },
-  "ecart_figma_pct": 1.4,
+  "ecart_figma_pct": 1.12,
+  "ecart_fin_pct": 1.85,
   "textes": [
    {
     "figma": "6110:662",
@@ -3075,7 +3640,9 @@
     "nom": "Polygon 1",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 0.91
  },
  {
   "slug": "ligne-forte",
@@ -3092,6 +3659,7 @@
    "hauteur_totale": 8
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3110,6 +3678,7 @@
    "hauteur_totale": 6
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3128,6 +3697,7 @@
    "hauteur_totale": 181
   },
   "ecart_figma_pct": 1.39,
+  "ecart_fin_pct": 1.67,
   "textes": [
    {
     "figma": "6110:842",
@@ -3186,7 +3756,9 @@
     "nom": "Vector",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 0.83
  },
  {
   "slug": "rangee-squelette",
@@ -3203,6 +3775,7 @@
    "hauteur_totale": 32
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3221,6 +3794,7 @@
    "hauteur_totale": 79
   },
   "ecart_figma_pct": 0.64,
+  "ecart_fin_pct": 0.84,
   "textes": [],
   "calques": []
  },
@@ -3239,6 +3813,7 @@
    "hauteur_totale": 180
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.01,
   "textes": [],
   "calques": []
  },
@@ -3257,6 +3832,7 @@
    "hauteur_totale": 180
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.25,
   "textes": [],
   "calques": []
  },
@@ -3275,6 +3851,7 @@
    "hauteur_totale": 60
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3292,7 +3869,8 @@
    "largeur_totale": 10,
    "hauteur_totale": 160
   },
-  "ecart_figma_pct": 6.22,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3311,6 +3889,7 @@
    "hauteur_totale": 303
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3329,6 +3908,7 @@
    "hauteur_totale": 131
   },
   "ecart_figma_pct": 0.38,
+  "ecart_fin_pct": 0.73,
   "textes": [],
   "calques": []
  },
@@ -3347,6 +3927,7 @@
    "hauteur_totale": 16
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3365,6 +3946,7 @@
    "hauteur_totale": 74
   },
   "ecart_figma_pct": 0.2,
+  "ecart_fin_pct": 0.2,
   "textes": [],
   "calques": []
  },
@@ -3383,6 +3965,7 @@
    "hauteur_totale": 123
   },
   "ecart_figma_pct": 0.06,
+  "ecart_fin_pct": 0.06,
   "textes": [],
   "calques": []
  },
@@ -3401,6 +3984,7 @@
    "hauteur_totale": 206
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3411,14 +3995,15 @@
   "figma": "6175:439",
   "largeur": 192,
   "hauteur": 42,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 0.0,
    "haut": 0.0,
    "largeur_totale": 192,
    "hauteur_totale": 42
   },
-  "ecart_figma_pct": 1.44,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3437,6 +4022,7 @@
    "hauteur_totale": 47
   },
   "ecart_figma_pct": 0.01,
+  "ecart_fin_pct": 2.69,
   "textes": [],
   "calques": []
  },
@@ -3455,6 +4041,7 @@
    "hauteur_totale": 119
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3473,6 +4060,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 0.03,
+  "ecart_fin_pct": 2.03,
   "textes": [],
   "calques": []
  },
@@ -3483,7 +4071,7 @@
   "figma": "6175:437",
   "largeur": 414,
   "hauteur": 44,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 8,
    "haut": 4.9,
@@ -3491,6 +4079,7 @@
    "hauteur_totale": 78
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -3508,7 +4097,8 @@
    "largeur_totale": 426,
    "hauteur_totale": 238
   },
-  "ecart_figma_pct": 0.49,
+  "ecart_figma_pct": 1.34,
+  "ecart_fin_pct": 4.77,
   "textes": [
    {
     "figma": "6172:125",
@@ -3643,7 +4233,8 @@
    "largeur_totale": 362,
    "hauteur_totale": 105
   },
-  "ecart_figma_pct": 1.08,
+  "ecart_figma_pct": 1.18,
+  "ecart_fin_pct": 2.84,
   "textes": [
    {
     "figma": "6172:241",
@@ -3682,7 +4273,9 @@
     "nom": "Description",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 1.26
  },
  {
   "slug": "message-de-canal-borde",
@@ -3698,7 +4291,8 @@
    "largeur_totale": 311,
    "hauteur_totale": 105
   },
-  "ecart_figma_pct": 1.16,
+  "ecart_figma_pct": 1.22,
+  "ecart_fin_pct": 3.21,
   "textes": [
    {
     "figma": "6172:247",
@@ -3737,7 +4331,9 @@
     "nom": "Description",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": false,
+  "ecart_fond_pct": 1.15
  },
  {
   "slug": "message-en-creux-sable",
@@ -3753,7 +4349,8 @@
    "largeur_totale": 188,
    "hauteur_totale": 48
   },
-  "ecart_figma_pct": 3.85,
+  "ecart_figma_pct": 3.75,
+  "ecart_fin_pct": 9.76,
   "textes": [
    {
     "figma": "6172:310",
@@ -3797,7 +4394,9 @@
     "nom": "Description",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 4.1
  },
  {
   "slug": "notification-d-alerte",
@@ -3814,6 +4413,7 @@
    "hauteur_totale": 61
   },
   "ecart_figma_pct": 3.23,
+  "ecart_fin_pct": 5.61,
   "textes": [
    {
     "figma": "6150:656",
@@ -3872,7 +4472,9 @@
     "nom": "Vector",
     "type": "VECTOR"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 3.22
  },
  {
   "slug": "pile-de-messages-estompee",
@@ -3889,6 +4491,7 @@
    "hauteur_totale": 55
   },
   "ecart_figma_pct": 3.65,
+  "ecart_fin_pct": 8.53,
   "textes": [
    {
     "figma": "6172:292",
@@ -3972,7 +4575,9 @@
     "nom": "Description",
     "type": "TEXT"
    }
-  ]
+  ],
+  "fond": true,
+  "ecart_fond_pct": 3.31
  },
  {
   "slug": "avatar-d-agent",
@@ -3981,14 +4586,15 @@
   "figma": "6110:772",
   "largeur": 56,
   "hauteur": 56,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 8,
    "haut": 3,
    "largeur_totale": 72,
    "hauteur_totale": 72
   },
-  "ecart_figma_pct": 0.11,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -4007,6 +4613,7 @@
    "hauteur_totale": 317
   },
   "ecart_figma_pct": 0.19,
+  "ecart_fin_pct": 4.92,
   "textes": [],
   "calques": []
  },
@@ -4016,15 +4623,16 @@
   "famille": "objet",
   "figma": "6110:769",
   "largeur": 449,
-  "hauteur": 351,
-  "rendu": "svg",
+  "hauteur": 333,
+  "rendu": "png",
   "debord": {
    "gauche": 22,
    "haut": 58,
    "largeur_totale": 529,
    "hauteur_totale": 391
   },
-  "ecart_figma_pct": 0.11,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -4042,7 +4650,8 @@
    "largeur_totale": 104,
    "hauteur_totale": 161
   },
-  "ecart_figma_pct": 7.89,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -4053,14 +4662,15 @@
   "figma": "6110:770",
   "largeur": 208,
   "hauteur": 58,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 0.0,
    "haut": 0.0,
    "largeur_totale": 210,
    "hauteur_totale": 60
   },
-  "ecart_figma_pct": 0.92,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -4071,14 +4681,15 @@
   "figma": "6110:778",
   "largeur": 44.81,
   "hauteur": 44.81,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 12.8,
    "haut": 12.8,
    "largeur_totale": 72,
    "hauteur_totale": 72
   },
-  "ecart_figma_pct": 1.69,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -4089,14 +4700,15 @@
   "figma": "6110:771",
   "largeur": 65,
   "hauteur": 65,
-  "rendu": "svg",
+  "rendu": "png",
   "debord": {
    "gauche": 29.8,
    "haut": 24.2,
    "largeur_totale": 131,
    "hauteur_totale": 126
   },
-  "ecart_figma_pct": 0.52,
+  "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -4115,6 +4727,7 @@
    "hauteur_totale": 16
   },
   "ecart_figma_pct": 0.0,
+  "ecart_fin_pct": 0.0,
   "textes": [],
   "calques": []
  },
@@ -4133,6 +4746,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 3.59,
+  "ecart_fin_pct": 7.36,
   "textes": [
    {
     "figma": "6264:400",
@@ -4173,6 +4787,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 3.85,
+  "ecart_fin_pct": 7.92,
   "textes": [
    {
     "figma": "6264:236",
@@ -4208,6 +4823,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 5.9,
+  "ecart_fin_pct": 11.6,
   "textes": [
    {
     "figma": "6264:221",
@@ -4238,6 +4854,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 4.2,
+  "ecart_fin_pct": 8.11,
   "textes": [
    {
     "figma": "6264:240",
@@ -4278,6 +4895,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 4.4,
+  "ecart_fin_pct": 8.5,
   "textes": [
    {
     "figma": "6264:244",
@@ -4353,6 +4971,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 4.51,
+  "ecart_fin_pct": 8.72,
   "textes": [
    {
     "figma": "6264:334",
@@ -4388,6 +5007,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 5.64,
+  "ecart_fin_pct": 10.89,
   "textes": [
    {
     "figma": "6264:318",
@@ -4418,6 +5038,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 2.65,
+  "ecart_fin_pct": 7.2,
   "textes": [
    {
     "figma": "6264:288",
@@ -4458,6 +5079,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 2.85,
+  "ecart_fin_pct": 8.06,
   "textes": [
    {
     "figma": "6264:291",
@@ -4493,6 +5115,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 4.29,
+  "ecart_fin_pct": 10.82,
   "textes": [
    {
     "figma": "6264:402",
@@ -4523,6 +5146,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 1.65,
+  "ecart_fin_pct": 6.12,
   "textes": [
    {
     "figma": "6264:295",
@@ -4563,6 +5187,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 1.78,
+  "ecart_fin_pct": 6.59,
   "textes": [
    {
     "figma": "6264:298",
@@ -4598,6 +5223,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 4.97,
+  "ecart_fin_pct": 11.84,
   "textes": [
    {
     "figma": "6264:307",
@@ -4628,6 +5254,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 3.49,
+  "ecart_fin_pct": 7.2,
   "textes": [
    {
     "figma": "6264:269",
@@ -4668,6 +5295,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 3.75,
+  "ecart_fin_pct": 7.74,
   "textes": [
    {
     "figma": "6264:284",
@@ -4703,6 +5331,7 @@
    "hauteur_totale": 18
   },
   "ecart_figma_pct": 6.53,
+  "ecart_fin_pct": 11.31,
   "textes": [
    {
     "figma": "6264:223",

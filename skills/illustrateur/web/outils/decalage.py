@@ -58,3 +58,29 @@ def decalage(node, m):
         if abs(m['w'] - b[2]) < 6 and abs(m['h'] - b[3]) < 6:
             return round(m['x'] + m['w'] / 2 - b[2] / 2, 1), round(m['y'] + m['h'] / 2 - b[3] / 2, 1), 'tourne', 0
     return 0.0, 0.0, 'defaut', 0
+
+
+if __name__ == '__main__':
+    # Kit des pièces : depuis le dossier de travail, après mesure.py (export/bbox.json) → export/decalages.json.
+    # Les placements corrigés par recale.py (méthode « recale ») sont gardés.
+    import os, sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from pieces import charger
+    idx = {}
+    def reg(n):
+        idx[n['id']] = n
+        for c in n.get('children', []): reg(c)
+    for d in charger().values(): reg(d['node'])
+    B = json.load(open('export/bbox.json'))
+    ancien = json.load(open('export/decalages.json')) if os.path.exists('export/decalages.json') else {}
+    D = {}
+    for f, m in B.items():
+        if f.endswith(('.web.svg', '.ombre.svg')): continue
+        i = f[:-4].replace('-', ':')
+        if i not in idx: continue
+        if ancien.get(i, {}).get('methode') == 'recale' and ancien[i]['W'] == m['W'] and ancien[i]['H'] == m['H']:
+            D[i] = ancien[i]; continue
+        dx, dy, meth, _ = decalage(idx[i], m)
+        D[i] = dict(dx=dx, dy=dy, W=m['W'], H=m['H'], methode=meth, gx=round(m['x'], 2), gy=round(m['y'], 2))
+    json.dump(D, open('export/decalages.json', 'w'), indent=0)
+    print(len(D), dict(collections.Counter(v['methode'] for v in D.values())))

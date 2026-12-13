@@ -95,7 +95,10 @@ def gradient(p, w, h):
         s = ', '.join(f"{rgba(st['color'], op)} {round((a0 + st['position'] * (a1 - a0)) * 100, 2)}%" for st in stops)
         return f'linear-gradient({round(math.degrees(ang), 2)}deg, {s})'
     cx, cy = app(I, .5, .5); rx_, ry_ = app(I, 1, .5); bx, by = app(I, .5, 1)
-    rx = math.hypot((rx_ - cx) * w, (ry_ - cy) * h); ry = math.hypot((bx - cx) * w, (by - cy) * h)
+    # les deux poignées (vecteurs des demi-axes, en px) ; un dégradé tourné (souvent de 90°) échange largeur et hauteur :
+    # CSS ne tourne pas une ellipse, on prend sa demi-largeur et sa demi-hauteur
+    v1 = ((rx_ - cx) * w, (ry_ - cy) * h); v2 = ((bx - cx) * w, (by - cy) * h)
+    rx = math.hypot(v1[0], v2[0]); ry = math.hypot(v1[1], v2[1])
     s = ', '.join(f"{rgba(st['color'], op)} {round(st['position'] * 100, 2)}%" for st in stops)
     forme = 'conic' if p['type'] == 'GRADIENT_ANGULAR' else 'radial'
     if forme == 'conic':
@@ -236,6 +239,14 @@ class Conv:
             elif t == 'LAYER_BLUR': filtres.append(f"blur({e['radius']/2}px)")
             elif t == 'BACKGROUND_BLUR': st.append(f"backdrop-filter:blur({e['radius']/2}px)")
         # Figma dessine les ombres portées sous les contours : l'ordre CSS = première au-dessus
+        # cadre sans fond ni contour qui porte des ombres portées : dans Figma l'ombre suit la forme de ses enfants
+        # (une carte arrondie) ; box-shadow dessinerait un rectangle à coins carrés autour. drop-shadow suit la forme.
+        portees = [e for e in self.effects(n) if e['type'] == 'DROP_SHADOW']
+        if (not f and ombres and n.get('children') and len(portees) == len(ombres)
+                and not any(e.get('spread', 0) for e in portees)):
+            filtres = [f"drop-shadow({e.get('offset',{}).get('x',0)}px {e.get('offset',{}).get('y',0)}px {e.get('radius',0)/2}px {rgba(e['color'])})"
+                       for e in portees if rgba(e['color']) not in ('rgba(186,186,186,0.0)',) and not rgba(e['color']).endswith(',0.0)')] + filtres
+            ombres = []
         if ombres:
             dedans = [o for o in ombres if o.startswith('inset')]; dehors = [o for o in ombres if not o.startswith('inset')]
             st.append('box-shadow:' + ', '.join(dedans + dehors))

@@ -58,6 +58,7 @@ Une même idée ne se dessine pas pareil en case étroite, carrée ou large. **A
 - La plupart des emplacements ne sont pas très larges : par défaut, viser une composition qui tient sans largeur exceptionnelle. En case large, ne pas étirer une composition étroite ni laisser un côté vide.
 
 ## Déroulé (dans l'ordre, sans sauter d'étape)
+0 bis. **Emplacement de hero** : lire `../mise-en-page/references/heros.md` (famille, arrière-plan unique) et **ouvrir en grand l'image de référence** citée dans `emplacements.md` ou `contenu.md` (`mise-en-page/references/heros/img/hero-….jpg`) : elle passe avant la banque pour la variante recommandée, on suit sa structure. Famille 3 : seule la partie illustration est à toi, l'élément qui marche (barre, prompt) est déjà écrit par la copy, le garder tel quel dans le schéma.
 0. **Point de départ** (ce skill s'utilise seul, sans page ni mise en page) : si un `emplacements.md` existe pour ce travail, le lire (format imposé, voisins) ; sinon prendre la taille donnée par Louis ; sinon bento 569 × 597, en le disant. Il ne faut qu'une chose : la copie, ou au moins le bénéfice. Ne jamais réclamer une page complète ni réécrire la copie.
 1. **Lire la méthode**, puis **regarder les images** (la Nappe, puis la DA pour le style).
 2. **Plusieurs illustrations dans la même section ?** Écrire d'abord un tableau de série : par carte, moment-preuve, contraste, mécanique, famille, objet central. Aucune mécanique ni objet en double.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Inter" font-size="12">
+<rect width="960" height="440" fill="#F7F5F3"/>
+<path d="M290 120 H310 V170 H330 M630 170 H650 V120 H670" stroke="#D6D0C8" fill="none"/><path d="M650 150 V120 H670" stroke="#4FB4F2" stroke-width="2" fill="none"/>
+<rect x="20" y="40" width="270" height="300" rx="16" fill="#fff" stroke="#E3DED8"/><text x="40" y="70">Factures en retard</text>
+<g fill="#EFEBE7"><rect x="40" y="90" width="230" height="36" rx="10"/><rect x="40" y="134" width="230" height="36" rx="10"/><rect x="40" y="178" width="230" height="36" rx="10"/><rect x="40" y="222" width="230" height="36" rx="10"/><rect x="40" y="266" width="230" height="36" rx="10"/></g>
+<rect x="330" y="110" width="300" height="310" rx="16" fill="#fff" stroke="#E3DED8"/><circle cx="356" cy="140" r="12" fill="#4FB4F2"/><text x="376" y="144">Agent de relances</text>
+<g fill="#EAF5FD"><rect x="350" y="170" width="260" height="36" rx="10"/><rect x="350" y="214" width="260" height="36" rx="10"/><rect x="350" y="302" width="260" height="36" rx="10"/><rect x="350" y="346" width="260" height="36" rx="10"/></g><rect x="350" y="258" width="260" height="36" rx="10" fill="#FBEBD9"/>
+<rect x="670" y="40" width="270" height="260" rx="16" fill="#fff" stroke="#4FB4F2" stroke-width="2"/><text x="690" y="70">Pour vous · 1 décision</text><rect x="690" y="90" width="230" height="80" rx="12" fill="#F3F0ED"/><rect x="690" y="190" width="100" height="36" rx="18" fill="#1A1A1A"/><text x="800" y="246" fill="#0CA26D">▲ Vous</text>
+<g fill="#EFEBE7"><rect x="330" y="8" width="90" height="20" rx="10"/><rect x="430" y="8" width="90" height="20" rx="10"/><rect x="530" y="8" width="90" height="20" rx="10"/></g>
+</svg>

@@ -54,7 +54,12 @@ def css(polices='polices'):
           '.illu .pilule{background:#fff;border-radius:999px;box-shadow:var(--ombre-pilule)}',
           '.illu .creux{background:var(--da-sable-creux);box-shadow:var(--ombre-relief-creux)}',
           '.illu .squelette{background:var(--da-squelette);border-radius:999px}',
-          '.illu .trait{background:var(--da-cable)}']
+          '.illu .trait{background:var(--da-cable)}',
+          '/* Surlignage (fenêtre de notes 6019:267) : bandes de 16 px derrière le texte, 3 px avant la 1re lettre. Pour faire ressortir une info dans une interface. */',
+          '.illu .t-liste{font-family:\'Inter Tight\';font-weight:500;font-size:11.5px;line-height:17.8px;letter-spacing:-0.03em;color:#333333}',
+          '.illu .surligne-sable,.illu .surligne-indigo{-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:1px 3px;margin:0 -3px;line-height:17.8px}',
+          '.illu .surligne-sable{background:#F1DCC6}',
+          '.illu .surligne-indigo{background:rgba(130,140,247,0.28)}']
     return '\n'.join(l) + '\n'
 
 if __name__ == '__main__':

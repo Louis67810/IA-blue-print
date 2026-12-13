@@ -22,6 +22,9 @@ Ton travail, c'est la **réalisation**, au niveau de la DA du site de base. L'id
 
 La taille vient de l'emplacement sélectionné ou listé dans `emplacements.md`, sinon du brief, sinon des proportions de l'image, sinon 569 × 597 en le disant.
 
+## Illustration de hero (13/12)
+Si l'emplacement est un hero, lire `../mise-en-page/references/heros.md` et ouvrir l'image de référence citée (`../mise-en-page/references/heros/img/hero-….jpg`) en plus du brief. **Un seul arrière-plan** : si l'illustration prend tout le fond (carte du monde, lumières), on enlève les tuiles et lumières du hero ; sinon on pose l'illustration sur le décor sans ajouter de fond. Pour une famille 3 (mi-illustration, mi-démo), l'élément qui marche (barre de recherche, prompt) reste au premier plan, lisible, avec les textes de la copy.
+
 ## Partir d'une image
 Regarder l'image en grand et se dire en une phrase **ce qu'elle fait comprendre**, puis ce qui la fait marcher : le point focal, la mécanique, les rapports de taille, la profondeur. C'est cela qu'on garde, et on doit reconnaître d'où vient l'illustration. Rien de son style ne passe : ni couleurs, ni ombres, ni fond, ni police, ni logo ou nom de marque.
 
@@ -47,7 +50,7 @@ Le brief n'est pas tout : **l'image de référence est l'inspiration principale*
 |---|---|
 | `references/banque.md` | les 61 composants et les pièces à cloner (id, taille, origine, usage), les styles DA/…, les pièges Figma |
 | `references/banque/*.jpg` | les images de la page de la banque |
-| `web/` | **le kit web** : les mêmes pièces en HTML/SVG (`kit.py`, `pieces.json`, `catalogue.png`, `LISEZ-MOI.md`) et les 17 illustrations finies de la Section 1, clonables entières ou par blocs (`illustrations.json`, `illustrations/catalogue.png`) |
+| `web/` | **le kit web** : les mêmes pièces en HTML/SVG (`kit.py`, `pieces.json`, `catalogue.png`, `LISEZ-MOI.md`) et les 17 illustrations finies de la Section 1, à regarder (pas à cloner entières ; un bloc au besoin) (`illustrations.json`, `illustrations/catalogue.png`) |
 | `../brief-illustration/references/da.md` | la vision de la DA |
 | `../brief-illustration/references/regles.md` | les règles de Louis (R1 à R23, interdits) |
 | `../brief-illustration/references/da/*.jpg` | les illustrations de la Section 1, pour comparer |
@@ -63,7 +66,7 @@ Le brief n'est pas tout : **l'image de référence est l'inspiration principale*
 ## Sortie web (08/12)
 Si Louis veut l'illustration **sur le web** (page HTML, site, sans Figma) ou si Figwright n'est pas ouvert, la même méthode s'applique avec le kit `web/` : mêmes pièces (exportées de la banque 6110:17 et vérifiées contre Figma), mêmes styles, mêmes règles. `create_instance` devient `il.piece(slug, x, y, …)` ; la capture de contrôle est `il.rendu(...)`. Tout est dans `web/LISEZ-MOI.md` ; les slugs se voient sur `web/catalogue.png`. Une illustration déjà dessinée dans Figma passe en web avec `web/outils/figma_vers_web.py` (moins de 1 % d'écart sur les deux essais Nodal). Quand la banque Figma change, refaire le kit (`web/LISEZ-MOI.md` § « Mettre à jour »).
 
-Retour du 11/12 : sur le web, le style décrochait parce que l'agent recomposait en HTML libre ce que, dans Figma, il clone d'une illustration finie. Sur le web aussi, **partir d'une illustration finie de la Section 1 (`il.illustration`) ou de ses blocs (`il.bloc` : une carte, une rangée, un panneau, un socle)**, compléter avec les pièces, et n'écrire du HTML libre qu'en dernier recours, avec les classes de `kit.css`.
+Retour du 11/12 : sur le web, le style décrochait parce que l'agent recomposait en HTML libre des cartes, listes et onglets. Comme dans Figma, on part des **pièces** de la banque (elle a maintenant la fenêtre de notes à double contour, l'onglet actif, le bouton « + Notes », le document à coin corné réaliste) et du **surlignage** (`.surligne-sable`, `.surligne-indigo`) ; les illustrations finies servent à regarder, jamais à cloner entières (voir Interdits) ; au besoin `il.bloc` reprend un seul bloc.
 
 ## Retours de Louis du 04/12 (après les six illustrations Délesto)
 Règles et contre-exemples complets : `../brief-illustration/references/regles.md` (R24 à R29) et `exemples.md` (E36 à E41).
@@ -116,6 +119,12 @@ Règles complètes : `../brief-illustration/references/regles.md` (R41 à R45), 
 - **Tags** : agrandir le tag entier avec la carte (`resize_nodes` sur le tag, pas seulement le texte) : ≈ 26 px de haut dans une rangée de 64 px.
 - **Menu + contenu** : un panneau de fond pour le menu (#EEE7DF à 50 %, pleine hauteur) d'où la ligne sortie déborde ; l'interrupteur de la ligne sortie **dans** la pilule ; les éléments d'une même colonne alignés à gauche.
 - **Ne pas tout reprendre** : avant de poser un élément de la référence, se demander s'il sert l'idée et quelle pièce de la DA le dit ; sinon l'enlever.
+
+## Retours de Louis du 12/12 (landing Écoute faite par Codex en web)
+- **Coin corné : jamais agrandi ni étiré**, en Figma comme en web. Une pliure agrandie grossit et se déforme. Pour un document plus grand, on agrandit le papier (coupé en biais sous le coin) et la pliure garde sa taille ; en web : `il.document(x, y, l, h)`. Modèle de pliure : sa correction `6346:533` (papier 210 × 160, coins 8 px, coupe de 35 px aux jointures adoucies, pliure 36 px). Rien de blanc ne doit dépasser autour de la pliure.
+- **Lignes de connexion** : le segment bleu est toujours un dégradé qui s'efface aux bouts (câbles de la banque, ou `il.liaison` en web), jamais un aplat.
+- **Étiquettes avec un nom** (curseur nommé, tags) : le padding reste celui de Figma quel que soit le nom ; l'étiquette suit la longueur du texte.
+- **Carte d'une autre taille** : redimensionner la pièce (en web : pièce `redimensionnable`), jamais recoller des coins découpés d'une pièce agrandie.
 
 ## Interdits
 - Cloner une illustration entière de la Section 1, ou en reconstruire une.

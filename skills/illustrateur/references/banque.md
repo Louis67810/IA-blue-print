@@ -78,7 +78,7 @@ Auto-layout : la largeur suit le texte. « Send message », « Join Waitlist » 
 |---|---|---|---|
 | 4001:1503 | Design (1:8) | **coin soulevé réaliste**, 122 × 124, coin en bas à droite : pli, ombre portée sur la page, grain léger | la page est l'objet central. C'est celui que Louis a posé sur la facture B1 |
 | 6244:309 | Délesto variantes (6241:163) | le même, déjà tourné pour un coin **en haut à droite** | le plus simple à cloner. Poser à **(droite − 118,3 ; haut + 116)** |
-| 6244:113 | Délesto variantes | document entier à pli plat (papier 6244:114 + pli 6244:115, 30 × 30) | petites pages ou pages secondaires. Louis l'a gardé tel quel sur A1 |
+| 6244:113 | Délesto variantes | document entier à pli plat (papier 6244:114 + pli 6244:115, 30 × 30) | **retiré du kit web le 11/12** : prendre « DA / Document · coin corné réaliste » 6334:485 (web : `document-coin-corne`). Louis l'avait gardé tel quel sur A1 |
 
 - Le coin soulevé cache l'angle de la page avec une forme « Rectangle 34624508 » (6244:310, #F7F5F3). **La mettre à la couleur du fond réel**, sinon un carré clair apparaît : c'est visible sur B1, dont le fond est #EFEBE7.
 - Pli plat : la découpe du papier et le pli ont la même taille.

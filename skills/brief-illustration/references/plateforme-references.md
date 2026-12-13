@@ -6,6 +6,7 @@ Page « Références · Ruff » : https://claude.ai/artifact/QPvicNFNLJ5PifLVVc8
 Elle montre ce que Louis considère comme ses références :
 - les **illustrations** : les 173 cases recadrées de sa Nappe (ids `figma-NN-NN`, images locales dans `banque-nappe/img/`) ;
 - les **sections** : les 28 sections « bon pour ce projet » (voir `../../mise-en-page/references/banque-sections-projet.md`). Sur la plateforme, leur id est `sec-` + le nom de l'aperçu local : `apercus/banque-projet/calendly-ai-assistant-section.jpg` → `sec-calendly-ai-assistant-section`.
+- les **heros** (13/12) : 12 heros de la sélection Figma de Louis, ids `hero-<nœud>`, rangés par famille (vidéo dans le navigateur, le fondamental, mi-illustration mi-démo, illustration pure), avec sa note ; images locales `../../mise-en-page/references/heros/img/`, règle : `../../mise-en-page/references/heros.md`.
 
 Louis y voit, pour chaque image, combien de fois elle a servi et où, et il peut en **retirer** une d'un clic.
 
