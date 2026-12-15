@@ -12,8 +12,11 @@ Le système d'IA créatif de Louis Staub (Ruff Agency) : 8 skills qui transforme
 - **Tu es une IA** : lis [AGENTS.md](AGENTS.md). Il dit quoi lire selon la tâche, et ce qu'il ne faut pas casser.
 - **Tu es une personne** : lis [le projet en clair](docs/1-projet.md), puis [l'installation](docs/6-installation.md).
 
+- **Tu veux voir les pages et le quiz** : récupère le dépôt, puis ouvre `A-REGARDER.html`.
+
 ## Ce qu'il y a dedans
 ```
+A-REGARDER.html      sommaire des pages faites et des quiz, à ouvrir dans un navigateur
 AGENTS.md            point d'entrée pour une IA (CLAUDE.md y renvoie)
 docs/
   1-projet.md        but, fonctionnement, comment les skills se passent le travail

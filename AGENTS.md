@@ -15,6 +15,8 @@ Ce dépôt contient les skills créatifs de Louis. Un skill = un dossier dans `s
 | Style, couleurs, interdits | `skills/brief-illustration/references/da.md` et `regles.md` |
 | Dessin dans Figma | `skills/illustrateur/` (`references/banque.md`, `journal.md`) et `docs/3-figma.md` |
 | Textes ou structure d'une page | `skills/mise-en-page/references/` (`contenu.md`, `layouts.md`, `grille-et-items.md`) |
+| Louis colle des réponses de quiz | `skills/mise-en-page/web/exemples/avis-louis/LISEZ-MOI.md` |
+| Animations des illustrations et des sections | `skills/illustrateur/web/ANIMATIONS.md` |
 | Pourquoi une chose est faite ainsi | `docs/7-historique.md` |
 
 ## Ce qu'il ne faut pas casser

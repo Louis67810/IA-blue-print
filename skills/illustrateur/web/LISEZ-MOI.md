@@ -47,7 +47,7 @@ il.rendu('sortie/illu.png')                               # capture Chrome x2 po
   - **Coins cornés : jamais agrandis ni étirés** (Louis, 12/12). `document-coin-corne`, `coin-corne-haut`, `coin-corne-bas` refusent `taille` et `echelle` > 1 : une pliure agrandie grossit et se déforme. Pour un document d'une autre taille : `il.document(x, y, largeur, hauteur)` (130 × 140 minimum, 210 × 160 par défaut), le papier s'adapte, la pliure reste à sa taille Figma. Modèle : la correction de Louis du 12/12, Figma `6346:533` (coins 8 px, petite coupe de 35 px, pliure de 36 px) ; le contenu (lignes, textes) se pose par-dessus.
 - **Lignes de connexion** : toujours les câbles de la banque (`cable-avec-segment-actif`, `connexion-active-verte`, `cable-droit`…) ou `il.liaison(x, y, longueur, sens='v'|'h')` pour une ligne droite. Le segment actif est un **dégradé** bleu qui s'efface aux deux bouts, comme dans Figma ; jamais un aplat bleu dessiné à la main.
 - **Curseur nommé** : l'étiquette verte suit la longueur du nom (padding fixe), `textes={'Hugo': 'Vous'}`.
-- **Surligner l'info qui compte** (fenêtre de notes 6019:267) : dans une interface (notes, document, liste, message), une bande sable `#F1DCC6` ou indigo `rgba(130,140,247,.28)` derrière quelques mots fait ressortir l'info clé sans ajouter d'objet. À utiliser souvent, un ou deux surlignages par illustration, jamais une ligne entière à chaque ligne.
+- **Surligner** (fenêtre de notes 6019:267) : dans un vrai texte à lire (notes, compte rendu, contrat), jamais dans un message d'une ligne (R46), une bande sable `#F1DCC6` ou indigo `rgba(130,140,247,.28)` derrière quelques mots fait ressortir l'info clé sans ajouter d'objet. Rare sur une page : la plupart des illustrations n'en ont pas.
   ```python
   il.html('<p class="t-liste">Valider le <span class="surligne-sable">devis Martin</span> avant vendredi</p>', 180, 210, 220)
   ```
@@ -56,9 +56,26 @@ il.rendu('sortie/illu.png')                               # capture Chrome x2 po
   - Les textes de démonstration du template (anglais, « Shopify - Order #8421 ») sont **toujours** à remplacer ou masquer.
 - `il.html(...)` sert pour la matière libre (cartes, lignes squelette, traits) **avec les classes et variables de `kit.css`**, jamais avec des valeurs inventées.
 
+## Pièces à contenu variable (15/12)
+```python
+il.telephone(92, 60, hauteur=430, heure='18:02', date='Lundi 14 décembre',          # 385 px de large ; 505 = entier
+             notification=dict(titre='Cabinet des Lilas', texte='Votre séance est demain à 9 h 30.', icone='calendar-days',
+                               principal='Je confirme', secondaire='Déplacer'), deborde=40)   # deborde : la notification sort du téléphone
+il.telephone(92, 60, heure='14:05', contenu='<p class="t">…</p>')                    # contenu libre, sous la caméra
+il.carre('phone', 100, 80, taille=40, couleur='#333333')    # icône PAR DÉFAUT (6245:466, R56) ; il.carre_flux(...) : le même en fragment, pour une rangée flex
+il.tag('Posé', 'bleu-coche', 1.5)                         # fragment : un tag agrandi dans une rangée flex
+il.iphone(333, 0, largeur=280, hauteur=440, heure='10:42', contenu=html, voisins=True)   # vrai téléphone + emplacements pâles, hero ou image isolée
+il.tuile('phone', 100, 80, taille=56, couleur='#F0803C')    # tuile 6110:778 : Heroicons ou logo (kit.logos())
+il.rond('whatsapp', 300, 80, taille=52)                     # rond bombé 6175:437, seul ou en rangée
+il.avatar(0, 100, 80, taille=56)                            # un seul portrait (0 à 3) ; gris=True pour un état passé
+il = kit.Illu(569, 442, fermee=True)                        # case fermée : rien ne dépasse du bord (R51)
+print(il.controle(hero=False))                              # pastille répétée, surlignage, hero trop chargé
+```
+`echelle=` agrandit le téléphone entier. Curseur nommé : le poser après, sur le bouton.
+
 ## Contrôler (comme dans Figma)
 1. `il.rendu(...)`, puis regarder la capture **à côté de l'image de référence du brief** et de 3 images `../../brief-illustration/references/da/`.
-2. Les mêmes questions qu'en Figma : la référence se reconnaît-elle ? l'info clé se lit-elle en 2 secondes ? aucune règle enfreinte (R1 à R36) ?
+2. Les mêmes questions qu'en Figma : la référence se reconnaît-elle ? l'info clé se lit-elle en 2 secondes ? aucune règle enfreinte (`regles.md`, en commençant par les plus récentes) ?
 3. Deux tours de correction au plus, puis montrer la capture à Louis.
 
 ## Ce que le web rend différemment de Figma (déjà réglé dans le kit)
@@ -96,3 +113,6 @@ Dans un dossier de travail (ex. `C:/temp/webkit`) :
 2. `python outils/liste_exports.py` → exporter en SVG dans `export/svg` (pièces) et `export/sous` (sous-parties sans texte), et en PNG x2 dans `export/png`.
 3. `python outils/mesure.py`, puis `python outils/decalage.py` (placement des SVG), `python outils/recale.py` (calques retournés), `python outils/choix.py export/sous`, `python outils/construit_kit.py` (pièces, `pieces.json`), `python outils/fond.py` (fonds Figma ; relancer `verifie.py` après ; il faut d’abord exporter dans `export/fond` chaque pièce html avec ses textes à opacité 0, puis remettre les opacités), `python outils/verifie.py` (comparaison, planches et scores dans le dossier « verif »), `python outils/tokens.py` (`kit.css`), `python outils/catalogue.py`.
 4. Regarder les planches de `verif/` des pièces au-dessus de 3 %.
+
+## Animer
+Voir `ANIMATIONS.md` (`il.courant`, `il.contour`, `il.temps`, `il.bascule`, script `anim.js` ajouté tout seul).

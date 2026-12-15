@@ -51,7 +51,10 @@ def main():
         racine, corps, manques = fragment(f'snap/{b}.json', '.', src=lambda f: (utiles.add(os.path.basename(f)), 'sous/' + os.path.basename(f))[1])
         corps = corps.replace(f'data-figma="{s["section"]}"', f'data-figma="{s["section"]}" data-section="{code}"', 1)
         open(os.path.join(dest, code + '.html'), 'w', encoding='utf8').write(corps)
-        shutil.copy(f'verite/{b}.png', os.path.join(dest, code + '.png'))
+        # posée sur le sable : un fond transparent s'affiche noir chez l'agent qui regarde la référence (15/12)
+        from PIL import Image
+        im = Image.open(f'verite/{b}.png').convert('RGBA'); fond = Image.new('RGBA', im.size, '#F7F5F3'); fond.alpha_composite(im)
+        fond.convert('RGB').save(os.path.join(dest, code + '.png'))
         sc = scores.get(s['section'], {})
         index.append(dict(code=code, titre=s['titre'], fiche=s['fiche'], figma=s['section'], largeur=round(racine['width'], 2),
                           hauteur=round(racine['height'], 2), ecart_figma_pct=sc.get('ecart'), manques=manques[:10],

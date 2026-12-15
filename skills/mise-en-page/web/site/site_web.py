@@ -269,10 +269,11 @@ class Site:
             f'<button class="nav__menu" aria-label="Menu" aria-expanded="false"><span></span></button></div></div></header>')
         return self
 
-    def hero(self, titre, texte, badge=None, secondaire=None, illustration=None, decor=True, echelle_mini=.6, foyer=None, boutons=True):
+    def hero(self, titre, texte, badge=None, secondaire=None, illustration=None, decor=True, echelle_mini=.6, foyer=None, boutons=True, illustration_mobile=None):
         """Hero (R2). Le seul h1 de la page ; l'appel principal (flèche) et un secondaire au plus. Le décor (tuiles,
         lumières) fait 713 px entre les rails, sous la nav ; trait plein dessous ; l'illustration est à cheval.
-        echelle_mini : sur téléphone l'illustration ne descend pas sous cette échelle, recadrée sur son foyer."""
+        echelle_mini : sur téléphone l'illustration ne descend pas sous cette échelle, recadrée sur son foyer.
+        illustration_mobile : une autre illustration (≈ 400 px de large) sous 600 px, quand un recadrage ferait perdre l'info clé (états au bout des rangées)."""
         dec = ''
         if decor:   # un seul arrière-plan : tuiles + lumières générés par le script ; decor=False si une illustration prend le fond
             tg, td, lg, ld = textures_hero()
@@ -288,7 +289,8 @@ class Site:
         else:
             # l'illustration du hero garde sa largeur réelle (jusqu'au cadre), elle n'est réduite que si l'écran est plus étroit
             lw = f'width:min({int(illustration.w)}px,100%)' if illustration is not None and getattr(illustration, 'w', None) else ''
-            illu = f'<div class="hero__illu" data-anim="zoom" style="--i:4;{lw}">{self._illu(illustration, kmin=echelle_mini, foyer=foyer)}</div>' if illustration else ''
+            illu = f'<div class="hero__illu{" hero__illu--large" if illustration_mobile else ""}" data-anim="zoom" style="--i:4;{lw}">{self._illu(illustration, kmin=echelle_mini, foyer=foyer)}</div>' if illustration else ''
+            if illustration_mobile: illu += f'<div class="hero__illu hero__illu--mobile" data-anim="zoom" style="--i:4">{self._illu(illustration_mobile)}</div>'
         self.blocs.append(('section', (
             f'<section class="hero" id="haut">{dec}<div class="c"><div class="hero__texte">{b}'
             f'<h1 class="h1" data-anim style="--i:1">{e(titre)}</h1><p class="chapo" data-anim style="--i:2">{e(texte)}</p>'
@@ -324,6 +326,41 @@ class Site:
                      f'<div class="case__texte"><p class="etiquette">{ic}{e(c.get("etiquette", ""))}</p>'
                      f'<h3 class="h3">{e(c["titre"])}</h3><p class="texte">{e(c["texte"])}</p></div></article>')
         self._grille(id, self._entete(surtitre, titre, texte), h, 2)
+        return self
+
+    def avant_apres(self, id, titre, avant, apres, surtitre=None, texte=None, lumieres=True, etiquettes=True):
+        """Avant / après sur une ligne (L24, Figma 6182:52). avant, apres = dict(etiquette, icone, titre, texte, illustration 570 × 395).
+        etiquettes : les deux onglets blancs de part et d'autre du trait (« Sans X » / « Avec X », « Problème » / « Solution »).
+        lumieres : lueur rouge hachurée à gauche du trait, bleue à droite, seulement avec les étiquettes et quand les
+        deux côtés s'opposent (lumieres=False pour « Pour vous » / « Vos patients »). Un outil, pas une obligation : voir
+        brief-illustration/references/regles.md R50. L'illustration laisse libres les 130 × 75 px du haut contre le trait."""
+        lumieres = lumieres and etiquettes   # jamais de lueur sans étiquette (avis de Louis, 15/12)
+        def cote(c, sens, ic):
+            img = lambda n, cl: f'<img class="{cl}" alt="" aria-hidden="true" src="{_data(os.path.join(ICI, "assets", n))}">'
+            lu = img(f'lumiere-{sens}.png', 'aa__lumiere') if lumieres else ''
+            et = (f'<p class="aa__etiquette"><span>{icone(c.get("icone") or ic, 18)}{e(c["etiquette"])}</span>'
+                  f'{img(f"etiquette-pied-{sens}.svg", "aa__pied")}{img(f"etiquette-pli-{sens}.svg", "aa__pli")}</p>') if etiquettes else ''
+            return (f'<article class="case aa__case aa__case--{sens}" data-anim>{lu}<div class="case__illu">{self._illu(c.get("illustration"))}</div>{et}'
+                    f'<div class="case__texte"><h3 class="h3">{e(c["titre"])}</h3><p class="texte">{e(c["texte"])}</p></div></article>')
+        self._grille(id, self._entete(surtitre, titre, texte),
+                     [cote(avant, 'avant', 'exclamation-triangle'), cote(apres, 'apres', 'rocket-launch')], 2)
+        return self
+
+    def etapes(self, id, titre, etapes, illustration=None, surtitre=None, texte=None, auto=None, barre='bas'):
+        """Onglets d'étapes + carte coupée en deux (L20). etapes=[dict(icone, onglet, titre, texte, illustration=None)] : 3 ou 4.
+        illustration : commune à toutes, ou une par étape. La case de droite est colorée, donc FERMÉE : rien n'en sort, ni objet ni ombre.
+        auto=6 : les onglets avancent seuls toutes les 6 s quand la section est visible (pause au survol et au clavier, arrêt au clic).
+        barre : 'bas' (trait bleu qui se remplit), 'fond' (l'onglet se teinte de gauche à droite), 'icone' (un anneau autour de l'icône)."""
+        n = len(etapes); u = e(id)
+        on = ''.join(f'<button class="et__onglet" role="tab" id="{u}-o{i}" aria-controls="{u}-p{i}" aria-selected="{str(i == 0).lower()}">'
+                     f'<span class="et__ic">{icone(x["icone"], 18)}<svg class="et__anneau" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" pathLength="100"/></svg></span>{e(x["onglet"])}<i class="et__plein" aria-hidden="true"></i></button>' for i, x in enumerate(etapes))
+        pa = ''.join(f'<div class="et__panneau" role="tabpanel" id="{u}-p{i}" aria-labelledby="{u}-o{i}"{" hidden" if i else ""}>'
+                     f'<p class="etiquette">Étape {i + 1:02d}</p><h3 class="h3">{e(x["titre"])}</h3><p class="texte">{e(x["texte"])}</p></div>' for i, x in enumerate(etapes))
+        il = (f'<div class="et__vue">{self._illu(illustration)}</div>' if illustration is not None else
+              ''.join(f'<div class="et__vue" data-etape="{u}-p{i}"{" hidden" if i else ""}>{self._illu(x.get("illustration"))}</div>' for i, x in enumerate(etapes)))
+        self.blocs.append(('section', f'<section class="grille-section" id="{u}">{self._entete(surtitre, titre, texte)}<div class="bande" aria-hidden="true"></div>'
+            f'<div class="c et" data-anim{f' data-auto="{auto}" data-barre="{barre}"' if auto else ""}><div class="et__onglets" role="tablist" style="--n:{n}">{on}</div>'
+            f'<div class="et__carte"><div class="et__texte">{pa}</div><div class="et__illu case--fermee">{il}</div></div></div><div class="bande" aria-hidden="true"></div></section>'))
         return self
 
     def cartes(self, id, titre, cartes, surtitre=None, texte=None, numeros=True):
@@ -487,6 +524,11 @@ class Site:
         if not 2 <= n_cta <= 5: pb.append(f'appel principal {n_cta} fois (2 à 5 : nav, hero, FAQ, appel final, pied)')
         if doublons: pb.append(f'boutons secondaires répétés : {doublons}')
         if not self.pied_html: pb.append('pas de pied de page')
+        # dosage sur toute la page : des questions à se poser, pas des interdits (retours du 15/12)
+        il = re.findall(r'<div class="illu-case.*?(?=<div class="illu-case|</section>|$)', corps, re.S)
+        marque = sum('data-piece="pastille-de-marque"' in x for x in il); sur = sum('surligne-' in x for x in il)
+        if marque > 1: pb.append(f'pastille de marque dans {marque} illustrations sur {len(il)} : la garder là où le produit est le sujet, au centre')
+        if len(il) > 2 and sur > max(1, len(il) // 4): pb.append(f'surlignage dans {sur} illustrations sur {len(il)} : le garder là où un mot dans un long texte fait la preuve')
         return pb
 
     def corps(self):
@@ -508,6 +550,7 @@ class Site:
         sc = open(os.path.join(ICI, 'site.css'), encoding='utf8').read()
         css += '\n' + re.sub(r'url\("assets/([^"]+)"\)', lambda m: f'url("{_data(os.path.join(ICI, "assets", m.group(1)))}")', sc)
         js = open(os.path.join(ICI, 'site.js'), encoding='utf8').read()
+        js = open(os.path.join(KIT, 'anim.js'), encoding='utf8').read() + js      # illustrations animées
         desc = f'<meta name="description" content="{e(self.description)}">' if self.description else ''
         return (f'<!DOCTYPE html><html lang="{self.langue}"><head><meta charset="utf-8">'
                 f'<meta name="viewport" content="width=device-width, initial-scale=1">{desc}<title>{e(self.titre_page)}</title>{self._tete_seo()}'
@@ -544,7 +587,7 @@ class Site:
         with sync_playwright() as p:
             nav = p.chromium.launch(channel='chrome')
             for l in largeurs:
-                pg = nav.new_page(viewport={'width': l, 'height': 900})
+                pg = nav.new_page(viewport={'width': l, 'height': 900}, reduced_motion='reduce')
                 pg.goto('file:///' + f.replace(os.sep, '/')); pg.wait_for_timeout(400)
                 deborde = pg.evaluate('document.documentElement.scrollWidth - innerWidth')
                 if deborde > 0: print(f'{l} px : la page déborde de {deborde} px en largeur')

@@ -32,6 +32,7 @@ La partie qui marche est écrite par la copy (texte d'exemple, suggestions) ; la
 Références : `hero-6360-4826` (Nodal : carte du monde en pixels + barre blanche) · `hero-6359-19` (Aurentia : prompt avec onglets sur une illustration chaude, une carte d'agent dépasse).
 
 ### 4. Illustration pure
+**Emplacement : 946 px de large (10 colonnes), environ 440 de haut.** Une grande carte calme aux textes d'interface, avec 3 à 6 vraies infos ; ou un vrai iPhone entre des emplacements de téléphone pâles (Louis, quiz 2 du 15/12 ; R48 de `brief-illustration`). Refusés : l'objet énorme, le schéma à trois icônes, l'écran complet avec une carte devant, la carte à une seule info. Une référence dense se simplifie sans se vider.
 Le bénéfice en image, rien à utiliser. **Tout ce qui est illustration est fait par l'illustrateur**, jamais par la copy ni par la mise en page : la copy donne le bénéfice, « le lecteur se projette : … », la famille et la référence ; `brief-illustration` cherche l'idée, `illustrateur` dessine.
 Exemple : une offre qui insiste sur l'international → une carte du monde avec des traits qui relient les pays.
 Références : `hero-6359-50` (Brandwise : l'agent au centre, les tâches arrivent et repartent traitées) · `hero-6359-47` (Monochrome : les canaux reliés par des traits) · `hero-6359-53` (SMSVirtual : téléphone avec un défilement **derrière**, note de Louis) · `hero-6359-17` (Dishop : téléphone au centre, cartes de chaque côté, annotations à la main).

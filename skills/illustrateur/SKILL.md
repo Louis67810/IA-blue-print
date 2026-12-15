@@ -53,6 +53,7 @@ Le brief n'est pas tout : **l'image de référence est l'inspiration principale*
 | `web/` | **le kit web** : les mêmes pièces en HTML/SVG (`kit.py`, `pieces.json`, `catalogue.png`, `LISEZ-MOI.md`) et les 17 illustrations finies de la Section 1, à regarder (pas à cloner entières ; un bloc au besoin) (`illustrations.json`, `illustrations/catalogue.png`) |
 | `../brief-illustration/references/da.md` | la vision de la DA |
 | `../brief-illustration/references/regles.md` | les règles de Louis (R1 à R23, interdits) |
+| `../brief-illustration/references/decisions/` | **le carnet de décisions de Louis** : oui / non image par image, avec la raison. À regarder avant de dessiner |
 | `../brief-illustration/references/da/*.jpg` | les illustrations de la Section 1, pour comparer |
 
 ## Méthode
@@ -75,7 +76,7 @@ Règles et contre-exemples complets : `../brief-illustration/references/regles.m
 - **Pas de case dans une case** : si un cadre ne contient qu'un cadre, supprimer le cadre extérieur et mettre l'ombre, le rayon et le fond sur l'intérieur. Vérifier dans l'arbre des calques avant de livrer.
 - **Téléphones** : les téléphones réalistes de Louis (tableau dans `banque.md`, image `banque/telephones-et-papier.jpg`) servent à choisir le bon type selon le contexte. Dans une section processus, le plus réaliste, le même pour toutes les étapes.
 - **Lumières** : pour un processus, le système des lumières (`../illustration-systeme/motifs/TEXTURES.md`), sous le contenu.
-- **Micro-couleurs** : plus de petites touches (statuts, coches, avatars, surlignages) pour le détail ; les grandes surfaces restent neutres.
+- **Micro-couleurs** : de petites touches (statuts, coches, avatars) pour le détail, mais peu de couleurs différentes à la fois et chacune avec un sens (R55) ; pas de barre colorée hors calendrier (R54) ; les grandes surfaces restent neutres.
 
 ## Retours de Louis du 08/12 (v3) : fond, ombres, curseur, cases
 - **Pas de fond derrière l'illustration** quand elle se pose sur une section (hero surtout) : retirer le remplissage de l'emplacement, l'illustration est un calque par-dessus la section. Seules les cases de grille gardent leur fond de case.
@@ -85,14 +86,14 @@ Règles et contre-exemples complets : `../brief-illustration/references/regles.m
 
 ## Retours de Louis du 08/12 (landing Nodal v2) : icônes et bleus
 - **Icônes : uniquement Heroicons outline**, rangées dans `references/heroicons/outline/` (324 icônes, v2.2.0, MIT). `python references/heroicons/heroicon.py <nom> <couleur>` donne le SVG pour `import_svg` ; `--liste <mot>` cherche un nom. Trait 1,5, jamais modifié. **Jamais de Lucide ni d'icône dessinée à la main** (la page Nodal v2 en avait : refusé).
-- **Couleur des icônes** : `#333333` dans une pastille plate (détail d'interface) ; dans un rond blanc ou une tuile (élément important), une couleur de la DA, une par élément.
+- **Couleur des icônes** : `#333333`, ou l'accent de l'illustration (R55, R56) ; plus une couleur par élément.
 - **Bleus** : `#4FB4F2` (DA/Bleu) pour la marque, l'accent, le segment actif d'un câble, la barre mise en avant d'un graphique ; `#01A3E3` seulement à l'intérieur des tags bleus de la banque. **Aucun autre bleu** (`#4F8BF5`, `#2563EB`, indigo `#3745F1`…).
 
 ## Retours de Louis du 05/12 (après les trois nouveaux briefs)
 Règles complètes : `../brief-illustration/references/regles.md` (R30, R31) et `exemples.md` (E42, E43).
 - **Tags** : tout état et toute coche se posent avec un tag de la section « tag » (`banque.md`). Ne jamais en refaire un. Gris d'abord (rond qui tourne pour ce qui attend), bleu seulement pour validé.
-- **Icônes dans une interface** : pastille ronde plate 6264:409 avec une icône Heroicons au trait. Les tuiles bombées restent pour une icône qui est le sujet.
-- **Agents, outils, services** : la même pastille avec une icône Heroicons au trait qui dit le métier. **Ne jamais inventer d'avatar** (rond pastel + marque ou logo, une couleur par agent). Partir du modèle vide 6267:724 (page 6265:447) : `clone_node`, `reparent_nodes`, `resize_nodes` à la taille voulue, puis `import_svg` de l'icône dedans (≈ la moitié de la pastille, trait #333333). Seules les photos de vraies personnes restent des photos.
+- **Icônes dans une interface** : petit carré blanc 6245:466 (R56, 15/12) ; la pastille plate 6264:409 seulement sous 24 px.
+- **Agents, outils, services** : le même petit carré blanc avec une icône Heroicons au trait qui dit le métier. **Ne jamais inventer d'avatar** (rond pastel + marque ou logo, une couleur par agent). Partir du modèle vide 6267:724 (page 6265:447) : `clone_node`, `reparent_nodes`, `resize_nodes` à la taille voulue, puis `import_svg` de l'icône dedans (≈ la moitié de la pastille, trait #333333). Seules les photos de vraies personnes restent des photos.
 - **Police** : Inter Tight Medium partout, SemiBold pour une ou deux choses au plus, jamais de Bold (R32). Le brief peut dire « semi-gras » par habitude : n'en garder que pour l'info clé.
 
 ## Retours de Louis du 06/12 (page Règles)
@@ -106,7 +107,7 @@ Règles complètes : `../brief-illustration/references/regles.md` (R33 à R36).
 
 ## Retours de Louis du 06/12 (après Nodal v2)
 Règles complètes : `../brief-illustration/references/regles.md` (R37 à R40), `exemples.md` (E46 à E48).
-- **Éléments importants reliés** (agents, outils branchés) : `create_instance` du composant complet 6110:778 (tuile d'icône, celui du logo Facebook), redimensionné (48 px), logo masqué (« SVGRepo_iconCarrier »), puis l'icône Heroicons au trait **en couleur** posée par-dessus, centrée, une couleur par élément. Jamais la plaque 6245:449 + pastille 6245:450 simplifiées. La pastille plate grise reste pour les détails d'une interface.
+- **Éléments importants reliés** *(icônes : remplacé par R56, voir « Quiz 2 »)* : `create_instance` du composant complet 6110:778 (tuile d'icône, celui du logo Facebook), redimensionné (48 px), logo masqué (« SVGRepo_iconCarrier »), puis l'icône Heroicons au trait **en couleur** posée par-dessus, centrée, une couleur par élément. Jamais la plaque 6245:449 + pastille 6245:450 simplifiées. La pastille plate grise reste pour les détails d'une interface.
 - **Jointures** : toujours en dessous, sous les cartes comme sous les tuiles et les icônes plates (R38, R26).
 - **Double bordure seule** : possible sur l'élément où se passe l'action (souvent celui sous le curseur), sans socle. Retirer l'ombre de la carte posée dedans (le cadre double a déjà la sienne).
 - **Téléphone DA** : masquer le cadre blanc intérieur (6110:505) par défaut ; il ne sert que pour poser une interface.
@@ -114,7 +115,7 @@ Règles complètes : `../brief-illustration/references/regles.md` (R37 à R40), 
 
 ## Retours de Louis du 07/12 (il a corrigé les 3 v4 Nodal dans Figma)
 Règles complètes : `../brief-illustration/references/regles.md` (R41 à R45), `exemples.md` (E51 à E53). Ses versions corrigées sont les modèles : 04-B v4 `6286:2076`, 04-D v4 `6286:2203`, 06-A v4 `6286:2266` (page 6279:212).
-- **Icônes selon leur place** : éléments séparés importants (agents en haut d'un schéma) → rond blanc à ombres, cloner `6295:411` (38 px, icône couleur 18 px) ; fonctions d'une liste → tuile 6110:778 avec icône couleur ≈ 38 % de la tuile (modèle `6295:501`) ; détails dans une carte → pastille plate grise, **icône grise**, jamais en couleur.
+- **Icônes selon leur place** *(icônes : remplacé par R56, voir « Quiz 2 »)* : éléments séparés importants (agents en haut d'un schéma) → rond blanc à ombres, cloner `6295:411` (38 px, icône couleur 18 px) ; fonctions en rangées séparées (pas les lignes d'une même carte, R53) → tuile 6110:778 avec icône couleur ≈ 38 % de la tuile (modèle `6295:501`) ; détails dans une carte → pastille plate grise, **icône grise**, jamais en couleur.
 - **Liens d'un vers plusieurs** : un seul vecteur, coins extérieurs arrondis (≈ 7 px), trait 1 px #CECBCA : `import_svg` du tracé de `6295:425` (dans `references/banque.md`) adapté aux écarts, jamais des rectangles de 1 px. Le câble actif se pose sur une branche de ce tracé.
 - **Tags** : agrandir le tag entier avec la carte (`resize_nodes` sur le tag, pas seulement le texte) : ≈ 26 px de haut dans une rangée de 64 px.
 - **Menu + contenu** : un panneau de fond pour le menu (#EEE7DF à 50 %, pleine hauteur) d'où la ligne sortie déborde ; l'interrupteur de la ligne sortie **dans** la pilule ; les éléments d'une même colonne alignés à gauche.
@@ -125,6 +126,26 @@ Règles complètes : `../brief-illustration/references/regles.md` (R41 à R45), 
 - **Lignes de connexion** : le segment bleu est toujours un dégradé qui s'efface aux bouts (câbles de la banque, ou `il.liaison` en web), jamais un aplat.
 - **Étiquettes avec un nom** (curseur nommé, tags) : le padding reste celui de Figma quel que soit le nom ; l'étiquette suit la longueur du texte.
 - **Carte d'une autre taille** : redimensionner la pièce (en web : pièce `redimensionnable`), jamais recoller des coins découpés d'une pièce agrandie.
+
+## Retours de Louis du 15/12 (site Rendo)
+Règles et tests : `../brief-illustration/references/regles.md` R46 à R57. Elles valent **même si le brief dit autre chose** ; le signaler alors dans le rapport.
+- **Téléphone** : `il.telephone(...)`, jamais de texte posé à la main sur l'écran.
+- **Tuile et rond** : rares depuis le quiz 2, voir plus bas. Les pièces `tuile-d-icone` et `rangee-de-logos-bombes` restent figées : ne plus les prendre.
+- **Pastille de marque** : objet central et grand, une fois, ou absente. **Surlignage** : dans un vrai texte seulement.
+- **Avant / après** : deux silhouettes différentes.
+- **Ombre** : elle s'arrête au bord d'une case fermée ; ailleurs elle passe par-dessus les traits, sans être coupée. L'objet, lui, ne dépasse pas d'une case ouverte (R51).
+- Avant de livrer : `il.controle()` (ou `il.controle(hero=True)`) liste ce qui mérite une deuxième lecture. Ce sont des questions : répondre, corriger ou expliquer.
+
+## Quiz 2 de Louis (15/12) : ce qui passe avant les retours plus anciens
+Règles R48, R54 à R57 de `regles.md` ; images jugées dans `../brief-illustration/references/decisions/`.
+- **Icône** : le petit carré blanc (Figma `6245:466`, web `il.carre`), le même dans toute l'image. Rond blanc = connexion avec l'extérieur. Remplace les anciennes consignes « tuile » et « rond » ci-dessus.
+- **Couleur** : un accent répété à 2 ou 3 endroits ; ni quatre couleurs, ni tout gris ; changer d'accent d'une illustration à l'autre. Visages en couleur. Le segment actif d'un câble et le tag du résultat prennent l'accent (ou restent gris).
+- **Hero** : 946 px de large, une carte calme, textes de 15 à 20 px, 3 à 6 vraies infos ; ou le vrai iPhone entre ses emplacements pâles (`il.iphone`).
+- **Agenda** : zoomé, coupé par un bord, peu de rendez-vous. Jamais de barre noire de l'heure, de barre isolée, ni de traînée de cartes.
+- **Ne pas corriger en vidant** : une image épurée et grise est refusée aussi.
+
+## Animer (début le 15/12)
+En web, une illustration peut raconter son bénéfice en mouvement : lire `web/ANIMATIONS.md`. Seulement si on le demande ; l'image finale doit être bonne sans mouvement.
 
 ## Interdits
 - Cloner une illustration entière de la Section 1, ou en reconstruire une.

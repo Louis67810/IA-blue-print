@@ -5,7 +5,7 @@ Chaque variante a son brief écrit **et son schéma de structure** (`structures/
 ```
 # Brief d'illustration : <titre du bloc>
 **Copie** : <titre> · <phrase>
-**Format** : bento 569 × 597 (par défaut) | <l × h> · **Largeur** : <étroite, carrée ou large ; ce que ça impose à la composition> · **Fond** : <sable…>
+**Format** : bento 569 × 597 (par défaut) | <l × h> · **Largeur** : <étroite, carrée ou large ; ce que ça impose à la composition> · **Fond** : <sable…> · **Case** : <fermée (sa couleur, son cadre : rien n'en sort), ouverte (même fond que la page) ou sans case (hero)>, R51
 
 ## 1. Du bénéfice au concept
 1. Changement : avant, <ce que vit le client> ; après, <…>.
@@ -31,7 +31,7 @@ Chaque variante a son brief écrit **et son schéma de structure** (`structures/
 **De l'image à notre illustration** (retour de Louis du 06/12 : l'illustration doit **suivre la structure de la référence de près**, on doit la reconnaître ; la référence choisie d'abord, l'idée posée dedans ensuite, jamais l'inverse) :
 | Dans la référence (ce qu'on voit, où, quelle taille) | On garde ? (utile à l'idée ? va avec la DA ?) | Devient chez nous (contenu + pièce de la DA) | Comment le représenter (garder la place, la taille relative, l'état) |
 |---|---|---|---|
-| ex. : 3 rangées empilées, celle du milieu sortie, plus large, icône verte | oui : c'est la structure | 3 tâches de Nodal, « Déclaration de TVA » sortie, tuile d'icône 6110:778 icône verte | même empilement, même décalage, les deux autres estompées comme dans l'image |
+| ex. : 3 rangées empilées, celle du milieu sortie, plus large, icône verte | oui : c'est la structure | 3 tâches de Nodal, « Déclaration de TVA » sortie, petit carré blanc 6245:466, icône verte | même empilement, même décalage, les deux autres estompées comme dans l'image |
 | ex. : la cloche en relief collée au bout de la ligne sortie | non tel quel : décor de l'image ; son rôle (l'agent) passe en rond blanc d'icône **dans** la pilule | — | — |
 
 On suit la structure, mais **pas chaque élément** (R45) : un élément gardé doit servir l'idée et se dire avec une pièce de la DA. Icônes selon leur place (R41), liens d'un vers plusieurs en un seul tracé arrondi (R42), tags à la taille de la carte (R43).

@@ -56,3 +56,10 @@
 .illu .surligne-sable,.illu .surligne-indigo{-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:1px 3px;margin:0 -3px;line-height:17.8px}
 .illu .surligne-sable{background:#F1DCC6}
 .illu .surligne-indigo{background:rgba(130,140,247,0.28)}
+
+/* animations (anim.js) : l'état affiché sans script est l'état final */
+.illu .bascule{display:inline-grid;align-items:center;justify-items:start}
+.illu .bascule>*{grid-area:1/1;transform-origin:left center}
+.illu .bascule>:first-child{visibility:hidden}
+.illu [data-a="remplit"]{transform-origin:left center}
+.illu .temps{left:0;top:0;width:100%;height:100%;pointer-events:none}

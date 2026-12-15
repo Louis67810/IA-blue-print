@@ -36,6 +36,7 @@ Et surtout : une illustration montre **le bénéfice que le lecteur se projette*
 | `references/da.md`, `references/da/*.jpg` | la DA du site de base (`6002-4.jpg` = vue d'ensemble) | avant d'écrire la fiche |
 | `references/vocabulaire-da.md` | **le vocabulaire de la DA** : toutes les pièces de base, leur importance, quand les poser, où mettre la couleur, comment les mélanger | avant d'écrire la fiche, puis au contrôle |
 | `references/regles.md`, `references/exemples.md` | les retours de Louis sur le style et le contenu | avant d'écrire la fiche, puis au contrôle |
+| `references/decisions/` | **le carnet de décisions** : ce que Louis a dit oui ou non, image par image, avec la raison (`decisions.md`, `img/`) | avant de choisir une idée, puis au contrôle : regarder les images de la série concernée |
 | `gabarit-brief.md` | la forme exacte d'un brief | pour écrire |
 | `journal-des-retours.md` | chaque retour de Louis → la règle écrite | quand il donne un retour |
 
@@ -65,7 +66,7 @@ Une même idée ne se dessine pas pareil en case étroite, carrée ou large. **A
 3. **Monter l'échelle en 6 marches** pour chaque bloc : le changement (ce que vit le client, avant puis après) → le piège du mot-clé, écrit puis interdit → le moment-preuve → le contraste → la mécanique → la phrase-concept. « Avant / après » est ici une façon de réfléchir : **ce n'est pas une mise en page à proposer par réflexe**.
 4. **Chercher au moins 5 idées**, chacune avec une mécanique différente.
 5. **Noter chaque idée** avec la grille sur 22. Un 0 sur un critère ✱ élimine. Seuil 17 ; en dessous, chercher une autre idée.
-6. **Retenir 3 variantes** qui diffèrent par la mécanique, la famille, l'objet central et le contraste. Dire laquelle on recommande, en une phrase, et garder les idées écartées visibles avec la raison.
+6. **Retenir 3 variantes** (une seule, sans schéma SVG, quand la demande enchaîne directement sur le dessin) qui diffèrent par la mécanique, la famille, l'objet central et le contraste. Dire laquelle on recommande, en une phrase, et garder les idées écartées visibles avec la raison.
 7. **Écrire chaque variante** selon `gabarit-brief.md`, surtout la **fiche de construction** : une ligne par élément, du fond vers l'avant. Chaque ligne nomme la pièce de la DA (`vocabulaire-da.md` : nom, id, rôle, couleur de rôle) et mélange plusieurs familles (base, acteurs, liens, état ou action, volume). Ne pas dicter les ombres ni les rayons : la pièce de la banque les porte.
 8. **Dessiner la structure** de chaque variante : un schéma de placement en SVG au format exact de l'emplacement (fond, cartes, barres squelette, vrais textes principaux, liens, point focal en accent). C'est un plan, pas une illustration. L'enregistrer dans `sorties/<projet>/structures/<variante>.svg`.
 9. **Contrôler** avec la liste ci-dessous, réécrire ce qui échoue.
@@ -105,10 +106,15 @@ Richesse et sobriété vont ensemble : **peu d'objets, mais l'objet central est 
 - [ ] Quelques micro-couleurs pour le détail, sans grand aplat (R29).
 - [ ] Chaque état est un tag de la banque, gris par défaut, bleu seulement si validé (R30) ; les icônes dans une interface sont des pastilles plates au trait (R31).
 - [ ] Les textes sont prévus en Inter Tight Medium ; SemiBold seulement pour l'info clé, jamais de Bold (R32).
-- [ ] Chaque pièce est nommée dans le vocabulaire de la DA, avec le bon niveau d'importance (détail : pastille plate ; acteur relié : tuile d'icône en couleur ; outil connu : tuile de logo) et au moins trois familles mélangées.
+- [ ] Chaque pièce est nommée dans le vocabulaire de la DA, avec le bon niveau d'importance (icône : petit carré blanc, le même partout, R56 ; service extérieur : rond avec son logo) et au moins trois familles mélangées.
 - [ ] Chaque élément gardé de la référence sert l'idée et a sa pièce de la DA (colonne « on garde ? », R45).
-- [ ] Icônes selon leur place (R41) : rond blanc pour les éléments séparés importants, tuile pour les fonctions d'une liste, pastille grise et icône grise dans une carte.
+- [ ] Icônes selon leur place (R41) : petit carré blanc partout (R56), rond blanc seulement pour une connexion avec l'extérieur.
+- [ ] Une couleur d'accent, posée à 2 ou 3 endroits, différente des illustrations voisines ; ni quatre couleurs ni tout gris (R55).
+- [ ] Hero : 946 px, tailles d'interface, rien de grossi par-dessus, assez d'infos (R48).
 - [ ] Liens d'un vers plusieurs en un seul tracé arrondi, câble actif dessus (R42) ; tags à la taille de leur carte (R43) ; menu à fond propre, contrôle dans la case sortie, alignements (R44).
+- [ ] Pastille de marque : si on la retire, l'image s'écroule ; sinon elle n'y est pas (R47). Surlignage : seulement dans un vrai texte à lire (R46).
+- [ ] Avant / après : reconnaissable flouté (R49), étiquettes et lueurs envisagées (R50).
+- [ ] L'emplacement est dit : case fermée, ouverte, ou sans case (R51).
 - [ ] L'illustrateur n'a rien à inventer.
 
 ## Où écrire
@@ -120,3 +126,4 @@ Les briefs vont dans `sorties/<projet>/briefs.md`, sauf si on te donne un autre 
 1. Le reformuler en règle **avec sa nuance** dans `references/regles.md` (style, contenu) ou dans `references/methode/` (si le défaut vient de l'idée).
 2. Ajouter l'exemple à éviter / à faire dans `references/exemples.md`.
 3. L'ajouter à `journal-des-retours.md`.
+4. S'il répond à un quiz (oui / non sur des images), l'ajouter au carnet : `references/decisions/ajouter.py`, puis remplir la colonne « Lecture ».

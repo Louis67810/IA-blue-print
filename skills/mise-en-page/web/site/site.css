@@ -176,7 +176,7 @@ button,input{font:inherit;color:inherit;letter-spacing:inherit}
 /* emplacement d'illustration : l'illustration du kit (taille fixe) est mise à l'échelle de sa case ; ses ombres débordent */
 .illu-case{position:relative;width:100%;aspect-ratio:var(--w)/var(--h)}
 .illu-case>.illu{position:absolute;left:0;top:0;transform-origin:0 0;transform:translateX(var(--tx,0px)) scale(var(--k,1))}
-.illu-case.recadre{overflow:clip;aspect-ratio:auto;
+.illu-case.recadre{overflow:clip;aspect-ratio:auto;box-sizing:content-box;padding-bottom:90px;margin-bottom:-90px;pointer-events:none;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 
 /* ---------- grille à traits (L10 bento 2 × 2, cartes 3 colonnes) -------------------------------------- */
@@ -536,3 +536,66 @@ button,input{font:inherit;color:inherit;letter-spacing:inherit}
   .art-texte{padding:36px 20px 56px;font-size:16px}
   .art-figure__case{padding:14px}
 }
+
+/* ---------- case fermée / ouverte (retour de Louis du 15/12) -------------------------------------------
+   fermée : la case a sa propre couleur de fond ou son cadre. Objets ET ombres s'arrêtent au bord.
+   ouverte : même fond que la page. L'ombre peut se fondre au-delà, jamais sur un texte. */
+.case--fermee{overflow:clip;background:var(--sable-creux)}
+
+/* ---------- avant / après (L24) ----------------------------------------------------------------------- */
+.aa__case{overflow:clip}
+.aa__case .case__illu{height:auto;padding:0;position:relative;z-index:1}
+.aa__case .case__illu .illu-case{width:100%}
+.aa__case .case__texte{position:relative;z-index:1;align-items:center;text-align:center;padding-top:1px}
+.aa__case .case__texte .h3{margin-top:0;font-size:20px}
+.aa__case .case__texte .texte{margin-top:6px;font-size:17px;max-width:420px;text-wrap:balance}
+.aa__lumiere{position:absolute;top:0;width:225px;height:524px;pointer-events:none}
+.aa__case--avant .aa__lumiere{right:0}.aa__case--apres .aa__lumiere{left:0}
+.aa__etiquette{position:absolute;z-index:2;top:20px;margin:0;height:29px;
+  filter:drop-shadow(0 1px 1px rgba(60,40,40,.16)) drop-shadow(0 6px 8px rgba(208,103,103,.14))}
+.aa__case--avant .aa__etiquette{right:0}.aa__case--apres .aa__etiquette{left:0;filter:drop-shadow(0 1px 1px rgba(35,79,106,.16)) drop-shadow(0 6px 8px rgba(68,155,208,.16))}
+.aa__etiquette span{display:flex;align-items:center;gap:4px;height:29px;background:var(--blanc);white-space:nowrap;
+  font:500 14px/1.5 var(--police-mono);text-transform:uppercase;color:var(--encre)}
+.aa__case--avant .aa__etiquette span{border-radius:100px 0 0 100px;padding:0 20px 0 8px}
+.aa__case--apres .aa__etiquette span{border-radius:0 100px 100px 0;padding:0 12px 0 16px}
+.aa__etiquette svg{width:18px;height:18px;color:#E5484D}.aa__case--apres .aa__etiquette svg{color:var(--bleu)}
+.aa__pied,.aa__pli{position:absolute;max-width:none}
+.aa__pied{top:29px;width:46px;height:99px}.aa__case--avant .aa__pied{right:0}.aa__case--apres .aa__pied{left:0}
+.aa__pli{top:-6px;height:78px}.aa__case--avant .aa__pli{right:-5px;width:19px}.aa__case--apres .aa__pli{left:0;width:16px}
+
+/* ---------- étapes à onglets (L20) ---------------------------------------------------------------------- */
+.et__onglets{display:grid;grid-template-columns:repeat(var(--n),1fr);border-bottom:1px solid var(--trait)}
+.et__onglet{display:flex;align-items:center;gap:8px;height:70px;padding:0 28px;border:0;background:none;cursor:pointer;
+  font:500 18px/1.2 var(--police);letter-spacing:-.02em;color:var(--texte)}
+.et__onglet+.et__onglet{border-left:1px solid var(--trait)}
+.et__onglet svg{color:var(--bleu)}
+.et__onglet[aria-selected=true]{background:rgba(79,180,242,.06);color:var(--encre)}
+.et__carte{display:grid;grid-template-columns:1fr 1fr}
+.et__texte{padding:60px 40px}
+.et__panneau .h3{margin-top:14px;font-size:28px;line-height:1.2}.et__panneau .texte{margin-top:12px;max-width:420px}
+.et__illu{border-left:1px solid var(--trait)}
+@media (max-width:760px){
+  .et__onglet{justify-content:center;padding:0 8px;font-size:15px;height:58px;gap:6px}
+  .et__carte{grid-template-columns:minmax(0,1fr)}.et__texte{padding:32px 20px}
+  .et__illu{border-left:0;border-top:1px solid var(--trait)}
+  .aa__pied,.aa__pli{display:none}
+  .aa__case .case__illu{padding-top:60px}
+}
+/* case fermée des étapes : son fond passait sur le rail de droite, on redessine le trait par-dessus */
+.et__illu{position:relative}
+.et__illu::after{content:"";position:absolute;inset:0;border-right:1px solid #D6D0C8;pointer-events:none;z-index:5}
+@media(max-width:760px){.et__illu::after{border-left:1px solid #D6D0C8}}
+
+/* étapes qui avancent seules (data-auto) : la progression se lit sur l'onglet actif */
+.et__onglet{position:relative}.et__ic{position:relative;display:grid;place-items:center}
+.et__plein,.et__anneau{display:none}
+.et[data-auto][data-barre="bas"] .et__plein{display:block;position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--bleu);transform:scaleX(0);transform-origin:left;z-index:2}
+.et[data-auto][data-barre="fond"] .et__plein{display:block;position:absolute;inset:0;background:rgba(79,180,242,.16);transform:scaleX(0);transform-origin:left;pointer-events:none}
+.et[data-auto][data-barre="icone"] .et__ic{margin-right:8px}
+.et[data-auto][data-barre="icone"] [aria-selected=true] .et__anneau{display:block;position:absolute;left:-8px;top:-8px;width:34px;max-width:none;height:34px;place-self:start;transform:rotate(-90deg)}
+.et__anneau circle{fill:none;stroke:var(--bleu);stroke-width:2;stroke-dasharray:0 100}
+.et--main .et__plein{transition:none}.et--main[data-barre="bas"] [aria-selected=true] .et__plein{transform:none}
+
+/* hero : illustration propre au téléphone */
+.hero__illu--mobile{display:none}
+@media(max-width:600px){.hero__illu--large{display:none}.hero__illu--mobile{display:block;width:100%}}

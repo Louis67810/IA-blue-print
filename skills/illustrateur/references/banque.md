@@ -95,7 +95,7 @@ Louis l'a mise à la place de ma pilule bleu pâle sur B1 et de la pilule de sta
 | Id | Pièce | Taille | Usage |
 |---|---|---|---|
 | 6245:449 + 6245:450 | plaque sable + pastille blanche | 48 × 48, 34 × 34 | la tuile **vide** : cloner les deux, puis poser l'icône (exemple : 6245:451, violet #5B4BD8, trait 1,7). **[06/12] Pas pour les éléments importants qu'on relie : là, le composant complet 6110:778, logo masqué, icône en couleur par-dessus (R37).** |
-| 6245:466 | petite tuile blanche seule | 36 × 36 | instance de 6110:778 dont le logo est masqué |
+| 6245:466 | **petit carré blanc : l'icône par défaut** (R56, choix de Louis du 15/12) | 36 × 36 (carré visible ≈ 26) | instance de 6110:778 dont le logo et la plaque sont masqués ; poser dedans une icône Heroicons (≈ 55 % du carré) |
 
 ## Composants · sections 1 à 5 (32)
 | Id | Composant | Taille | Vient de | Usage |
@@ -177,7 +177,7 @@ Les pièces qui contiennent plusieurs éléments (bulles de langue, logos, avata
 | Pièce | Id à cloner | Usage |
 |---|---|---|
 | Rond blanc d'icône | `6295:411` (04-B v4) | 38 × 38, blanc, rayon 100, auto-layout padding 10, ombres beiges en couches ; icône Heroicons au trait en couleur 18 px dedans. Pour les éléments séparés et importants (agents, outils branchés). Remplacer l'icône après le clone. |
-| Tuile de fonction | `6295:501` (04-D v4) | groupe : tuile 6110:778 à 54 px + icône au trait couleur 20 px. Pour les fonctions rangées dans une liste. |
+| Tuile de fonction | `6295:501` (04-D v4) | groupe : tuile 6110:778 à 54 px + icône au trait couleur 20 px. Pour des fonctions en rangées séparées, pas les lignes d'une même carte (R53). |
 | Tracé « un vers plusieurs » | `6295:425` (04-B v4) | vecteur, trait 1 px #CECBCA, coins arrondis 7 px. SVG : `<svg width="250" height="74" viewBox="0 0 250 74" fill="none"><path d="M0.5 74V65C0.5 61.134 3.63401 58 7.5 58H45M249 74V65C249 61.134 245.866 58 242 58H205M205 58V74M205 58H125M45 58V74M45 58H125M125 58V0" stroke="#CECBCA"/></svg>`. Cloner et redimensionner, ou adapter les x des descentes et `import_svg`. |
 | Panneau de menu | `6295:522` (06-A v4) | cadre pleine hauteur, fond #EEE7DF à 50 %, qui porte les lignes du menu. |
 

@@ -216,3 +216,8 @@ Pour chaque retour de Louis : ce que j'avais fait (à éviter), ce qui est maint
 ## E53. Tout repris de la référence, sans se demander à quoi ça sert (Nodal v4, 07/12, R44 R45)
 - **À éviter** : 06-A v4 : le menu sans fond (on ne voit pas l'onglet), l'interrupteur hors de la pilule sortie, la tuile de l'agent collée au bout comme la cloche de l'image, le tag « En attente » mal aligné sous l'aperçu du mail.
 - **À faire** : un panneau de menu à fond propre (#EEE7DF 50 %) d'où la pilule déborde ; l'interrupteur et un rond blanc d'icône **dans** la pilule ; carte contact, aperçu et tag alignés à gauche ; et pour chaque élément de la référence, la question « utile ? comment dans notre style ? ».
+
+## E54. Le site Rendo v1 (15/12, R46 à R53)
+Images : `../../mise-en-page/web/exemples/site-rendo/` (`lot1/` à `lot3/`).
+- **À éviter** : 02-A, neuf petites cartes autour d'une pastille ; 04-A, la pastille répétée sur chaque rendez-vous et l'ombre qui sort de la case colorée ; 05-A / 05-B, deux fois le même écran blanc où seuls les tags changent ; 03-C, la date collée à la caméra du téléphone ; un surlignage dans une image sur deux.
+- **À faire** : un gros objet dans le hero ; la pastille une fois, là où le produit est le sujet ; une case colorée qui garde tout chez elle ; un avant / après qui se reconnaît flouté ; le téléphone posé avec son outil ; des tuiles et des ronds quand un acteur compte.

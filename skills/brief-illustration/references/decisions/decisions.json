@@ -1,0 +1,652 @@
+[
+ {
+  "id": "ombre-couleur-fermee",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Ombres et cases",
+  "situation": "Case colorée : l’ombre s’arrête au bord de la case.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "la case a sa propre matière : c’est une boîte"
+ },
+ {
+  "id": "ombre-couleur-objet-coupe",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Ombres et cases",
+  "situation": "Case colorée : l’objet lui-même est coupé par le bas de la case.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "le bord de la boîte peut couper l’objet"
+ },
+ {
+  "id": "ombre-meme-fond-libre",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Ombres et cases",
+  "situation": "Case du même fond que la page : l’ombre passe par-dessus les traits.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "même fond : pas de boîte, l’ombre se fond"
+ },
+ {
+  "id": "ombre-meme-fond-coupee",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Ombres et cases",
+  "situation": "Case du même fond que la page : l’ombre est coupée au trait.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "une ombre coupée au trait crée une boîte qui n’existe pas"
+ },
+ {
+  "id": "objet-deborde-trait",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Ombres et cases",
+  "situation": "Case du même fond : l’objet dépasse un peu sur le trait.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "l’ombre passe, l’objet non : il envahit la voisine"
+ },
+ {
+  "id": "ombre-sans-case",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Ombres et cases",
+  "situation": "Pas de case du tout (un hero) : l’ombre est libre et se fond.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": ""
+ },
+ {
+  "id": "etiq-sans-avec",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Étiquettes collées au trait",
+  "situation": "Étiquettes « Sans / Avec » dans un avant / après.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": ""
+ },
+ {
+  "id": "etiq-eux-nous",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Étiquettes collées au trait",
+  "situation": "Étiquettes pour se comparer aux autres outils.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": ""
+ },
+ {
+  "id": "etiq-deux-publics",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Étiquettes collées au trait",
+  "situation": "Étiquettes pour deux choses qui ne s’opposent pas.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "les étiquettes nomment, même sans opposition"
+ },
+ {
+  "id": "etiq-nouveau",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Étiquettes collées au trait",
+  "situation": "Une étiquette seule, pour dire « Nouveau » sur une case.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "étiquette seule : elle n’a pas de vis-à-vis"
+ },
+ {
+  "id": "etiq-etape",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Étiquettes collées au trait",
+  "situation": "Une étiquette pour numéroter une étape.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "étiquette seule : elle n’a pas de vis-à-vis"
+ },
+ {
+  "id": "lum-rouge-bleu",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Lumières",
+  "situation": "Avant / après : lueur rouge à gauche, bleue à droite.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": ""
+ },
+ {
+  "id": "lum-sans-etiquette",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Lumières",
+  "situation": "Les deux lueurs, sans étiquette.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "la lueur part des étiquettes"
+ },
+ {
+  "id": "lum-bleue-seule",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Lumières",
+  "situation": "Lueur bleue seule, seulement du côté « après ».",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "la lueur est un duo rouge / bleu"
+ },
+ {
+  "id": "lum-bento",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Lumières",
+  "situation": "Lueur bleue dans une case de bento normale, sans avant / après.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "pas d’opposition, donc pas de lueur"
+ },
+ {
+  "id": "marque-centre",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Le rond lumineux (la marque)",
+  "situation": "Seul, grand, au centre : tout passe par lui.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "tout passe par elle"
+ },
+ {
+  "id": "marque-etat-vide",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Le rond lumineux (la marque)",
+  "situation": "Au centre d’une carte, pour dire « c’est fait ».",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "centrée mais elle n’agit sur rien"
+ },
+ {
+  "id": "marque-au-dessus",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Le rond lumineux (la marque)",
+  "situation": "Posé au-dessus d’un écran, relié par un câble.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "un câble la relie à ce qu’elle fait marcher"
+ },
+ {
+  "id": "surl-long-texte",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Surlignage",
+  "situation": "Un mot clé dans un long texte (notes, compte rendu).",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "sans la bande, les mots se perdraient"
+ },
+ {
+  "id": "surl-message-court",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Surlignage",
+  "situation": "Dans un message court, d’une ou deux lignes.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "rien à retrouver : on lit tout d’un coup"
+ },
+ {
+  "id": "surl-sous-titre",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Surlignage",
+  "situation": "Sur le sous-titre d’une carte.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "rien à retrouver : on lit tout d’un coup"
+ },
+ {
+  "id": "surl-ia-a-trouve",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Surlignage",
+  "situation": "Sur ce que l’IA vient de repérer dans un document.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "sans la bande, la clause se perdrait"
+ },
+ {
+  "id": "tuile-acteurs",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Tuiles et ronds (ta sélection Figma)",
+  "situation": "Tuiles en couleur : les fonctions importantes, reliées au résultat.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "chaque tuile est un acteur relié"
+ },
+ {
+  "id": "tuile-liste",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Tuiles et ronds (ta sélection Figma)",
+  "situation": "Tuiles en couleur dans une liste de fonctions.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "trois couleurs devant trois lignes d’une même carte"
+ },
+ {
+  "id": "rond-integrations",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Tuiles et ronds (ta sélection Figma)",
+  "situation": "Rangée de ronds : les outils avec lesquels ça marche.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": ""
+ },
+ {
+  "id": "rond-canal",
+  "quiz": "Quiz 1 (15/12)",
+  "serie": "Tuiles et ronds (ta sélection Figma)",
+  "situation": "Un seul rond, posé sur le coin d’une carte : d’où vient l’info.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": ""
+ },
+ {
+  "id": "hero-actuel",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : la taille",
+  "situation": "Taille de maintenant : très gros.",
+  "reponse": "non",
+  "raisons": "Trop gros",
+  "note": "",
+  "lecture": "Un élément plus fort que le titre de la page, et qui sort de la carte."
+ },
+ {
+  "id": "hero-80",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : la taille",
+  "situation": "La même, réduite de 20 %.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "Le problème du truc là, c'est que les trucs par-dessus sont trop gros. Il y a aussi un problème avec la barre noire. Je ne veux jamais mettre la barre noire que tu as ajoutée qui n'existe nulle part.",
+  "lecture": "Réduire ne suffit pas : ce sont les éléments posés par-dessus qui sont trop gros par rapport à la carte. La barre noire de l’heure est inventée : bannie."
+ },
+ {
+  "id": "hero-65",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : la taille",
+  "situation": "La même, réduite de 35 %.",
+  "reponse": "à nuancer",
+  "raisons": "",
+  "note": "Donc la taille de l'illustration c'est 946 en largeur",
+  "lecture": "La largeur se règle sur la grille (946 px = 10 colonnes), pas sur un pourcentage."
+ },
+ {
+  "id": "hero-large-textes-normaux",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : la taille",
+  "situation": "Aussi large, mais avec des textes de taille normale.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "c'est mieux mais je ne veux pas un élément gros comme ça dans le hero",
+  "lecture": "Mieux grâce aux textes normaux ; la bande qui ressort reste trop grosse."
+ },
+ {
+  "id": "hero-large-sans-relief",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : la taille",
+  "situation": "Aussi large, et la barre ne sort plus de la carte.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "La bonne base : large, calme, tout est dans la carte, textes d’interface, plusieurs infos et des visages."
+ },
+ {
+  "id": "hero-interface-entiere",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : ce qu’on montre",
+  "situation": "Le vrai écran du produit, en entier.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "trop d'infos sur le screen mais montrer le produit c'est ok, il faut que ça fasse bien 946 de largeur avec les colonnes, que ça respecte ça",
+  "lecture": "Montrer le produit est permis ; en alléger le contenu et caler sur 946 px."
+ },
+ {
+  "id": "hero-telephone",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : ce qu’on montre",
+  "situation": "Un téléphone seul, avec une notification.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "c'est bien, mais pour le hero, comme c'est une illustration isolée, c'est souvent mieux de mettre un vrai téléphone, avec des emplacements de téléphone blancs à côté",
+  "lecture": "Le hero est isolé : vrai iPhone et emplacements pâles de chaque côté."
+ },
+ {
+  "id": "hero-schema-marque",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : ce qu’on montre",
+  "situation": "Un schéma simple : l’appel, Rendo au centre, l’agenda.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "pas assez d'éléments",
+  "lecture": "« Pas trop gros » ne veut pas dire « vide »."
+ },
+ {
+  "id": "hero-sans-visages",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : ce qu’on montre",
+  "situation": "La carte, sans aucun visage.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "problème de taille, et sinon pas assez d'infos",
+  "lecture": "Les visages apportent de l’information et de la vie."
+ },
+ {
+  "id": "hero-une-seule-info",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : ce qu’on montre",
+  "situation": "La carte avec une seule info : rien sous la barre.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "pas assez d'infos",
+  "lecture": "Une carte large avec une info paraît vide."
+ },
+ {
+  "id": "hero-interface-plus-carte",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Hero : ce qu’on montre",
+  "situation": "L’écran du produit, avec une carte importante devant.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Une carte par-dessus un écran déjà plein : deux sujets l’un sur l’autre."
+ },
+ {
+  "id": "couleurs-actuel",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Combien de couleurs ?",
+  "situation": "Comme maintenant : orange, pêche, bleu et vert ensemble.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Quatre couleurs sans lien entre elles."
+ },
+ {
+  "id": "couleurs-bleu-seul",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Combien de couleurs ?",
+  "situation": "Tout en gris, seul le résultat est en bleu.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "manque de couleur",
+  "lecture": "Une seule petite touche : trop gris."
+ },
+ {
+  "id": "couleurs-bleu-et-onde",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Combien de couleurs ?",
+  "situation": "Bleu pour le résultat et pour la voix, le reste en gris.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "Une seule couleur, posée à deux endroits importants (la voix et le résultat)."
+ },
+ {
+  "id": "couleurs-orange-seul",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Combien de couleurs ?",
+  "situation": "Une seule couleur : l’orange de l’appel. Le résultat est gris.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "Pareil en orange : une famille de couleur, répétée. Ce n’est pas le bleu qui plaît, c’est l’unité."
+ },
+ {
+  "id": "couleurs-deux",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Combien de couleurs ?",
+  "situation": "Deux couleurs : l’icône orange et le résultat bleu.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Deux touches de couleurs différentes qui ne se répondent pas."
+ },
+ {
+  "id": "couleurs-aucune",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Combien de couleurs ?",
+  "situation": "Aucune couleur du tout.",
+  "reponse": "non",
+  "raisons": "Trop vide, trop triste",
+  "note": "",
+  "lecture": "Le tout gris est triste."
+ },
+ {
+  "id": "icones-relief-et-ronds",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Les icônes dans une même image",
+  "situation": "Un carré en relief au milieu, des ronds autour.",
+  "reponse": "à nuancer",
+  "raisons": "",
+  "note": "le mieux c'est de ne pas changer le style des icônes entre les trucs et de garder le même ; le plus adapté pour ce genre de chose est celui que je sélectionne sur Figwright [petit carré blanc 6245:466] ; les ronds c'est souvent pour des connexions avec des trucs extérieurs",
+  "lecture": "Un seul style d’icône par image : le petit carré blanc. Les ronds disent « service extérieur »."
+ },
+ {
+  "id": "icones-meme-forme",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Les icônes dans une même image",
+  "situation": "La même forme partout : que des ronds.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "La même forme, mais la mauvaise (des ronds), et l’image est toute grise."
+ },
+ {
+  "id": "icones-milieu-seul",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Les icônes dans une même image",
+  "situation": "Une icône au milieu, aucune autour.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Les rangées sans icône paraissent inachevées ; image toute grise."
+ },
+ {
+  "id": "icones-aucune",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Les icônes dans une même image",
+  "situation": "Aucune icône, juste les textes.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Trop nu ; image toute grise."
+ },
+ {
+  "id": "icones-logo-et-trait",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Les icônes dans une même image",
+  "situation": "Un logo en couleur mélangé à des icônes grises.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Deux styles mélangés."
+ },
+ {
+  "id": "icones-carte-seule",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Les icônes dans une même image",
+  "situation": "La carte seule, sans les deux autres derrière.",
+  "reponse": "non",
+  "raisons": "Trop vide, trop triste",
+  "note": "",
+  "lecture": "Les cartes autour donnent le contexte."
+ },
+ {
+  "id": "barre-grise",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "Une barre grise à gauche de la carte.",
+  "reponse": "à nuancer",
+  "raisons": "",
+  "note": "non, ça ne respecte pas la DA, je n'apprécie pas du tout, la barre grise n'a pas de sens",
+  "lecture": "Grise ou colorée, la barre seule n’est pas dans la DA."
+ },
+ {
+  "id": "barre-aucune",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "La même carte, sans barre.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Enlever la barre ne sauve pas la scène : c’est la traînée de cartes qui ne va pas."
+ },
+ {
+  "id": "trace-contours",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "Les contours qui montrent le trajet, avec un texte plus petit.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Les contours répétés sont refusés, même avec un texte plus petit."
+ },
+ {
+  "id": "trace-cable",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "Pas de contours : un simple câble entre les deux places.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "c'est mieux mais trop simple, surtout trop basique",
+  "lecture": "Le câble est la bonne direction ; il manque un vrai contexte (agenda, personne, état)."
+ },
+ {
+  "id": "colonnes-barres-couleur",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "Une journée en colonnes, avec de petites barres de couleur.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "",
+  "lecture": "Acceptable dans un agenda, pas une réussite."
+ },
+ {
+  "id": "colonnes-neutres",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "La même journée, sans couleur.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "si on veut varier les couleurs, ne pas le mettre tout le temps en bleu",
+  "lecture": "L’accent peut changer d’une illustration à l’autre."
+ },
+ {
+  "id": "agenda-barres-plusieurs",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "Un vrai calendrier : barres de plusieurs couleurs.",
+  "reponse": "à nuancer",
+  "raisons": "",
+  "note": "c'est chargé mais ça dépend de l'illustration : dézoomé comme ça, beaucoup trop d'infos ; zoomé et positionné sur le côté, où c'est coupé, ça va",
+  "lecture": "Agenda zoomé, posé sur un côté et coupé par le bord : oui. Semaine entière en petit : non."
+ },
+ {
+  "id": "agenda-barres-une",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Barres, traces et gros textes",
+  "situation": "Un vrai calendrier : barres d’une seule couleur.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Une couleur unique enlève le sens des barres."
+ },
+ {
+  "id": "tags-tous-bleus",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Trois états réglés : trois tags bleus.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "Trois résultats réglés : trois tags bleus, c’est cohérent."
+ },
+ {
+  "id": "tags-un-bleu",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Un seul tag bleu, les autres gris.",
+  "reponse": "oui",
+  "raisons": "",
+  "note": "",
+  "lecture": "Un seul mis en avant : bien aussi."
+ },
+ {
+  "id": "tags-texte-simple",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Pas de tag : l’état en simple texte gris.",
+  "reponse": "ça dépend",
+  "raisons": "Trop vide, trop triste",
+  "note": "",
+  "lecture": "Le tag apporte la couleur et la finition."
+ },
+ {
+  "id": "visages-gris",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Tous les visages en gris.",
+  "reponse": "non",
+  "raisons": "",
+  "note": "",
+  "lecture": "Griser tout le monde éteint l’image."
+ },
+ {
+  "id": "visages-un-couleur",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Un seul visage en couleur, celui qui compte.",
+  "reponse": "à nuancer",
+  "raisons": "",
+  "note": "dépend du contexte : si on veut dire que lui est sélectionné c'est bon, sinon non",
+  "lecture": "La différence de traitement doit vouloir dire « sélectionné »."
+ },
+ {
+  "id": "liste-tuiles-couleurs",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Une carte par ligne, une couleur d’icône par ligne.",
+  "reponse": "à nuancer",
+  "raisons": "",
+  "note": "privilégier d'autres icônes pour ce genre de chose, comme celle que je tiens ; problème d'export : l'ombre est sur la plaque extérieure alors qu'elle doit être sur le blanc intérieur",
+  "lecture": "Prendre le petit carré blanc ; ombre sur le blanc."
+ },
+ {
+  "id": "liste-tuiles-grises",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Une carte par ligne, icônes toutes grises.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "",
+  "lecture": "Forme en cause, pas la couleur."
+ },
+ {
+  "id": "liste-tuiles-une-couleur",
+  "quiz": "Quiz 2 (15/12)",
+  "serie": "Tags, visages et listes",
+  "situation": "Une carte par ligne, icônes toutes de la même couleur.",
+  "reponse": "ça dépend",
+  "raisons": "",
+  "note": "",
+  "lecture": "Forme en cause, pas la couleur."
+ }
+]

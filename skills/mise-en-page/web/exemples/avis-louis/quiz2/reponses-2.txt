@@ -1,0 +1,39 @@
+- hero-actuel : non [pourquoi : Trop gros]
+- hero-80 : ça dépend (Le problème du truc là, c'est que les trucs par-dessus sont trop gros. Il y a aussi un problème avec la barre noire. Je ne veux jamais mettre la barre noire que tu as ajoutée qui n'existe nulle part.)
+- hero-65 : pas répondu (Donc la taille de l'illustration c'est 946 en largeur)
+- hero-large-textes-normaux : ça dépend (c'est mieux mais je ne veux pas un élément gros comme ça dans le hero)
+- hero-large-sans-relief : oui
+- hero-interface-entiere : ça dépend (trop d'infos sur le screen mais montrer le produit c'est ok, il faut que ça fasse bien 946 de largeur avec les colonnes, que ça respecte ça)
+- hero-telephone : oui (c'est bien, mais pour le hero, comme c'est une illustration isolée, c'est souvent mieux de mettre un vrai téléphone, avec des emplacements de téléphone blancs à côté)
+- hero-schema-marque : non (pas assez d'éléments)
+- hero-sans-visages : non (problème de taille, et sinon pas assez d'infos)
+- hero-une-seule-info : non (pas assez d'infos)
+- hero-interface-plus-carte : non
+- couleurs-actuel : non
+- couleurs-bleu-seul : non (manque de couleur)
+- couleurs-bleu-et-onde : oui
+- couleurs-orange-seul : oui
+- couleurs-deux : non
+- couleurs-aucune : non [pourquoi : Trop vide, trop triste]
+- icones-relief-et-ronds : pas répondu (le mieux c'est de ne pas changer le style des icônes entre les trucs et de garder le même ; le plus adapté pour ce genre de chose est celui que je sélectionne sur Figwright [petit carré blanc 6245:466] ; les ronds c'est souvent pour des connexions avec des trucs extérieurs)
+- icones-meme-forme : non
+- icones-milieu-seul : non
+- icones-aucune : non
+- icones-logo-et-trait : non
+- icones-carte-seule : non [pourquoi : Trop vide, trop triste]
+- barre-grise : pas répondu (non, ça ne respecte pas la DA, je n'apprécie pas du tout, la barre grise n'a pas de sens)
+- barre-aucune : non
+- trace-contours : non
+- trace-cable : ça dépend (c'est mieux mais trop simple, surtout trop basique)
+- colonnes-barres-couleur : ça dépend
+- colonnes-neutres : ça dépend (si on veut varier les couleurs, ne pas le mettre tout le temps en bleu)
+- agenda-barres-plusieurs : pas répondu (c'est chargé mais ça dépend de l'illustration : dézoomé comme ça, beaucoup trop d'infos ; zoomé et positionné sur le côté, où c'est coupé, ça va)
+- agenda-barres-une : non
+- tags-tous-bleus : oui
+- tags-un-bleu : oui
+- tags-texte-simple : ça dépend [pourquoi : Trop vide, trop triste]
+- visages-gris : non
+- visages-un-couleur : pas répondu (dépend du contexte : si on veut dire que lui est sélectionné c'est bon, sinon non)
+- liste-tuiles-couleurs : pas répondu (privilégier d'autres icônes pour ce genre de chose, comme celle que je tiens ; problème d'export : l'ombre est sur la plaque extérieure alors qu'elle doit être sur le blanc intérieur)
+- liste-tuiles-grises : ça dépend
+- liste-tuiles-une-couleur : ça dépend

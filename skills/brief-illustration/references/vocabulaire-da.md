@@ -34,12 +34,13 @@ Un seul objet mis en volume par illustration.
 Toujours se demander : **cette icône est-elle un détail, un acteur, ou un vrai outil ?**
 | Niveau | Pièce | Quand | Couleur |
 |---|---|---|---|
+| **Par défaut (R56)** | **petit carré blanc** (6245:466) ; web `il.carre(...)` | icône d'une carte, d'une rangée, d'une liste, d'un écran ; le même partout dans l'image | gris foncé, ou l'accent de l'illustration |
 | **Détail** | pastille plate (6264:409, modèle vide 6267:724) | ligne d'un menu, d'une liste, d'un document, d'un calcul | icône grise #333, la même pour toutes (R31) |
-| **Acteur important, relié** | tuile d'icône complète (6110:778), logo masqué, icône Heroicons par-dessus | les agents, les services, les étapes clés qu'on relie entre eux | **icône en couleur, une couleur par acteur** (orange, vert, violet, bleu, rose…) (R37) |
+| **Objet posé seul sur le fond** (rare) | tuile à plaque (6110:778) ; web `il.tuile(contenu, x, y, taille, couleur)` | un seul objet important hors de toute carte | l'accent de l'illustration (R55) |
 | **Vrai outil connu, protagoniste** | tuile de logo en relief (6110:771) | Gmail, Slack, l'agenda… quand l'outil est au cœur de l'idée ; les secondaires à 30 % | couleurs du vrai logo |
 | **Vrai outil, simple mention** | pastilles de logo 18 px (6175:436), ou le logo dans une pastille plate | une source citée dans une ligne, un « via Gmail » | couleurs du vrai logo, en petit |
-| **« Branché à tout »** | rangée de logos bombés (6175:437) | montrer l'éventail des intégrations | couleurs des logos |
-| **Le produit lui-même** | pastille de marque (6110:767), marque seule (6175:441) | le produit au centre ; seule lueur bleue permise, dessous | DA/Bleu |
+| **« Branché à tout », un canal, un élément séparé** | ronds bombés (6175:437), en rangée ou un seul ; web `il.rond(contenu, x, y)` | l'éventail des intégrations, d'où vient une demande (WhatsApp, mail) | couleurs des logos, ou icône |
+| **Le produit lui-même** | pastille de marque (6110:767), marque seule (6175:441) | le produit **est le sujet** de l'image : au centre, grand, tout passe par lui (R47). Jamais en petit repère « fait par l'IA » : écrire le nom | DA/Bleu |
 
 Jamais une icône nue (R21). Jamais d'avatar inventé (rond pastel + logo, E45). Un numéro **ou** une icône, pas les deux (R6).
 
@@ -60,7 +61,10 @@ Les liens et leurs ronds passent **toujours sous** les cartes et les tuiles (R26
 | **Pilule blanche à pastille** (6245:461) | un état ou résultat posé **à côté** d'un objet, hors interface |
 | **Pilule de statut IA** (6110:773, sans marque 6175:428) | « l'agent prépare… » : un travail en cours |
 | **Anneau de pourcentage** (6110:779) | une progression précise (86 %, pas 100 %) |
-| **Surlignage pastel** d'une ligne | la ligne qui compte dans un document (bleu pâle, orange pâle) |
+| **Surlignage pastel** de quelques mots | seulement dans un vrai texte à lire, où ces mots se perdraient (R46) ; pas dans un message d'une ligne |
+
+## 5 bis. Les étiquettes du trait et les lueurs (sections)
+Étiquette d'état (6110:774) et lueurs rouge / bleue de la section L24 (6182:52) : autour d'un même trait, étiquettes toujours par deux, lueurs seulement si les deux côtés s'opposent. Quand et pourquoi : R50.
 
 ## 6. Les contrôles : l'utilisateur garde la main
 | Pièce | Quand |
@@ -90,7 +94,7 @@ Avatars photo fond sable (6175:438, discrets) ou fond couleur (6175:439, mis en 
 
 ## 11. La couleur : où, combien
 - **Les grandes surfaces restent neutres** : sable, blanc, beige (R29).
-- **La couleur vit dans les petites pièces** : les icônes des tuiles d'acteurs (une couleur chacune), les logos d'outils, un tag, le curseur (vert DA, ou orange, rose), le segment actif bleu, un surlignage pastel.
+- **La couleur vit dans les petites pièces** : les icônes (l'accent de l'illustration, R55), les logos d'outils, un tag, le curseur (vert DA, ou orange, rose), le segment actif bleu, un surlignage pastel.
 - **Un seul accent « allumé »** : la chose qui prouve le bénéfice. Le reste de la couleur est de la micro-couleur qui donne de la vie, pas un deuxième point focal.
 - Le **bleu** est pour la marque, l'action principale et ce qui est validé. Le **vert** pour le curseur, l'interrupteur activé et la connexion verte (rare). Le **rouge** pour une alerte réelle, une seule.
 

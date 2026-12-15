@@ -43,7 +43,7 @@ Rendus : `illu_02A.png`, `illu_04A.png` (pages `illu_02A.html`, `illu_04A.html`)
 | C · La séance protégée | pendant la séance | caché → mis en avant | mise en avant | état | la carte « Séance en cours » | la note « votre avis » | non |
 
 ## 4. Variante A : Flux autour de Rendo (recommandée)
-**Référence** (hero imposé, avant la Nappe) : `C:/Users/louis/.claude/skills/mise-en-page/references/heros/img/hero-6359-50.jpg` (Brandwise). Structure seulement : ni violet, ni points, ni barre de logos.
+**Référence** (hero imposé, avant la Nappe) : `~/.claude/skills/mise-en-page/references/heros/img/hero-6359-50.jpg` (Brandwise). Structure seulement : ni violet, ni points, ni barre de logos.
 | id | Proportions | Ce qu'on reprend | Ce qu'on adapte à la largeur | Ce qu'on laisse |
 |---|---|---|---|---|
 | hero-6359-50 | bande ≈ 1260 × 340 sous les boutons | l'agent au centre, pilules inclinées qui arrivent à gauche, pilules traitées à droite, lignes qui convergent, éléments lointains estompés aux bords | 960 × 440 : 3 demandes / 2 rendez-vous + 1 estompé ; la barre verticale devient le seul lien actif vers la carte « Pour vous » en haut | logos de réseaux sociaux, halo violet, barre verticale dégradée, fond à points, barre de logos clients |
@@ -116,7 +116,7 @@ Rendus : `illu_02A.png`, `illu_04A.png` (pages `illu_02A.html`, `illu_04A.html`)
 | C · La carte par-dessus | pendant | caché → mis en avant | superposition | transformation | la carte Rendo | le rendez-vous déposé | non |
 
 ## 4. Variante A : L'agenda du cabinet (recommandée)
-**Référence** (Nappe) : `C:/Users/louis/.claude/skills/brief-illustration/references/banque-nappe/img/figma-35-02.jpg` (« View work your way », ClickUp). Retirées vérifiées (figma-05-03, figma-06-05) ; pas une de celles prises sur Nodal ; utilisée une fois (Délesto 03-A).
+**Référence** (Nappe) : `~/.claude/skills/brief-illustration/references/banque-nappe/img/figma-35-02.jpg` (« View work your way », ClickUp). Retirées vérifiées (figma-05-03, figma-06-05) ; pas une de celles prises sur Nodal ; utilisée une fois (Délesto 03-A).
 | id | Proportions | Ce qu'on reprend | Ce qu'on adapte | Ce qu'on laisse |
 |---|---|---|---|---|
 | figma-35-02 | ≈ 778 × 753, presque carrée | fenêtre qui entre par le bas, rangée d'onglets de vue (une active), colonnes sur fond gris clair, cartes blanches empilées, dernière colonne coupée par le bord | 4 jours visibles + le 5e coupé ; fenêtre entière (pour ne pas couper son ombre) avec un fondu en bas à la place de la coupe ; l'espace du titre accueille Rendo | dégradé violet, titre et texte, avatars, sous-tâches, icônes de drapeau |

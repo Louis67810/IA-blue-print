@@ -4645,7 +4645,7 @@
   "hauteur": 56,
   "rendu": "png",
   "debord": {
-   "gauche": 0.0,
+   "gauche": 24,
    "haut": 0.0,
    "largeur_totale": 104,
    "hauteur_totale": 161

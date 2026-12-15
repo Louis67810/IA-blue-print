@@ -34,7 +34,7 @@ Une section qui n'existe pas encore : `s.html(fragment)` avec les classes du sys
 1. **Flux normal.** Flex et grid ; jamais `position:absolute` pour placer du contenu. L'absolu ne sert qu'aux décors (tuiles, lumières, jointures) et à l'intérieur des illustrations du kit.
 2. **Responsive de 320 à 1440.** Typo en `clamp()`, grilles qui passent à une colonne (bento et cartes sous 760 px, pied en 2 puis 1 colonne), menu burger sous 1000 px. Une grande illustration ne descend pas sous son échelle mini sur téléphone : elle est recadrée sur son foyer (`hero(..., echelle_mini=.6, foyer=x)`), ses textes restent lisibles. Contrôle aux trois largeurs à chaque livraison.
 3. **Un seul appel principal**, le même texte partout (nav, hero, appel final : 2 à 4 fois). Toute autre action est un bouton secondaire (un au plus par section, jamais deux fois le même) ou un lien. `Site` refuse un deuxième appel principal ; `verifier()` signale le reste.
-4. **Les traits (modèle botwise.framer.website).** Rails pleins continus sur toute la page claire. Tout trait horizontal est en tirets 3/2 px **d'un bord à l'autre de la fenêtre**. Les traits intérieurs (colonnes, lignes de liste) sont pleins et vont d'un trait horizontal à l'autre. Une grille est encadrée de deux bandes hachurées de 15 px. Jointures de 8 px aux croisements des colonnes avec les bandes, et sur les rails sous la bande du bas. Jamais deux bordures collées.
+4. **Les traits (modèle botwise.framer.website).** Rails pleins continus sur toute la page claire. Tout trait horizontal est **plein**, **d'un bord à l'autre de la fenêtre** (plus de tirets depuis le 13/12, sauf dans le pied). Les traits intérieurs (colonnes, lignes de liste) sont pleins et vont d'un trait horizontal à l'autre. Une grille est encadrée de deux bandes hachurées de 15 px. Jointures de 8 px aux croisements des colonnes avec les bandes, et sur les rails sous la bande du bas. Jamais deux bordures collées.
 5. **FAQ (R7)** : en-tête centré, ligne, colonne de 920 px avec ses deux traits verticaux jusqu'à la ligne de fin ; questions en `<details>`, une ouverte à la fois, la question ouverte sur fond blanc, chevron bleu, rangée de contact en bas (un bouton secondaire, pas d'appel principal).
 6. **Pied (R9)** : un vide de la hauteur d'une section avant le pied sombre (les rails continuent dedans) ; rails sombres, traits intérieurs en tirets, la ligne du bas va d'un rail à l'autre. Pas d'appel principal dans le pied.
 7. **Animations sobres** : titres h1/h2 lettre par lettre (flou 10 px → net, 10 px plus bas, 18 ms entre lettres), blocs en fondu + glissement de 16 px + flou 6 px, chevron des boutons qui sort à droite pendant qu'une copie entre par la gauche, fond du bouton principal qui passe au bleu ; à l'origine : glissement de 18 px à l'entrée à l'écran (décalée de 90 ms entre voisins), boutons qui se soulèvent, flèche qui avance, FAQ qui se déplie. Tout est coupé si l'utilisateur a réduit les animations, et tout reste visible sans JS.
@@ -54,9 +54,9 @@ La v1 avait été réécrite à l'œil : boutons de 46 px au lieu de 47, nav de 
 
 ## Relevé du site de base en ligne (botwise.framer.website, 12/12, 3e tour)
 Louis veut un rendu « aussi propre que le site ». Relevé au DOM et au pixel (Playwright) puis reporté dans le système :
-- **Traits horizontaux** : tous en tirets #D6D0C8, 3 px de trait / 2 px de vide, sur toute la largeur de la fenêtre (0 → 1440), jamais arrêtés aux rails. Classe `.trait` (l'ancienne `.trait-plein` est gardée comme alias).
+- **Traits horizontaux** : tous pleins, #D6D0C8 (plus de tirets depuis le 13/12), sur toute la largeur de la fenêtre (0 → 1440), jamais arrêtés aux rails. Classe `.trait` (l'ancienne `.trait-plein` est gardée comme alias).
 - **Rails** : #D6D0C8 plein, continus de la nav au pied (`.page::before`) ; le décor du hero n'a plus ses propres rails.
-- **Bande** (« In-Section » du site) : 15 px, tirets en haut et en bas d'un bord à l'autre, hachures « \ » fines (10 % d'encre) seulement entre les rails.
+- **Bande** (« In-Section » du site) : 15 px, traits pleins en haut et en bas d'un bord à l'autre, hachures « \ » fines (10 % d'encre) seulement entre les rails.
 - **Jointures** (« Variant 1 » du site) : 8 × 8, blanc, mêmes 4 ombres grises ; au croisement des colonnes avec les bandes (haut et bas), et sur les deux rails juste sous la bande du bas.
 - **Boutons** : 47 px, padding 12/16 (12/13/12/18 avec icône), Inter 500 15 px −0,3 px ; icône chevron plein 22 px. Survol : principal #1A1A1A → bleu, reflet intérieur qui s'éteint ; secondaire #EEEAE6 avec trait #D6D0C8 → #E5E1DC ; l'icône sort à droite et sa copie entre par la gauche (`.btn__icone`, deux SVG).
 - **Apparitions** : les titres arrivent lettre par lettre (opacité 0, translateY 10 px, blur 10 px → net) ; `site.js` découpe h1/h2 en `.mot > .l`, garde `aria-label`, ne coupe jamais un mot. Coupé si animations réduites.
@@ -65,7 +65,7 @@ Louis veut un rendu « aussi propre que le site ». Relevé au DOM et au pixel (
   - `forme='souligne'` (par défaut, Botwise) : liens à gauche après le logo, survol et lien actif en bleu avec une barre de 2 px dessous.
   - `forme='pastille'` (Figma « Règles de design », nœud 6360:4827, landing Nodal) : liens dans une gélule sable au centre (#F4F2EF, trait #F0ECE9, rayon 41, 53 px, 6 px autour), liens 8 / 16 px avec 5 px entre eux (37 px de texte à texte), **pastille blanche** de 39 px (ombres 0 2 2 rgba(0,0,0,.10) + 0 1 1 rgba(0,0,0,.05)) sous le lien actif. Au survol (et au clavier), la pastille **glisse** sous le lien visé en 0,45 s puis revient au lien de la section lue ; en haut de page elle est sous le premier lien. Logo à 47 px du rail, boutons à 31 px, « Se connecter » #EFEBE7 trait #EBE5E0. Sans JS, le lien actif porte la pastille lui-même. Sous 1000 px : menu burger normal, sans gélule.
   - Choisir `pastille` pour une marque produit / SaaS sobre, 3 à 5 liens courts ; `souligne` quand il y a plus de texte dans les liens ou pour coller au site Botwise.
-- **FAQ / appel** : trait en tirets pleine largeur sous l'en-tête et en fin de FAQ ; tirets pleine largeur au-dessus et au-dessous de la boîte d'appel.
+- **FAQ / appel** : trait plein pleine largeur sous l'en-tête et en fin de FAQ ; traits pleins pleine largeur au-dessus et au-dessous de la boîte d'appel.
 
 ## Composant : fenêtre de navigateur (`site.Fenetre`)
 Source : Figma « Règles de design », nœud 6360:4795 (« Fenêtre de site (6075:389) », 754 × 435). Sert à montrer une vidéo, une capture, une illustration du kit ou du HTML dans un faux navigateur (hero, case de bento, section libre).
@@ -90,6 +90,16 @@ s.hero(titre, texte, badge='…', illustration=resa, boutons=False)   # ou s.htm
 - Carte blanche rayon 20, trait #EBE5E0 ; 3 colonnes : qui (sable) · mois · créneaux. Jours ouvrés dans les `semaines` à venir, fériés fixes français exclus, jour choisi en pastille noire, créneau choisi en bleu, créneaux qui arrivent en cascade.
 - Parcours : jour → créneau → « Continuer » → nom + e-mail pro → « C'est réservé » + récapitulatif → « Changer de créneau ». Rien n'est envoyé : sans `action`, c'est une démo locale (le dire au client) ; avec `action`, on part vers son outil avec `date` et `heure`.
 - Sous 900 px : « qui » passe en bandeau ; sous 600 px : une colonne, créneaux en grille de 3.
+
+## Avant / après (L24) et étapes à onglets (L20), 15/12
+```python
+s.avant_apres('journee', 'Titre', surtitre='…', texte='…',
+    avant=dict(etiquette='Sans Rendo', titre='…', texte='…', illustration=a),                    # 570 × 395
+    apres=dict(etiquette='Avec Rendo', icone='check-circle', titre='…', texte='…', illustration=b),
+    lumieres=True, etiquettes=True)      # deux outils, pas des obligations ; pas de lueur sans étiquettes, lumieres=False si les côtés ne s'opposent pas (R50)
+s.etapes('mise-en-route', 'Titre', [dict(icone='link', onglet='Brancher', titre='…', texte='…', illustration=None), …], illustration=il, auto=6, barre='bas')   # auto : avance seul, la barre se remplit ('bas', 'fond', 'icone') ; une illustration par étape possible ; 569 × 442
+```
+La case de droite des étapes est colorée, donc fermée (`case--fermee`) : objets et ombres s'arrêtent au bord. Mettre la même classe sur toute case libre (`s.html`) qui a sa propre couleur (R51).
 
 ## Gabarit : article de blog SEO (`s.article`, 13/12)
 Hero famille 5 (« spécial ») : pas de visuel, le contenu est le sujet. Ordre de page : `nav(..., actif='Blog')` → `article(...)` → `faq(...)` → `appel(...)` → `pied(...)`.

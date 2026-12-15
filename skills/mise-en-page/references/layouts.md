@@ -157,7 +157,7 @@ Statut : version 1 (16/11/2026). Louis enrichira les « pour / contre » et les 
 
 ### L24 · Avant / après sur une même ligne
 - **Idée** : le problème puis la solution.
-- **Structure** : en-tête centré → 2 cases 570 séparées par un trait, la marque au centre ; chaque case : illustration 570 × 395 + titre 20 + texte 17 centrés ; étiquette d'état (« Problème » / « Solution »).
+- **Structure** : en-tête centré → 2 cases 570 séparées par un trait ; chaque case : illustration 570 × 395 + titre 20 + texte 17 centrés ; étiquettes blanches sur le trait (« Problème » / « Solution », « Sans X » / « Avec X ») et lueurs rouge / bleue hachurées qui partent du trait. En web : `s.avant_apres(...)`, les deux s'enlèvent. Quand les prendre : R50 ; les deux images doivent se distinguer floutées : R49.
 - **Pour** : le contraste explique tout seul.
 - **Contre** : utiliser une seule fois ; l'« avant » ne doit pas être mis en valeur (R8 de brief-illustration).
 - **Source** : T `probleme-solution` 6001:671. Densité moyenne.

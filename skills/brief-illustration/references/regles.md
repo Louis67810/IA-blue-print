@@ -131,7 +131,7 @@ Dans la DA, elle n'existe que comme infobulle sur un point précis (courbe, barr
 Posé sur le coin bas-droit de sa cible. La cible passe à l'état actif (inversée en noir, ou bleu plein). L'étiquette de prénom est à droite et en dessous.
 
 ### R18. Tailles de texte (O8), des repères
-Pour un cadre de 569 px : titre d'une ligne 14 à 16 px ; texte secondaire gris 10 à 12 px ; micro-détail 9 à 10 px ; un chiffre clé peut monter jusqu'à environ 36 px. Pas de titre à 18 ou 20 px. Estimations à l'œil, donc des repères.
+Pour un cadre de 569 px : titre d'une ligne 14 à 16 px ; texte secondaire gris 10 à 12 px ; micro-détail 9 à 10 px ; un chiffre clé peut monter jusqu'à environ 36 px. Pas de titre à 18 ou 20 px. **Sauf dans un hero** (R48), où les textes sont peu nombreux et grands. Ces repères parlent de la taille **affichée** : une case de bento montrée à 0,67 demande des textes d'environ 1,5 fois plus grands dans le dessin. Estimations à l'œil, donc des repères.
 
 ### R19. Texte concret, une ligne forte et une ligne grise (O9)
 Préférer un texte crédible (un nom, un numéro de commande, une durée) à un mot générique (« Accueil », « Fiche »). Structure : une ligne forte, une ligne grise dessous. **Nuance** : seulement quand l'élément a besoin d'un texte (R3, test d'utilité). Concret ne veut pas dire plus long.
@@ -189,12 +189,13 @@ Louis a réuni dans Figma une banque de téléphones de tous types (écran verro
 **[06/12]** Pas par défaut : seulement dans des cas précis. Le cas validé : une section « comment ça marche » / processus avec les **iPhones réalistes**, où l'on met les rayons de lumière **derrière, dans les cases**. Pour les textures de fond et la lumière, « ça dépend du truc » : se demander à chaque fois si le cas s'y prête, et le dire dans le brief.
 Pour les sections « processus » (étapes), on peut utiliser **le système des lumières** (barres de lumière de `illustration-systeme/motifs/TEXTURES.md`) sous le contenu, pour relier visuellement les étapes ou pour poser le décor. Cela ne contredit pas l'interdit de la lueur au milieu d'une illustration : la lumière est un **décor de section**, jamais un halo sur un objet.
 
-### R29. Plus de micro-couleurs (nuancé le 06/12)
+### R29. Plus de micro-couleurs (nuancé le 06/12, limité le 15/12 par R54 et R55)
 **[06/12]** Louis est d'accord, mais pas trop : sur 6019:357, la zone des appels en a peut-être un peu trop. Varier la dose d'une illustration à l'autre.
 Pour ajouter du détail sans ajouter d'éléments : de **petites touches de couleur** (pastille d'état, coche, point de statut, surlignage, avatar pastel, trait fin). Plus qu'avant. **Nuance avec R20** : les grandes surfaces restent neutres ; c'est le **nombre de petites touches** qui augmente, pas la taille des aplats.
 
 ## [05/12/2026] Tags et icônes d'interface
 ### R30. Les tags d'état : ceux de la banque, jamais refaits
+> **[15/12]** Plusieurs tags bleus sont permis quand plusieurs choses sont vraiment réglées (R55, carnet `tags-tous-bleus`).
 Un état ou un statut écrit dans une illustration (« Payée », « Relancée », « En attente », « Occupé », « Validé »…) se pose avec **un tag de la banque de Louis** (section « tag », page `6261:549`, nœud `6264:216`, voir `../../illustrateur/references/banque.md`). On ne fabrique jamais un autre tag ou une autre pastille d'état. Les coches aussi viennent de ces tags.
 - **Le plus courant : le tag gris.** Avec le **rond qui tourne** pour ce qui est en cours ou en attente (relance envoyée, en attente, occupé, en cours) ; avec la coche grise ou le point gris pour le reste.
 - **Bleu** : rare, seulement quand c'est **validé** (payé, confirmé, signé), avec la coche bleue.
@@ -202,6 +203,7 @@ Un état ou un statut écrit dans une illustration (« Payée », « Relancée �
 - Ne pas confondre avec R11 : R11 refuse les étiquettes de récap ajoutées par réflexe (« ×3 », « 3 clics ») ; R30 dit quelle forme prend un **état réel**.
 
 ### R31. Icônes d'interface : pastille plate au trait
+> **[15/12] Remplacée par R56** (petit carré blanc) ; la pastille plate ne reste que sous 24 px environ.
 Quand une icône est un **détail à l'intérieur** d'une interface, d'un document, d'une liste ou d'une statistique (la ligne d'un calcul, un type de message, une rangée), elle se pose dans la **pastille ronde plate** de Louis (`6264:409` : rond 32 px sable #F3F0ED, sans ombre ni contour, icône de 16 px au trait #333333). L'icône est une icône **Heroicons au trait (outline)**, jamais pleine (solid) ; les SVG sont dans `../illustrateur/references/heroicons/` (08/12 : aucune autre bibliothèque). Seul bleu d'accent : `#4FB4F2`.
 - Les tuiles bombées à grosse ombre (6110:778, tuile d'icône) sont gardées pour les icônes qui **sont** un sujet : la fonction ou la fonctionnalité qu'on montre, un objet posé seul dans l'illustration. Dans une interface, elles chargent tout.
 - Une icône de couleur différente par ligne (orange, violet, vert) est à éviter dans ce cas : toutes au même gris.
@@ -218,6 +220,7 @@ Les textes d'une illustration sont en **Inter Tight**, comme le site modèle (su
 
 ## [06/12/2026] Retours de Louis sur la page Règles (série 8)
 ### R33. Téléphones : deux représentations seulement
+> **[15/12]** Dans un hero, c'est toujours le vrai iPhone, avec ses emplacements pâles (R48), même si la section suivante commence à se voir en bas de l'écran.
 Il n'existe que deux façons de dessiner un téléphone :
 1. **Le téléphone de style DA** (6110:784 : bord beige, écran blanc arrondi, dessiné comme les autres pièces).
 2. **L'iPhone réaliste** (une image à bord métal : 6251:386, scène 6248:257). Les téléphones pâles posés à côté (scène 6248:257) sont **possibles, pas obligatoires**.
@@ -247,6 +250,7 @@ Toujours faire attention au coin corné (R24, E37) : c'est l'erreur qui revient.
 ## Retours du 06/12 (après les 3 illustrations Nodal v2)
 
 ### R37. Les éléments importants qu'on relie : la tuile d'icône en couleur
+> **[15/12] Remplacée par R56 et R55** : petit carré blanc, un accent par illustration.
 Quand des éléments **importants** sont reliés entre eux (des agents, des outils branchés, les acteurs de l'illustration), on n'utilise pas la pastille plate grise : on prend la **tuile d'icône complète de la banque, le composant 6110:778** (DA / Objet / Tuile d'icône, fiche 6110:629, celui avec le logo Facebook) : plaque à contour dégradé et ombres intérieures, anneau, tuile blanche à plusieurs ombres. **On ne change que l'icône à l'intérieur** : masquer le logo (calque « SVGRepo_iconCarrier ») et poser par-dessus une icône Heroicons au trait **en couleur**, centrée.
 - **Pas la version simplifiée** (plaque 6245:449 + pastille 6245:450) : elle est trop pauvre à côté (erreur du 06/12).
 - C'est plus propre et ça met ces éléments en valeur.
@@ -268,10 +272,10 @@ Le téléphone de style DA (6110:784) contient un cadre blanc arrondi (« Frame 
 
 ## Retours du 07/12 (Louis a corrigé les 3 illustrations Nodal v4 dans Figma)
 
-### R41. Trois façons de poser une icône, selon sa place
+### R41. Trois façons de poser une icône, selon sa place (remplacée sur les points 1 et 2 par R56, le 15/12)
 Louis a refait les icônes des v4. La règle se lit d'après **où est l'icône** :
 1. **Les éléments séparés et importants** (posés seuls, reliés entre eux, en haut d'un schéma : les agents, les outils qu'on branche) : le **rond blanc à ombres** (modèle Louis `6295:411` dans 04-B v4 : rond 38 px, blanc, rayon 100, padding 10, ombres beiges en couches, icône Heroicons au trait **en couleur** de 18 px). Louis l'utilise rarement, il faut **beaucoup plus** le prendre dans ce cas. Il remplace la tuile d'icône de R37 pour ces éléments.
-2. **Les fonctionnalités rangées dans un ensemble** (rangées d'une liste, cartes empilées, chaque ligne est une fonction) : la **tuile d'icône 6110:778** (modèle Louis `6295:501` dans 04-D v4 : tuile 54 px, logo masqué, icône au trait en couleur de 20 px, soit ≈ 38 % de la tuile, plus grosse qu'avant).
+2. **Les fonctionnalités en rangées séparées** (cartes empilées, chaque rangée est sa propre carte ; pas les lignes d'une liste dans une seule carte, refusé le 15/12, R53) : la **tuile d'icône 6110:778** (modèle Louis `6295:501` dans 04-D v4 : tuile 54 px, logo masqué, icône au trait en couleur de 20 px, soit ≈ 38 % de la tuile, plus grosse qu'avant).
 3. **Les détails à l'intérieur d'une carte** (lignes d'un document, d'un tableau, d'une réponse) : la **pastille plate grise** (R31 : rond #F3F0ED, icône au trait **grise**). **Jamais d'icône en couleur dans une carte** : c'était l'erreur de 04-B v4 (icônes d'agents orange, vert, violet dans les lignes de la réponse).
 
 ### R42. Les liens d'un vers plusieurs : un seul tracé, aux coins arrondis
@@ -291,8 +295,104 @@ Un tag n'a pas une taille fixe (18 px de haut partout). Il **s'agrandit avec la 
 Suivre la structure de la référence (E50) ne veut pas dire reprendre **chaque** élément. Pour chaque élément de l'image, se demander : **est-il utile à notre idée ?** et **comment le dire dans le style de la DA ?** Certains éléments, repris tels quels, ne vont pas avec le style : les remplacer par la pièce de la DA qui joue ce rôle, ou les enlever. Dans le tableau « De l'image à notre illustration », une colonne dit « on garde ? » avec la raison.
 
 ### R46. Surligner l'info clé dans l'interface (11/12)
-Louis aime les **textes surlignés** de la fenêtre de notes (Section 1, `6019:267`) et veut qu'on s'en serve **beaucoup plus**, toujours **dans une interface** (notes, document, liste, message, tableau) et dans le même contexte que là-bas : une bande derrière quelques mots qui fait ressortir l'info qui prouve le bénéfice, sans ajouter d'objet.
+Louis aime les **textes surlignés** de la fenêtre de notes (Section 1, `6019:267`) **dans le même contexte que là-bas** : un **vrai texte qu'on lit** (notes, compte rendu, contrat, mail long), où quelques mots prouvent le bénéfice et se perdraient sans la bande.
+- **Corrigé le 15/12** : « beaucoup plus » a donné un surlignage dans une illustration sur deux (Rendo). Ce n'est pas une décoration ni une façon de marquer l'info clé par défaut. **La question** : y a-t-il autour assez de texte pour que ces mots s'y perdent ? Si la carte fait une ou deux lignes, la taille, la place ou un tag suffisent. Sur une page entière, la plupart des illustrations n'en ont pas.
 - Couleurs : **sable `#F1DCC6`** (par défaut) ou **indigo `#828CF7` à 28 %** (une deuxième info, d'un autre type). Bande de 16 px de haut pour un texte de 11,5 px, qui commence 3 px avant la première lettre.
-- Un ou deux surlignages par illustration, sur des **mots**, jamais une ligne entière à chaque ligne. C'est une des micro-couleurs de R29.
+- **[avis]** Oui : un mot clé dans un long texte ; ce que l'IA vient de repérer dans un document (clause d'un contrat). Non : un message d'une ou deux lignes ; le sous-titre d'une carte.
+- Quand il a sa place : un seul passage, sur des **mots**, jamais une ligne entière à chaque ligne. C'est une des micro-couleurs de R29.
 - La même fenêtre donne aussi le **double contour** (feuille blanche à ombre de carte, posée sur un cadre fin `#D6D0C8`), l'**onglet actif** blanc bordé et le **bouton « + Notes »** sable : ce sont maintenant des pièces de la banque (`fenetre-de-notes`, `feuille-double-contour`, `onglet-actif`, `bouton-plus-notes`).
 - Web : `.surligne-sable`, `.surligne-indigo`, texte de liste `.t-liste` (`illustrateur/web/kit.css`).
+
+---
+
+## Retours de Louis du 15/12/2026 (site Rendo)
+Ce sont des questions à se poser, pas des quotas. Les cas limites (ombres, étiquettes, lueurs) ont été jugés par Louis sur 26 images (oui / non) ; ses réponses sont intégrées ci-dessous, marquées **[avis]**.
+
+### R47. Le rond lumineux (pastille de marque) est un objet central, pas une signature
+La pastille 6110:767 a un halo, un relief, une lueur : c'est la pièce la plus forte de la banque. Elle veut dire « **tout passe par lui** ». Elle a donc sa place quand le produit **est le sujet** de l'image : au centre, assez grande, et le reste s'organise autour d'elle.
+- **La question** : si je retire la pastille, l'illustration s'écroule-t-elle ? Oui : elle est à sa place. Non : elle est décorative, l'enlever.
+- Ce n'est pas un repère « fait par l'IA ». Pour dire qui agit dans une interface : le **nom écrit** (« Répondu par Rendo »), un tag, un avatar de personne en face, ou rien (le titre de la section le dit déjà). Jamais en petit à côté d'un nom, d'un message ou d'un rendez-vous.
+- **[avis]** Oui : seule et grande au centre, reliée à ce qui l'entoure ; posée au-dessus d'un écran et **reliée à lui par un câble**. Non : au milieu d'une carte pour dire « c'est fait », même centrée. Ce qui compte est donc qu'elle **agisse sur quelque chose** (un lien la relie à ce qu'elle fait marcher), pas seulement qu'elle soit au milieu. Un état « fini » se dit avec un tag ou une coche de la banque.
+- Sur une page, une illustration la porte, souvent celle qui explique le système. Les autres montrent **le résultat chez le client**.
+- À éviter : Rendo v1, pastille dans 4 illustrations sur 8, jusqu'à 4 fois dans le même agenda.
+
+### R48. Le hero : large, calme, des tailles d'interface, assez d'infos
+Réécrite le 15/12 après le quiz 2 (11 heros jugés). La v1 était un fouillis de petites cartes, la v2 un objet énorme : **les deux sont refusées**, et « une seule info » ou « un simple schéma » aussi (« pas assez d'éléments »).
+- **Largeur : 946 px**, soit 10 colonnes sur 12 de la grille. L'objet remplit cette largeur et s'aligne sur elle ; rien ne sort sur les côtés. Un téléphone est plus étroit, mais la scène (téléphone et emplacements pâles) occupe les 946 px.
+- **Une seule grande carte posée à plat**, et tout vit dedans. Pas d'élément grossi posé par-dessus, pas de bande qui déborde. Pourquoi : un élément plus fort que le reste concurrence le titre de la page.
+- **Tailles d'interface** : texte courant 15 à 18 px, le plus gros vers 20 px, tags vers 13-14 px (repère : `hero-large-sans-relief`, le « oui »).
+- **Assez d'infos** : repère 3 à 6 éléments vrais (des personnes avec leur visage, un état, une heure). Les visages comptent : sans eux, « pas assez d'infos ».
+- **Montrer le produit est permis**, allégé : peu de rendez-vous et de textes. Pas d'écran complet avec une carte posée devant.
+- **Téléphone** : le hero est une illustration isolée, donc **vrai iPhone** (R33) avec des emplacements de téléphone pâles de chaque côté (scène 6248:257) ; web `il.iphone(...)`.
+- **Le test** : si l'œil va à l'illustration avant le titre, elle est trop forte ; si on peut la décrire avec un seul mot, elle est trop vide.
+- **Jamais** : la barre noire verticale « heure actuelle » (inventée, elle n'existe nulle part dans la DA).
+
+### R49. Avant / après : on voit la différence sans lire
+Deux écrans au même cadrage, même fond blanc, mêmes lignes, où seuls des mots changent : vus vite, ce sont deux fois la même image, et la section ne sert à rien. Le changement doit être **de forme**.
+- Choisir un contraste qui change la silhouette : beaucoup → un seul, en vrac → rangé, qui déborde → vide, éparpillé → réuni, morceaux gris → une carte nette.
+- Garder **un lien** entre les deux (le même sujet, le même objet transformé) pour qu'on comprenne que c'est la même situation ; pas le même écran.
+- L'avant reste lisible et un peu pesant, sans être mis en valeur (R8) ; l'après est plus simple que l'avant, avec moins d'objets.
+- **Le test** : flouter les deux images. Si on ne sait plus laquelle est laquelle, changer d'idée.
+
+### R50. Les lueurs rouge / bleue et les étiquettes du trait (L24)
+La section 6182:52 a deux outils qui servent l'opposition : les **étiquettes** blanches qui se rejoignent sur le trait du milieu, et la **lueur** rouge (problème) ou bleue (solution) qui part de ce trait. En web : `s.avant_apres(...)`.
+- **Étiquettes** : elles **nomment les deux côtés d'un même trait**. **[avis]** Oui : sans / avec, les autres outils / nous, et aussi deux côtés qui ne s'opposent pas (« Pour vous » / « Vos patients »). Non : une étiquette seule sur une case, pour dire « Nouveau » ou « Étape 1 ». Elles vont toujours par deux.
+- **Lueurs** : quand les deux côtés s'opposent vraiment (un mal, un mieux). **[avis]** Toujours **les deux ensemble** (rouge et bleue) et **avec les étiquettes** : la lueur part d'elles. Non : lueurs sans étiquettes, lueur bleue seule, lueur dans une case de bento. Deux côtés qui ne s'opposent pas : étiquettes sans lueurs. Elles renforcent un contraste déjà visible (R49), elles ne le remplacent pas.
+- Ni l'un ni l'autre n'est automatique : un avant / après peut s'en passer. Trois formes possibles : rien, étiquettes seules, étiquettes et lueurs. Les envisager à chaque fois, et dire en une phrase pourquoi on les prend ou pas.
+- L'illustration laisse libres environ 130 × 75 px en haut, contre le trait.
+
+### R51. Dans la case ou hors de la case : où s'arrête l'ombre
+**La question : la case a-t-elle sa propre matière ?**
+- **« Coupé par le bord » (R54) ne vaut que dans une case fermée.** Dans une case ouverte ou un hero, l'agenda est entier mais réduit à quelques rendez-vous, ou se fond.
+- **Case fermée** : elle a sa couleur de fond, un cadre ou des coins arrondis. C'est une boîte : rien n'en sort, ni objet, ni ombre. **[avis]** L'objet peut être coupé par le bord de la case (un écran qui descend plus bas) : c'est bon. Une ombre qui passe sur un fond d'une autre couleur fait une tache. En web : classe `case--fermee` (déjà posée par `s.etapes`).
+- **Case ouverte** : même fond que la page, seulement des traits. **[avis]** L'ombre passe librement **par-dessus les traits**, y compris celui du bas : la couper au trait est refusé. L'**objet**, lui, reste dans sa case : il ne dépasse pas sur le trait ni chez la voisine. Garder un peu d'air pour que l'ombre ne salisse pas un texte.
+- **Pas de case** (hero) : ombre libre, jamais coupée net.
+- Le brief dit pour chaque emplacement : fermée, ouverte ou sans case.
+
+### R52. Le téléphone se pose avec son outil
+En web, `il.telephone(...)` : heure, date, notification, contenu. La caméra et les marges sont calculées. Ne jamais poser un texte à la main sur l'écran (Rendo v1 : date collée à la caméra, heure écrite deux fois, boutons écartés, bas coupé net). Dans Figma, mêmes repères : rien au-dessus de 17 px sous la caméra, marges égales à gauche et à droite, l'heure une seule fois, un bas qui se fond ou que la case coupe.
+
+### R53. Penser aux tuiles et aux ronds bombés
+Les deux pièces choisies par Louis (tuile d'icône 6110:778, ronds bombés 6175:437) étaient presque jamais prises : en web elles étaient figées avec leur logo. Elles acceptent maintenant toute icône ou tout logo : `il.tuile(contenu, …)` et `il.rond(contenu, …)`.
+> **Limité le 15/12 au soir par R56** : dans une carte, une rangée ou une liste, l'icône est le petit carré blanc. La tuile à plaque devient rare, le rond dit « service extérieur ».
+- **Tuile** : rare, un seul objet important posé sur le fond.
+- **Rond** : un outil connu, un canal (d'où vient la demande), une rangée d'intégrations : **une connexion avec l'extérieur**.
+- **[avis]** Oui : tuiles reliées au résultat (les fonctions importantes) ; rangée de ronds pour les intégrations ; un rond seul sur le coin d'une carte pour dire d'où vient l'info. Non : une tuile en couleur devant chaque ligne d'une liste **dans une même carte** (là, petit carré blanc, R56). Les rangées qui sont chacune une carte séparée : petit carré blanc (R56).
+- La pastille plate grise reste pour les petits détails **dans** une carte. Avant de livrer : si tout est en cartes blanches et pastilles grises, quel élément mériterait une tuile ou un rond ? Parfois aucun.
+
+## Retours de Louis du 15/12/2026, au soir (site Rendo v2)
+Réussite à garder en tête : la paire avant / après (« Le soir, il ne reste rien à rappeler ») est « beaucoup, beaucoup mieux ». Un tas gris contre une rangée en couleur : **la couleur y veut dire quelque chose** (réglé).
+
+### R54. Les barres colorées : seulement dans un calendrier
+Dans un agenda, la barre de couleur a un sens : elle range les rendez-vous par type, comme dans les vrais calendriers. Ailleurs (une carte seule, des colonnes qui ne sont pas un agenda, une liste), c'est un trait décoratif qui ne dit rien : ne pas en mettre.
+- **La question** : si quelqu'un demande « que veut dire cette couleur ? », y a-t-il une réponse ? Sinon, l'enlever.
+- Une barre **grise** ne vaut pas mieux (« n'a pas de sens, ne respecte pas la DA »). La barre noire de l'heure actuelle non plus (R48).
+- **Dans un agenda**, garder plusieurs couleurs (une seule enlève leur sens), mais **zoomer** : quelques rendez-vous lisibles, l'agenda posé sur un côté et coupé par le bord. Une semaine entière en petit a « beaucoup trop d'infos ».
+- À éviter : Rendo v2, 03-B, la barre orange à gauche de « Vendredi, 16 h ».
+
+### R55. Peu de couleurs dans une illustration, et la même chose dessinée pareil
+Rendo v2, 03-A avait en même temps une tuile orange, une onde orange sur fond pêche, un tag bleu, un logo vert et des tags gris : l'œil ne sait plus où aller. Chaque pièce était permise seule ; c'est **l'addition** qui ne va pas.
+- **Une couleur d'accent par illustration, posée à deux ou trois endroits qui vont ensemble** (la voix et le résultat ; le curseur et le tag). Louis dit oui à tout bleu et oui à tout orange : c'est l'unité qui plaît. Non à deux couleurs qui ne se répondent pas.
+- **Ni quatre couleurs, ni zéro** : sans couleur, c'est « trop vide, trop triste » ; avec une seule petite touche, « manque de couleur ». Corriger un trop-plein ne veut pas dire tout passer en gris.
+- **Valeurs** : bleu `#4FB4F2`, orange `#F0803C` (onde `#E1975E` sur pêche `#F6E6D6`), violet `#9747FF` (celui des tags), vert `#22B45E`. Le segment actif d'un câble, l'icône et le tag du résultat peuvent prendre l'accent, même si ce n'est pas le bleu. Le tag orange de la banque est ocre et jure avec l'orange : dans une image orange, garder le tag **gris** (c'est le « oui » de Louis). *Tag du résultat en violet ou en vert : notre lecture, pas encore jugée par Louis.*
+- **Varier l'accent d'une illustration à l'autre** sur la page : pas toujours le bleu. Les tags bleus « réglé » restent permis, un ou plusieurs s'il y a plusieurs résultats réglés.
+- Ne comptent pas comme accents : les **visages** en couleur (les laisser en couleur ; griser veut dire « pas sélectionné », donc seulement s'il y en a un de choisi) et les barres d'un agenda (R54).
+- **La même chose garde le même dessin** : un appel n'est pas une tuile en relief dans une carte et un rond plat dans la carte d'à côté. Changer de forme veut dire changer de sens.
+- R29 (plus de micro-couleurs), R30 (tags) et R53 (tuiles) ne s'additionnent pas : choisir.
+
+### R56. L'icône par défaut : le petit carré blanc (6245:466)
+Choisi par Louis le 15/12 (sélection Figma), après avoir refusé les ronds, les tuiles à plaque, les mélanges et l'absence d'icônes dans des rangées.
+- **Dans une carte, une rangée, une liste, un écran** : petit carré blanc en léger relief, icône Heroicons au trait dedans. Web : `il.carre(...)`, ou `il.carre_flux(...)` dans une rangée en flex. Figma : cloner `6245:466`.
+- **Le même pour toutes les icônes de l'image**, dans la carte principale comme dans celles d'à côté. Pourquoi : changer de forme fait croire à un sens différent. La taille suit la carte.
+- **L'icône dedans** : gris foncé, ou l'accent de l'illustration (R55). Pas une couleur par ligne.
+- **Rond blanc** : réservé à une **connexion avec l'extérieur** (WhatsApp, Gmail, agenda branché), avec **son logo**. Un simple appel ou message de patient n'a pas de logo : carré blanc. **Tuile à plaque** (6110:778) : rare, un seul objet posé sur le fond.
+- **L'ombre est sur le carré blanc**, jamais sur la plaque autour (défaut d'export corrigé dans le kit le 15/12).
+- **Le contour autour du carré est transparent** (brun à 14 %, `rgba(125,104,86,.14)`, 3,66 px pour un carré de 26), jamais une couleur fixe : en `#F6F1EE` il disparaissait sur le fond sable. Il doit se voir sur blanc, sable et couleur. Même idée pour tout contour ou plaque posé sur des fonds différents.
+- La pastille plate grise (R31) reste pour un détail minuscule (moins de 24 px environ), où le relief serait illisible.
+
+### R57. Ne pas laisser de traînée de cartes, ne pas faire trop basique non plus
+« Déplacer sans aller-retour » : les contours répétés entre l'ancienne et la nouvelle place sont refusés, avec ou sans barre. Le câble entre les deux places est « mieux, mais trop basique ».
+- Montrer un déplacement par **son contexte** : un morceau d'agenda zoomé où la place de départ est en creux et la nouvelle est prise, la personne avec son visage, l'état.
+- Plus largement, deux objets et un lien ne font pas une illustration : il faut la scène autour (R4, R8).
+- **La leçon du quiz 2** : enlever ce qui gêne ne suffit presque jamais. Les versions épurées ont été refusées presque autant que les versions chargées. On **remplace** par quelque chose de juste.
+- **Deux cases voisines ne partagent ni la mécanique ni la silhouette** : Rendo v3, deux agents avaient chacun dessiné « trois visages reliés à une carte », côte à côte. Quand plusieurs agents dessinent une section, le tableau de série leur attribue à l'avance la composition et la référence de chaque case, pas seulement l'accent. Contrôle : regarder la section entière réduite, pas les images une par une.

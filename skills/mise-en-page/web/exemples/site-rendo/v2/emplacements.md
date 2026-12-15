@@ -1,0 +1,14 @@
+# Emplacements · landing Rendo, v2 (15/12/2026)
+Rendo : agent IA qui répond aux patients et tient l'agenda des cabinets de santé indépendants (kinés, ostéos, dentistes, orthophonistes). Textes exacts des sections : `../contenu.md`. Dates : mardi 15 décembre 2026 = aujourd'hui. Aucun chiffre de résultat, aucun client réel.
+
+| Code | Où | Taille | Case | Titre et texte voisins | Bénéfice | Le lecteur se projette |
+|---|---|---|---|---|---|---|
+| 02-A | Hero, sous les boutons, famille 4 | 960 × 440 | sans case, posée sur le décor du hero, sans fond | « Votre agenda se tient pendant que vous soignez. » | Les demandes des patients se règlent sans moi | « Je finis ma séance sans avoir décroché. » |
+| 03-A | Bento 2 × 2, affichée à ≈ 0,67 | 569 × 597 | ouverte (même fond que la page) | « Il répond à chaque appel » · Au téléphone ou par message, le patient obtient un créneau, même quand vous êtes en séance. | Aucun patient ne tombe sur le répondeur | « Le téléphone sonne pendant que je soigne, je n'ai pas à lâcher mon patient. » |
+| 03-C | Bento 2 × 2, affichée à ≈ 0,67 | 569 × 597 | ouverte | « Les rappels partent seuls » · Chaque patient reçoit un rappel avant sa séance, sans que personne au cabinet n'y pense. | Les patients n'oublient plus leur séance | « Mon patient arrive à l'heure, il a eu son rappel la veille. » |
+| 04-A | Étapes à onglets, commune aux 3 onglets (Brancher, Régler, Laisser faire) | 569 × 442 | fermée (fond sable creux) | « Il s'installe dans votre agenda » · Rendo travaille dans l'agenda que le cabinet utilise déjà. | Rien à changer dans mes habitudes | « C'est mon agenda de d'habitude, et il se remplit. » |
+| 05-A | Avant / après, côté « Sans Rendo » | 570 × 395 | ouverte ; étiquette en haut à droite contre le trait | « Une pile de messages » · Entre deux séances, les appels manqués s'accumulent et se rappellent le soir, un par un. | (l'avant) | « C'est exactement mes fins de journée. » |
+| 05-B | Avant / après, côté « Avec Rendo » | 570 × 395 | ouverte ; étiquette en haut à gauche contre le trait | « Une journée déjà réglée » · Chaque appel a eu sa réponse et demain est prêt : il ne vous reste que vos patients. | Le soir est à moi | « Je ferme le cabinet et je pars. » |
+| 03-B | Bento 2 × 2, affichée à ≈ 0,67 | 569 × 597 | ouverte | « Déplacer sans aller-retour » · Un patient veut changer d’heure ? Rendo lui propose une autre place et met l’agenda à jour. | Un changement d'heure se règle sans échange de messages | « Le rendez-vous a bougé tout seul dans mon agenda. » |
+| 03-D | Bento 2 × 2, affichée à ≈ 0,67 | 569 × 597 | ouverte | « Les trous se remplissent » · Une annulation libère une place ? Rendo la propose aux patients qui attendent un créneau. | Une annulation ne fait pas un trou dans ma journée | « Ma place de 14 h est déjà reprise. » |
+| 03-C-tel | Autre version de 03-C, **sur le téléphone du patient** (demande du client) | 569 × 597 | ouverte | comme 03-C | comme 03-C | comme 03-C |

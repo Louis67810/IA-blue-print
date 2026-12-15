@@ -2,13 +2,14 @@ import os, sys, runpy
 B = os.path.expanduser('~/.claude/skills/mise-en-page/web/site')
 sys.path.insert(0, B); import site_web as site
 ICI = os.path.dirname(os.path.abspath(__file__))
-LOT = {'02-A': 'lot2', '04-A': 'lot2', '05-A': 'lot3', '05-B': 'lot3'}
+TEL = 'telephone' in sys.argv            # python construit.py telephone -> index-telephone.html
+LOT = {'02-A': 'v3/hero-tel' if TEL else 'v3/hero-carte', '04-A': 'v2/a', '03-A': 'v3/a', '03-C-tel': 'v3/a', '05-A': 'v2/c', '05-B': 'v2/c', '03-B': 'v3/b', '03-D': 'v3/b'}
 _cache = {}
 def illu(code):          # 02-A, 03-A … 05-B : variable `il` du script de l'illustrateur, lancé dans son dossier
     if code not in _cache:
         d = os.path.join(ICI, LOT.get(code, 'lot1')); f = os.path.join(d, f"illu_{code.replace('-', '')}.py")
         old = os.getcwd(); os.chdir(d)
-        try: _cache[code] = runpy.run_path(f, run_name='illu')['il']
+        try: _cache[code] = (sys.path.insert(0, d), runpy.run_path(f, run_name='illu'))[1]['il']
         finally: os.chdir(old)
     return _cache[code]
 
@@ -29,9 +30,9 @@ s.hero('Votre agenda se tient pendant que vous soignez.',
        'Rendo répond à vos patients, tient votre agenda et ne vous dérange que pour ce qui demande votre avis.',
        badge='Agent IA pour cabinets de santé',
        secondaire=('Voir une démo', '#demo'),                    # lien de la démo à fournir (vidéo ou prise de rendez-vous)
-       illustration=illu('02-A'),                                 # 960 × 440, posée à sa largeur réelle
+       illustration=illu('02-A'),                                 # 946 × 440, posée à sa largeur réelle
        decor=True,                                                # un seul arrière-plan : tuiles + lumières
-       echelle_mini=.6, foyer=480)                               # foyer : x (px) donné par l'illustrateur (Rendo ou la carte « votre avis »)
+       echelle_mini=.85 if TEL else .72, foyer=473 if TEL else 480)                               # foyer : x (px) donné par l'illustrateur (Rendo ou la carte « votre avis »)
 
 
 s.bento('ce-quil-fait', surtitre='Ce qu’il fait', titre='Ce que Rendo fait à votre place',
@@ -45,7 +46,7 @@ s.bento('ce-quil-fait', surtitre='Ce qu’il fait', titre='Ce que Rendo fait à 
                illustration=illu('03-B')),
           dict(icone='bell', etiquette='Rappels', titre='Les rappels partent seuls',
                texte='Chaque patient reçoit un rappel avant sa séance, sans que personne au cabinet n’y pense.',
-               illustration=illu('03-C')),
+               illustration=illu('03-C-tel')),
           dict(icone='queue-list', etiquette='Liste d’attente', titre='Les trous se remplissent',
                texte='Une annulation libère une place ? Rendo la propose aux patients qui attendent un créneau.',
                illustration=illu('03-D')),
@@ -59,87 +60,16 @@ ETAPES = [('link', 'Brancher', 'Étape 01', 'Branchez votre agenda',
            'Durée des séances, jours d’ouverture, ce qui doit vous remonter : il suit vos choix.'),
           ('phone', 'Laisser faire', 'Étape 03', 'Retournez à vos patients',
            'Il répond aux appels et aux messages. Vous ne voyez que ce qui demande votre avis.')]
-onglets = ''.join(
-    f'<button class="et__onglet" role="tab" id="et-o{i}" aria-controls="et-p{i}" aria-selected="{str(i == 0).lower()}">'
-    f'{site.icone(ic, 18)}{site.e(lib)}</button>' for i, (ic, lib, *_r) in enumerate(ETAPES))
-panneaux = ''.join(
-    f'<div class="et__panneau" role="tabpanel" id="et-p{i}" aria-labelledby="et-o{i}"{"" if i == 0 else " hidden"}>'
-    f'<p class="etiquette">{site.e(n)}</p><h3 class="h3 et__titre">{site.e(t)}</h3><p class="texte">{site.e(x)}</p></div>'
-    for i, (_ic, _l, n, t, x) in enumerate(ETAPES))
-s.html(f'''
-<section class="grille-section etapes" id="mise-en-route">
-  <header class="entete" data-anim><p class="surtitre">Mise en route</p>
-    <h2 class="h2">Il s’installe dans votre agenda</h2>
-    <p class="chapo">Pas de nouveau logiciel à apprendre : Rendo travaille dans l’agenda que le cabinet utilise déjà.</p></header>
-  <div class="bande" aria-hidden="true"></div>
-  <div class="c et" data-anim>
-    <div class="et__onglets" role="tablist" aria-label="Étapes de mise en route">{onglets}</div>
-    <div class="et__carte">
-      <div class="et__texte">{panneaux}</div>
-      <div class="et__illu">{s._illu(illu('04-A'))}</div>
-    </div>
-    <i class="jointure" style="left:50%;top:0"></i><i class="jointure" style="left:50%;top:100%"></i>
-  </div>
-  <div class="bande" aria-hidden="true"></div>
-  <style>
-    .et{{display:flex;flex-direction:column}}
-    .et__onglets{{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--trait)}}
-    .et__onglet{{display:flex;align-items:center;gap:8px;height:70px;padding:0 28px;border:0;background:none;cursor:pointer;
-      font:500 18px/1.2 var(--police);letter-spacing:-.02em;color:var(--texte)}}
-    .et__onglet+.et__onglet{{border-left:1px solid var(--trait)}}
-    .et__onglet svg{{color:var(--bleu)}}
-    .et__onglet[aria-selected=true]{{background:rgba(79,180,242,.05);color:var(--encre)}}
-    .et__carte{{display:grid;grid-template-columns:1fr 1fr}}
-    .et__texte{{padding:60px 40px}}
-    .et__titre{{margin-top:14px;font-size:28px}} .et__panneau .texte{{margin-top:12px;max-width:420px}}
-    .et__illu{{border-left:1px solid var(--trait);background:var(--sable-creux)}}
-    @media (max-width:760px){{.et__onglets,.et__carte{{grid-template-columns:1fr}} .et__onglet+.et__onglet{{border-left:0;border-top:1px solid var(--trait)}}
-      .et__illu{{border-left:0;border-top:1px solid var(--trait)}} .et>.jointure{{display:none}}}}
-  </style>
-  <script>
-    document.querySelectorAll('.et__onglet').forEach(function(b){{ b.addEventListener('click', function(){{
-      document.querySelectorAll('.et__onglet').forEach(function(o){{ o.setAttribute('aria-selected', o === b) }});
-      document.querySelectorAll('.et__panneau').forEach(function(p){{ p.hidden = p.id !== b.getAttribute('aria-controls') }});
-    }}) }});
-  </script>
-</section>''')
+s.etapes('mise-en-route', 'Il s’installe dans votre agenda',
+         [dict(icone=ic, onglet=o, titre=ti, texte=x) for ic, o, _n, ti, x in ETAPES], illustration=illu('04-A'),
+         surtitre='Mise en route', texte='Pas de nouveau logiciel à apprendre : Rendo travaille dans l’agenda que le cabinet utilise déjà.')
 
-
-def case(cote, pilule, titre, texte, code):
-    return (f'<article class="case aa__case aa__case--{cote}" data-anim>'
-            f'<div class="case__illu">{s._illu(illu(code))}</div>'
-            f'<div class="case__texte"><h3 class="h3">{site.e(titre)}</h3><p class="texte">{site.e(texte)}</p></div></article>')
-s.html(f'''
-<section class="grille-section aa" id="journee">
-  <header class="entete" data-anim><p class="surtitre">Votre journée</p>
-    <h2 class="h2">Le soir, il ne reste rien à rappeler</h2>
-    <p class="chapo">Quand vous fermez le cabinet, les demandes de la journée sont déjà réglées.</p></header>
-  <div class="bande" aria-hidden="true"></div>
-  <div class="grille grille--2" style="--col:2">
-    <div class="aa__pilules" aria-hidden="true"><span class="aa__pilule">Sans Rendo</span><span class="aa__pilule aa__pilule--apres">Avec Rendo</span></div>
-    <div class="grille__cases">
-      {case('avant', 'Sans Rendo', 'Une pile de messages',
-            'Entre deux séances, les appels manqués s’accumulent et se rappellent le soir, un par un.', '05-A')}
-      {case('apres', 'Avec Rendo', 'Une journée déjà réglée',
-            'Chaque appel a eu sa réponse et demain est prêt : il ne vous reste que vos patients.', '05-B')}
-    </div>
-    <div class="grille__joints" aria-hidden="true"><i class="jointure" style="left:50%;top:0"></i><i class="jointure" style="left:50%;top:100%"></i></div>
-  </div>
-  <div class="bande" aria-hidden="true"></div>
-  <style>
-    .aa .grille{{position:relative}}
-    .aa__pilules{{position:absolute;left:50%;top:24px;transform:translateX(-50%);display:flex;z-index:2}}
-    .aa__pilule{{display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:100px 0 0 100px;background:var(--blanc);
-      font:500 13px/1 var(--police-mono);text-transform:uppercase;color:var(--texte-2);box-shadow:0 1px 1px rgba(0,0,0,.08)}}
-    .aa__pilule--apres{{border-radius:0 100px 100px 0;color:var(--bleu);border-left:1px solid var(--trait)}}
-    .aa__case .case__texte{{align-items:center;text-align:center}}
-    .aa__case .case__illu{{height:auto;padding:76px 0 0}}         /* l'image commence sous les pilules, 570 × 395 à 100 % */
-    .aa__case .case__illu .illu-case{{width:100%}}
-    .aa__case--avant .case__illu{{opacity:.85}}                    /* l'avant n'est pas mis en valeur (R8) ; l'illustrateur l'éteint déjà */
-    @media (max-width:760px){{.aa__pilules{{display:none}} .aa .jointure{{display:none}}}}
-  </style>
-</section>''')
-
+s.avant_apres('journee', 'Le soir, il ne reste rien à rappeler',
+              avant=dict(etiquette='Sans Rendo', titre='Une pile de messages', illustration=illu('05-A'),
+                         texte='Entre deux séances, les appels manqués s’accumulent et se rappellent le soir, un par un.'),
+              apres=dict(etiquette='Avec Rendo', titre='Une journée déjà réglée', icone='check-circle', illustration=illu('05-B'),
+                         texte='Chaque appel a eu sa réponse et demain est prêt : il ne vous reste que vos patients.'),
+              surtitre='Votre journée', texte='Quand vous fermez le cabinet, les demandes de la journée sont déjà réglées.')
 
 s.faq('faq', titre='Vos questions avant d’essayer',
       texte='Ce qu’il faut savoir avant de brancher l’agenda de votre cabinet.',
@@ -180,5 +110,5 @@ s.pied(titre='Le téléphone sonne, Rendo répond.',
 
 print(s.verifier())     # attendu : [] — appel principal 5 fois (nav, hero, FAQ, appel, pied) ; secondaires tous différents :
                         # « Voir une démo », « Écrire à l’équipe », « Lire les questions »
-s.ecrire(os.path.join(ICI, 'index.html'))
-s.captures(os.path.join(ICI, 'captures'))   # 1440, 900, 390 : rien ne déborde, menu mobile, FAQ, onglets de 04
+s.ecrire(os.path.join(ICI, 'index-telephone.html' if TEL else 'index.html'))
+s.captures(os.path.join(ICI, 'captures-telephone' if TEL else 'captures'))   # 1440, 900, 390 : rien ne déborde, menu mobile, FAQ, onglets de 04

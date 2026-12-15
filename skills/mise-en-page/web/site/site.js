@@ -193,6 +193,41 @@
   if ('ResizeObserver' in window) { const ro = new ResizeObserver(es => es.forEach(e => echelle(e.target))); cases.forEach(c => ro.observe(c)); }
   else { cases.forEach(echelle); addEventListener('resize', () => cases.forEach(echelle)); }
 
+  // étapes à onglets (L20)
+  d.querySelectorAll('.et').forEach(s => {
+    const on = [...s.querySelectorAll('.et__onglet')];
+    const choisir = b => {
+      const p = b.getAttribute('aria-controls');
+      on.forEach(o => { o.setAttribute('aria-selected', o === b); o.tabIndex = o === b ? 0 : -1; });
+      s.querySelectorAll('.et__panneau').forEach(x => { x.hidden = x.id !== p; });
+      s.querySelectorAll('.et__vue[data-etape]').forEach(x => { x.hidden = x.dataset.etape !== p; if (!x.hidden && !calme) { x.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'cubic-bezier(.2,.7,.2,1)' }); window.Anim && x.querySelectorAll('.illu').forEach(Anim.rejouer); } });
+      if (!calme) s.querySelectorAll('.et__panneau:not([hidden])').forEach(x => x.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 400, easing: 'cubic-bezier(.2,.7,.2,1)' }));
+    };
+    // avance seule : la barre de l'onglet se remplit, puis on passe au suivant. Survol ou clavier = pause, clic = la main à la personne.
+    if (s.dataset.auto && !calme) {
+      const D = +s.dataset.auto * 1000; let q = null, vue = false, survol = false, fini = false;
+      const lancer = () => {
+        const b = on.find(o => o.getAttribute('aria-selected') === 'true'), pl = b.querySelector('.et__plein'), an = b.querySelector('.et__anneau circle');
+        q = s.dataset.barre === 'icone' ? an.animate([{ strokeDasharray: '0 100' }, { strokeDasharray: '100 100' }], { duration: D, fill: 'both' })
+          : pl.animate([{ transform: 'scaleX(0)' }, { transform: 'none' }], { duration: D, fill: 'both' });
+        q.onfinish = () => { q.cancel(); choisir(on[(on.indexOf(b) + 1) % on.length]); lancer(); };
+        etat();
+      };
+      const etat = () => { if (!q || fini) return; vue && !survol ? q.play() : q.pause(); };
+      s.arreterAuto = () => { fini = true; if (q) { q.onfinish = null; q.cancel(); q = null; } s.classList.add('et--main'); };
+      s.addEventListener('mouseenter', () => { survol = true; etat(); }); s.addEventListener('mouseleave', () => { survol = false; etat(); });
+      s.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) { survol = true; etat(); } }); s.addEventListener('focusout', () => { survol = false; etat(); });
+      new IntersectionObserver(es => { vue = es[es.length - 1].isIntersecting; if (vue && !q && !fini) lancer(); else etat(); }, { threshold: .4 }).observe(s);
+    }
+    on.forEach((b, i) => {
+      b.addEventListener('click', () => { s.arreterAuto && s.arreterAuto(); choisir(b); });
+      b.addEventListener('keydown', ev => {
+        const k = { ArrowRight: 1, ArrowLeft: -1 }[ev.key]; if (!k) return; s.arreterAuto && s.arreterAuto();
+        const n = on[(i + k + on.length) % on.length]; choisir(n); n.focus();
+      });
+    });
+  });
+
   // FAQ : une question ouverte à la fois, ouverture et fermeture en douceur
   d.querySelectorAll('.faq__item').forEach(item => {
     const sum = item.querySelector('summary'), corps = item.querySelector('.faq__reponse');
