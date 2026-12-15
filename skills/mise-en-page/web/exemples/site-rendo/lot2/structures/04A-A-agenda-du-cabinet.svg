@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="442" viewBox="0 0 569 442" font-family="Inter Tight, Inter, sans-serif">
+<rect width="569" height="442" fill="#F7F5F3"/>
+<path d="M284 66V104" fill="none" stroke="#4FB4F2" stroke-width="2"/>
+<circle cx="284" cy="34" r="28" fill="#fff" stroke="#D6D0C8"/><text x="318" y="38" font-size="11" fill="#333">Rendo</text>
+<g><rect x="24" y="104" width="520" height="326" rx="14" fill="#fff" stroke="#D6D0C8"/><text x="34" y="122" font-size="11" fill="#333">Fenêtre · Agenda du cabinet</text></g>
+<text x="46" y="172" font-size="10" fill="#333">Jour   [Semaine]   Mois</text>
+<g><rect x="40" y="200" width="118" height="240" rx="12" fill="#F3F0ED" stroke="#ECE7E1"/><text x="50" y="218" font-size="11" fill="#333">Lun. 12</text></g>
+<g><rect x="164" y="200" width="118" height="240" rx="12" fill="#F3F0ED" stroke="#ECE7E1"/><text x="174" y="218" font-size="11" fill="#333">Mar. 13</text></g>
+<g><rect x="288" y="200" width="118" height="240" rx="12" fill="#F3F0ED" stroke="#ECE7E1"/><text x="298" y="218" font-size="11" fill="#333">Mer. 14</text></g>
+<g><rect x="412" y="200" width="118" height="240" rx="12" fill="#F3F0ED" stroke="#ECE7E1"/><text x="422" y="218" font-size="11" fill="#333">Jeu. 15</text></g>
+<g><rect x="46" y="258" width="106" height="54" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="56" y="276" font-size="11" fill="#333">9:00 Bilan</text></g>
+<g><rect x="46" y="320" width="106" height="54" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="56" y="338" font-size="11" fill="#333">14:30 ◉</text></g>
+<g><rect x="170" y="258" width="106" height="54" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="180" y="276" font-size="11" fill="#333">8:30</text></g>
+<g><rect x="294" y="258" width="106" height="54" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="304" y="276" font-size="11" fill="#333">9:15 ◉</text></g>
+<g><rect x="294" y="320" width="106" height="54" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="304" y="338" font-size="11" fill="#333">11:00</text></g>
+<g><rect x="418" y="258" width="106" height="54" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="428" y="276" font-size="11" fill="#333">10:00</text></g>
+<g><rect x="418" y="320" width="106" height="54" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="428" y="338" font-size="11" fill="#333">15:45 ◉</text></g>
+<g><rect x="160" y="323" width="126" height="82" rx="18" fill="#fff" stroke="#4FB4F2"/><text x="170" y="341" font-size="11" fill="#333">FOCAL 10:30 Bilan ortho [Posé par Rendo]</text></g>
+<text x="30" y="438" font-size="10" fill="#707070">◉ = petite marque Rendo ; le reste est identique aux rendez-vous du cabinet ; fondu en bas.</text>
+</svg>

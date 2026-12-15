@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 395" width="570" height="395" font-family="Inter Tight, Inter, sans-serif">
+<rect width="570" height="395" fill="#F7F5F3"/>
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset=".76" stop-color="#F7F5F3" stop-opacity="0"/><stop offset="1" stop-color="#F7F5F3"/></linearGradient></defs>
+<rect x="34" y="26" width="502" height="420" rx="18" fill="#fff" stroke="#D6D0C8"/>
+<text x="60" y="64" font-size="16" font-weight="600" fill="#1A1A1A">Mardi, 18 h 30</text>
+<text x="184" y="64" font-size="12" fill="#707070">Fin de journée au cabinet</text>
+<rect x="58" y="92" width="206" height="370" rx="12" fill="#fff" stroke="#E5E0DA"/>
+<text x="74" y="122" font-size="14" fill="#1A1A1A">À rappeler</text>
+<path d="M280 92 H529 M280 92 V462" stroke="#E5E0DA" fill="none"/><rect x="280" y="92" width="249" height="370" fill="#fff" stroke="#E5E0DA"/>
+<text x="296" y="122" font-size="14" fill="#1A1A1A">Demain · mercredi</text>
+<text x="296" y="186" font-size="10.5" fill="#707070">9 h</text>
+<rect x="332" y="162" width="197" height="42" rx="10" fill="#fff" stroke="#DCD6CF"/><rect x="346" y="189" width="80" height="6" rx="3" fill="#ECE7E1"/>
+<rect x="454" y="174" width="62" height="18" rx="9" fill="#EEEAE5"/><text x="460" y="187" font-size="9" fill="#707070">À confirmer</text>
+<text x="296" y="236" font-size="10.5" fill="#707070">10 h</text>
+<rect x="332" y="212" width="197" height="42" rx="10" fill="none" stroke="#D6D0C8" stroke-dasharray="4 3"/><text x="346" y="237" font-size="11" fill="#9A948E">Libre</text>
+<text x="296" y="286" font-size="10.5" fill="#707070">11 h</text>
+<rect x="332" y="262" width="197" height="42" rx="10" fill="#fff" stroke="#DCD6CF"/><rect x="346" y="289" width="80" height="6" rx="3" fill="#ECE7E1"/>
+<rect x="454" y="274" width="62" height="18" rx="9" fill="#EEEAE5"/><text x="460" y="287" font-size="9" fill="#707070">À confirmer</text>
+<text x="296" y="336" font-size="10.5" fill="#707070">14 h</text>
+<rect x="332" y="312" width="197" height="42" rx="10" fill="none" stroke="#D6D0C8" stroke-dasharray="4 3"/><text x="346" y="337" font-size="11" fill="#9A948E">Libre</text>
+<text x="296" y="386" font-size="10.5" fill="#707070">15 h</text>
+<rect x="332" y="362" width="197" height="42" rx="10" fill="none" stroke="#D6D0C8" stroke-dasharray="4 3"/><text x="346" y="387" font-size="11" fill="#9A948E">Libre</text>
+<text x="296" y="436" font-size="10.5" fill="#707070">16 h</text>
+<rect x="332" y="412" width="197" height="42" rx="10" fill="#fff" stroke="#DCD6CF"/><rect x="346" y="439" width="80" height="6" rx="3" fill="#ECE7E1"/>
+<rect x="454" y="424" width="62" height="18" rx="9" fill="#EEEAE5"/><text x="460" y="437" font-size="9" fill="#707070">À confirmer</text>
+<rect x="194" y="108" width="62" height="18" rx="9" fill="#EEEAE5"/><text x="200" y="121" font-size="9" fill="#707070">En attente</text>
+<circle cx="88" cy="178" r="16" fill="#F3F0ED"/><text x="112" y="183" font-size="12.5" fill="#595959">Appel manqué</text>
+<circle cx="88" cy="220" r="16" fill="#F3F0ED"/><text x="112" y="225" font-size="12.5" fill="#595959">Message vocal</text>
+<circle cx="88" cy="262" r="16" fill="#F3F0ED"/><text x="112" y="267" font-size="12.5" fill="#595959">Appel manqué</text>
+<circle cx="88" cy="304" r="16" fill="#F3F0ED"/><text x="112" y="309" font-size="12.5" fill="#595959">Appel manqué</text>
+<circle cx="88" cy="346" r="16" fill="#F3F0ED"/><text x="112" y="351" font-size="12.5" fill="#595959">Message vocal</text>
+<circle cx="88" cy="388" r="16" fill="#F3F0ED"/><text x="112" y="393" font-size="12.5" fill="#595959">Appel manqué</text>
+<circle cx="88" cy="430" r="16" fill="#F3F0ED"/><text x="112" y="435" font-size="12.5" fill="#595959">Appel manqué</text>
+<rect width="570" height="395" fill="url(#f)"/>
+<text x="8" y="388" font-size="10" fill="#B0A89F">05A-avant · structure (réf. figma-35-07)</text></svg>

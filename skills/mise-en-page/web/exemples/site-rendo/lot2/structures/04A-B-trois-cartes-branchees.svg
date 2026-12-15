@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="442" viewBox="0 0 569 442" font-family="Inter Tight, Inter, sans-serif">
+<rect width="569" height="442" fill="#F7F5F3"/>
+<g><rect x="30" y="120" width="160" height="200" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="40" y="138" font-size="11" fill="#333">Votre agenda (inchangé)</text></g>
+<g><rect x="205" y="120" width="160" height="200" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="215" y="138" font-size="11" fill="#333">Rendo · vos règles</text></g>
+<g><rect x="380" y="120" width="160" height="200" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="390" y="138" font-size="11" fill="#333">Le patient a son créneau</text></g>
+<path d="M190 220H205 M365 220H380" fill="none" stroke="#4FB4F2" stroke-width="2"/>
+<text x="30" y="420" font-size="10" fill="#707070">Variante B (figma-34-02) : trois cartes côte à côte, reliées.</text>
+</svg>

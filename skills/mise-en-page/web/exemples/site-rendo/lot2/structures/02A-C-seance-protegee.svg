@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Inter Tight, Inter, sans-serif">
+<rect width="960" height="440" fill="#F7F5F3"/>
+<g><rect x="300" y="60" width="360" height="320" rx="18" fill="#fff" stroke="#4FB4F2"/><text x="310" y="78" font-size="11" fill="#333">Carte « Séance en cours · 10:00–10:45 » (double contour)</text></g>
+<g><rect x="60" y="80" width="200" height="52" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="70" y="98" font-size="11" fill="#333">Appel · décroché par Rendo</text></g>
+<g><rect x="60" y="180" width="200" height="52" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="70" y="198" font-size="11" fill="#333">SMS · réglé</text></g>
+<g><rect x="700" y="120" width="200" height="52" rx="12" fill="#fff" stroke="#D6D0C8"/><text x="710" y="138" font-size="11" fill="#333">Rappel parti</text></g>
+<g><rect x="700" y="240" width="200" height="90" rx="12" fill="#fff" stroke="#4FB4F2"/><text x="710" y="258" font-size="11" fill="#333">1 seule note : votre avis</text></g>
+<text x="20" y="430" font-size="10" fill="#707070">Variante C : la séance au centre, protégée ; tout se règle autour, une note attend.</text>
+</svg>
