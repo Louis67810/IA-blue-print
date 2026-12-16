@@ -65,35 +65,27 @@ def suivi():
 
 # ---------------------------------------------------------------------------------------------------------------
 def echange():
-    """04-B · La taille passe de M à L, et L est en stock. Grand sélecteur horizontal, accent violet."""
+    """04-B · La commande de Hugo : on lui trouve la taille L, l'échange est prêt. Une fiche ordinaire, accent violet (R58)."""
     il = kit.Illu(W, H, nom='04-B · Hugo aura sa chemise en L')
-    X, Y, L, HB = 22, 134, 525, 152                     # la bande
-    cx = dict(S=80, M=188, L=346, XL=486)               # centres
-    yc = Y + HB / 2
-    il.html(_b(X, Y, L, HB, 'border-radius:36px;background:#EFEBE7', classe='creux', nom='Bande de tailles'))
-    T = 100
-    il.html(_b(cx['M'] - T / 2, yc - T / 2, T, T, 'border-radius:24px;background:#E6E0D9', classe='creux', nom='Ancienne taille'))
-    # le choix : part de M, arrive sous la grande carte L
-    with il.temps('deplace', t=.7, d=.85, dx=cx['M'] - cx['L']):
-        il.html(_b(cx['L'] - T / 2, yc - T / 2, T, T, 'border-radius:24px;background:#fff;box-shadow:0 10px 22px rgba(96,65,36,.14),0 2px 4px rgba(96,65,36,.08)', nom='Choix'))
-    for k in ('S', 'M', 'L', 'XL'):
-        lettre = _t(k, 40, '#8A8580')
-        if k == 'M': lettre = kit.Illu.bascule(_t(k, 40), lettre, .85)
-        il.html(_b(cx[k] - T / 2, yc - T / 2, T, T, 'display:flex;align-items:center;justify-content:center' + (';opacity:0' if k == 'L' else ''), lettre, nom=k,
-                   attrs='data-a="sort" data-dy="0" data-t="1.55" data-d=".12"' if k == 'L' else ''))   # le petit L s'efface sous le grand
-    # L, bien plus grand
-    GL, GH = 196, 264
-    gx, gy = cx['L'] - GL / 2, yc - GH / 2
-    with il.temps('pop', t=1.6, d=.6, centre=(cx['L'], yc)):
-        il.piece('feuille-double-contour', gx, gy, taille=(GL, GH), nom='Taille choisie')
-        il.html(_b(gx, gy + 26, GL, 150, 'display:flex;align-items:center;justify-content:center', _t('L', 148, style='line-height:150px;letter-spacing:0'), nom='L'))
-    with il.temps('pop', t=2.6, centre=(cx['L'], gy + GH - 46)):
-        il.html(_b(gx, gy + GH - 66, GL, 40, 'display:flex;justify-content:center', il.tag('En stock', 'violet-coche', 2.05), nom='En stock'))
-    # Hugo et sa commande
-    RX, RY, RL, RH = 62, 424, 445, 104
-    il.html(_b(RX, RY, RL, RH, 'border-radius:26px;display:flex;align-items:center;gap:16px;padding:0 22px 0 18px',
-               _visage(0, 68) + f'<div style="flex:1">{_t("Hugo Martin", 24, style="font-weight:600")}{_t("Chemise en lin, commande 1463", 18, GRIS)}</div>'
-               + il.carre_flux('arrows-right-left', 46, VIOLET), 'rangee', 'Hugo et sa commande'))
+    X, Y, L, HB, P = 50, 84, 469, 428, 30
+    il.html(_b(X, Y, L, HB, 'border-radius:28px', classe='carte', nom='Échange'))
+    il.html(_b(X + P, Y + 28, L - 2 * P, 68, 'display:flex;align-items:center;gap:16px',
+               _visage(0, 64) + f'<div>{_t("Hugo Martin", 24, style="font-weight:600")}{_t("Commande 1463", 18, GRIS)}</div>', nom='Hugo'))
+    il.html(_b(X + P, Y + 120, L - 2 * P, 1, 'background:#ECE7E1', nom='Trait'))
+    il.html(_b(X + P, Y + 142, L - 2 * P, 34, 'display:flex;align-items:center', _t('Chemise en lin', 22), nom='Article'))
+    # les tailles : quatre cases ordinaires, le choix glisse de M à L
+    T, G = 88, (L - 2 * P - 4 * 88) / 3; x = [X + P + k * (T + G) for k in range(4)]; ty = Y + 190
+    for k in range(4): il.html(_b(x[k], ty, T, 64, 'border-radius:16px;background:#F3F0ED', nom='Case'))
+    with il.temps('deplace', t=1.0, d=.8, dx=x[1] - x[2]):
+        il.html(_b(x[2], ty, T, 64, f'border-radius:16px;background:#fff;box-shadow:inset 0 0 0 2px {VIOLET},0 3px 8px rgba(96,65,36,.10)', nom='Choix'))
+    for k, n in enumerate(('S', 'M', 'L', 'XL')):
+        a, b = _t(n, 22, GRIS), _t(n, 22)
+        c = b if k not in (1, 2) else kit.Illu.bascule(b, a, 1.1) if k == 1 else kit.Illu.bascule(a, b, 1.6)
+        il.html(_b(x[k], ty, T, 64, 'display:flex;align-items:center;justify-content:center', c if k in (1, 2) else a, nom=n))
+    il.html(_b(X + P, Y + 284, L - 2 * P, 1, 'background:#ECE7E1', nom='Trait'))
+    for k, (icone, txt, av, ap, t) in enumerate((('archive-box', 'Taille L', 'On vérifie', 'En stock', 2.4), ('arrows-right-left', 'Échange', 'En attente', 'Prêt', 3.2))):
+        etat = kit.Illu.bascule(il.tag(av, 'gris-en-cours', 1.6), il.tag(ap, 'violet-coche', 1.6), t, cote='droite')
+        il.html(_b(X + P, Y + 298 + k * 60, L - 2 * P, 56, 'display:flex;align-items:center;gap:16px', il.carre_flux(icone, 42, VIOLET) + f'<span style="flex:1">{_t(txt, 20)}</span>' + etat, nom=txt))
     return il
 
 
@@ -104,14 +96,14 @@ def _codebarres(l, h):
     for i, w in enumerate(larg):
         if i % 2 == 0: r += f'<rect x="{x * k:.2f}" width="{w * k:.2f}" height="{h}"/>'
         x += w
-    return f'<svg width="{l}" height="{h}" viewBox="0 0 {l} {h}" fill="{ENCRE}" style="display:block">{r}</svg>'
+    return f'<svg width="{l}" height="{h}" viewBox="0 0 {l} {h}" fill="#B9B1A8" style="display:block">{r}</svg>'
 
 
 def retour():
     """04-C · L'étiquette de retour de Mehdi, prête et envoyée. Une feuille en hauteur, seule, accent bleu."""
     il = kit.Illu(W, H, nom='04-C · Mehdi a son étiquette')
     il.n = 430                                          # le filtre d'ombre du document porte ce numéro : unique dans la page
-    X, Y, L, HF = 84, 26, 401, 536
+    X, Y, L, HF = 84, 44, 401, 500
     P = 32
     avant, il.calques = il.calques, []
     il.document(X, Y, L, HF, nom='Étiquette de retour')
@@ -124,16 +116,9 @@ def retour():
     il.html(_b(X + P, Y + 238, L - 2 * P, 80, '', _t('Atelier Brume', 22)
                + '<div class="squelette" style="width:230px;height:10px;margin-top:12px"></div><div class="squelette" style="width:160px;height:10px;margin-top:10px"></div>', nom='Adresse'))
     il.html(_b(X + P, Y + 338, L - 2 * P, 58, '', _t('Commande 1458', 22) + _t('Tablier en coton', 20, GRIS), nom='Commande'))
-    il.html(_b(X + P, Y + 416, L - 2 * P, 88, '', _codebarres(L - 2 * P, 88), nom='Code-barres'))
+    il.html(_b(X + P, Y + 416, L - 2 * P, 88, '', _codebarres(150, 40), nom='Code-barres'))
     feuille, il.calques = ''.join(il.calques), avant
-    # La feuille se découvre de haut en bas : une fenêtre à bord fondu descend, son contenu compense et reste en place.
-    # Contourne le kit, qui n'a pas d'effet « découvre ». La fenêtre dépasse l'ombre : rien n'est coupé dans l'image finale.
-    M, HT = 150, H + 330
-    fondu = 'linear-gradient(#000 calc(100% - 90px),transparent)'
-    mvt = 'data-a="deplace" data-t=".15" data-d="1.7"'
-    il.html(f'<div class="p" data-a="monte" data-t=".15" data-dy="46" data-d="1.3" style="left:0;top:0;width:{W}px;height:{H}px;pointer-events:none">'
-            f'<div class="p" {mvt} data-dy="{-HT + 90}" style="left:{-M}px;top:{-M}px;width:{W + 2 * M}px;height:{HT + M}px;overflow:hidden;-webkit-mask-image:{fondu};mask-image:{fondu}">'
-            f'<div class="p" {mvt} data-dy="{HT - 90}" style="left:{M}px;top:{M}px;width:{W}px;height:{H}px">{feuille}</div></div></div>')
+    with il.temps('monte', t=.2, d=.8, dy=28): il.html(feuille)      # la feuille arrive d'un geste ; seul l'état change ensuite
     return il
 
 
@@ -173,8 +158,8 @@ def decision():
     return il
 
 
-ILLUS = {'04-A': (suivi, (.05, .7, 1.5, 2.3, 3.4, 4.9)), '04-B': (echange, (.05, 1.1, 1.5, 1.7, 2.7, 4)),
-         '04-C': (retour, (.1, .7, 1.0, 1.4, 2.0, 3.4)), '04-D': (decision, (.1, 1.1, 1.4, 2.3, 3.15, 4.2))}
+ILLUS = {'04-A': (suivi, (.05, .7, 1.5, 2.3, 3.4, 4.9)), '04-B': (echange, (.05, 1.3, 1.7, 2.2, 2.8, 4)),
+         '04-C': (retour, (.1, .5, 1.1, 2.0, 2.8, 3.6)), '04-D': (decision, (.1, 1.1, 1.4, 2.3, 3.15, 4.2))}
 
 if __name__ == '__main__':
     ici = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'captures'); os.makedirs(ici, exist_ok=True)

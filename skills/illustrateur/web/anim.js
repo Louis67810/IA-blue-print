@@ -34,9 +34,9 @@
       el.querySelectorAll('.courant').forEach(g => this.courant(g, aj));
     }
     courant(g, aj) {
-      const t = n(g, 't', 0), d = n(g, 'duree', 1.4), rep = n(g, 'repos', .8), inf = g.dataset.boucle !== '0', tot = d + rep, sorte = g.dataset.sorte;
+      const t = n(g, 't', 0), d = n(g, 'duree', 1.9), rep = n(g, 'repos', 2), inf = g.dataset.boucle !== '0', tot = d + rep, sorte = g.dataset.sorte;
       const plus = inf ? { iterations: Infinity } : undefined, f = inf ? d / tot : 1, dur = inf ? tot : d;
-      if (sorte === 'trace') g.querySelectorAll('[data-l]').forEach(p => aj(p, [{ strokeDasharray: '0 200', strokeDashoffset: 0 }, { strokeDasharray: '100 200', strokeDashoffset: 0 }], t, d, AR));
+      if (sorte === 'trace' || sorte === 'arc') g.querySelectorAll('[data-l]').forEach(p => aj(p, [{ strokeDasharray: '0 900', strokeDashoffset: 0 }, { strokeDasharray: '100 900', strokeDashoffset: 0 }], t, d, AR));
       else { const m = Math.max(...[...g.querySelectorAll('[data-l]')].map(p => +p.dataset.l)) / 2 + 3;   // part et finit entièrement hors du fil
       g.querySelectorAll('[data-l]').forEach(p => { const l = +p.dataset.l, o = c => l / 2 - c;   // c : centre du segment, 0 à 100
         const va = g.dataset.retour ? [{ strokeDashoffset: o(-m) }, { strokeDashoffset: o(100 + m), offset: f / 2 }, { strokeDashoffset: o(-m), offset: f }, { strokeDashoffset: o(-m) }]
@@ -44,7 +44,7 @@
         if (f === 1) va.pop();
         aj(p, va, t, dur, 'linear', plus); }); }
       const tu = g.parentNode.querySelector('feTurbulence');
-      if (sorte === 'electrique' && tu) this.elec.push([tu, g]);
+      if ((sorte === 'electrique' || sorte === 'arc') && tu) this.elec.push([tu, g]);
     }
     cadrer() { this.elec.forEach(([tu, g]) => { const b = g.getBBox(), fi = tu.parentNode; if (b.width + b.height < 1) return;   // le filtre ne couvre que le fil : léger à redessiner
       [['x', b.x - 12], ['y', b.y - 12], ['width', b.width + 24], ['height', b.height + 24]].forEach(([k, v]) => fi.setAttribute(k, v)); }); }

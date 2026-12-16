@@ -25,53 +25,18 @@ def _a(effet, t, d, **kw):
 
 # ---------------------------------------------------------------------------------------------- 05-B
 def regler():
+    """05-B, version du 16/12 : le nombre défile, plus de réglette (« pas forcément nécessaire », R58)."""
     il = kit.Illu(569, 442, fermee=True, fond='#F4F0ED', nom='05-B · Retours acceptés pendant 30 jours')
-    X, Y, L = 36, 42, 497                       # panneau, coupé par le bas de la case
-    G, D = 80, 489                              # réglette : 14 jours à gauche, 60 à droite
-    px = lambda j: G + (j - 14) * (D - G) / 46
-    P, T0, DUR = px(30), .7, 1.7                # place de la poignée ; départ et durée, communs à tout ce qui la suit
-    course = P - G
-
-    il.piece('feuille-double-contour', X, Y, taille=(L, 470))
-    il.html(f'<div class="p" style="left:{X}px;top:{Y + 30}px;width:{L}px;display:flex;justify-content:center">{_t("Retours acceptés pendant", 20, "#595959")}</div>')
-
-    # le grand nombre : une fenêtre d'une ligne, une colonne de 14 à 30 qui monte au même rythme que la poignée
-    H, LN = 124, 142                            # hauteur d'une ligne (plus que le chiffre : les voisins restent cachés à l'arrêt), largeur de la fenêtre
-    col = ''.join(f'<span style="display:block;height:{H}px">{j}</span>' for j in range(14, 31))
-    fondu = f'linear-gradient(transparent 9px,#000 23px,#000 {H - 23}px,transparent {H - 9}px)'
-    il.html(f'<div class="p" data-calque="Nombre de jours" role="img" aria-label="30 jours" style="left:{X}px;top:{Y + 54}px;width:{L}px;height:{H}px;display:flex;justify-content:center;gap:10px">'
-            f'<span class="t" aria-hidden="true" style="position:relative;display:block;width:{LN}px;height:{H}px;overflow:hidden;-webkit-mask-image:{fondu};mask-image:{fondu}">'
-            f'<span {_a("deplace", T0, DUR, dy=16 * H)} style="position:absolute;left:0;top:{-16 * H}px;width:{LN}px;text-align:center;font-size:104px;line-height:{H}px;'
-            f'font-weight:600;letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:#1A1A1A">{col}</span></span>'
-            f'<span class="t" aria-hidden="true" style="font-size:38px;line-height:{H}px;letter-spacing:-.03em;color:#707070;position:relative;top:24px">jours</span></div>')
-
-    # la réglette : rail en creux, partie choisie en violet, graduations
-    R = Y + 206
-    il.html(f'<div class="p creux" data-calque="Rail" style="left:{G - 8}px;top:{R}px;width:{D - G + 16}px;height:16px;border-radius:8px;background:#EFEBE7"></div>')
-    il.html(f'<div class="p" data-calque="Durée choisie" style="left:{G - 8}px;top:{R}px;width:{course + 8}px;height:16px;border-radius:8px 0 0 8px;overflow:hidden">'
-            f'<div {_a("deplace", T0, DUR, dx=-course)} style="width:100%;height:100%;background:{VIOLET}"></div></div>')
-    gr = ''
-    for j in range(14, 61, 2):
-        fort = j in (14, 30, 60)
-        gr += f'<i style="position:absolute;left:{px(j) - .75:.2f}px;top:0;width:1.5px;height:{12 if fort else 7}px;border-radius:1px;background:{"#A39B93" if fort else "#D6D0C8"}"></i>'
-    il.html(f'<div class="p" data-calque="Graduations" style="left:0;top:{R + 30}px">{gr}</div>')
-    for j in (14, 30, 60):
-        il.html(f'<div class="p" style="left:{px(j) - 30:.2f}px;top:{R + 45}px;width:60px;text-align:center">{_t(j, 15, "#707070")}</div>')
-    with il.temps('deplace', t=T0, d=DUR, dx=-course):
-        il.html(f'<div class="p" data-calque="Poignée" style="left:{P - 20:.2f}px;top:{R - 12}px;width:40px;height:40px;border-radius:50%;background:linear-gradient(#FFFFFF,#F8F6F4);'
-                'box-shadow:0 0 0 1px rgba(125,104,86,.14),0 2px 3px rgba(96,65,36,.18),0 8px 14px rgba(96,65,36,.18);display:flex;align-items:center;justify-content:center">'
-                f'<i style="width:12px;height:12px;border-radius:50%;background:{VIOLET}"></i></div>')
-
-    # la règle qui en découle
-    B = R + 88
-    il.html(f'<div class="p" style="left:{X + 8}px;top:{B}px;width:{L - 16}px;height:1px;background:#EEEAE5"></div>')
-    non = il._flux('interrupteur-desactive', echelle=1.25)
-    # l'interrupteur de la banque, son vert passé au violet de l'image (R55) ; les blancs et les gris ne changent pas
+    X, Y, L, HP, M = 46, 56, 477, 330, 32; NON, OUI = il._flux('interrupteur-desactive', echelle=1.25), il._flux('interrupteur-active', echelle=1.25)
+    il.piece('feuille-double-contour', X, Y, taille=(L, HP))
+    il.html(f'<div class="p" style="left:{X}px;top:{Y + 34}px;width:{L}px;display:flex;flex-direction:column;align-items:center;gap:4px">{_t("Retours acceptés pendant", 20, "#595959")}'
+            f'<span style="display:flex;align-items:baseline;gap:10px">{il.defile(range(14, 31), 92, .8, 1.6)}<span class="t" style="font-size:30px;letter-spacing:-.03em;color:#707070;position:relative;top:-22px">jours</span></span></div>')
     il.html('<svg class="p" width="0" height="0" aria-hidden="true"><filter id="sillage-vert-en-violet" color-interpolation-filters="sRGB"><feColorMatrix values="'
             '.172 .656 .172 0 0  .465 .07 .465 0 0  -.209 1.418 -.209 0 0  0 0 0 1 0"/></filter></svg>')
-    oui = f'<div style="filter:url(#sillage-vert-en-violet)">{il._flux("interrupteur-active", echelle=1.25)}</div>'
-    il.html(f'<div class="p" data-calque="Au-delà" style="left:{G - 4}px;top:{B + 20}px;width:{D - G + 12}px;height:48px;display:flex;align-items:center;gap:16px">'
-            f'{il.carre_flux("hand-raised", 42, VIOLET)}{_t("Au-delà, me demander", 20, style="flex:1")}{il.bascule(non, oui, t=T0 + DUR + .35)}</div>')
+    for k, (icone, txt, t) in enumerate((('arrows-right-left', 'Accepter les échanges', 2.8), ('hand-raised', 'Au-delà, me demander', 3.4))):
+        y = Y + 190 + k * 66
+        il.html(f'<div class="p" data-calque="{txt}" style="left:{X + M}px;top:{y}px;width:{L - 2 * M}px;height:66px;border-top:1px solid #EEEAE5;display:flex;align-items:center;gap:16px">'
+                f'{il.carre_flux(icone, 40, VIOLET)}{_t(txt, 20, style="flex:1")}{il.bascule(NON, f"""<span style="display:block;filter:url(#sillage-vert-en-violet)">{OUI}</span>""", t=t)}</div>')
     return il
 
 

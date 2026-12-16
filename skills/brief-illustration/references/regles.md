@@ -396,3 +396,17 @@ Choisi par Louis le 15/12 (sélection Figma), après avoir refusé les ronds, le
 - Plus largement, deux objets et un lien ne font pas une illustration : il faut la scène autour (R4, R8).
 - **La leçon du quiz 2** : enlever ce qui gêne ne suffit presque jamais. Les versions épurées ont été refusées presque autant que les versions chargées. On **remplace** par quelque chose de juste.
 - **Deux cases voisines ne partagent ni la mécanique ni la silhouette** : Rendo v3, deux agents avaient chacun dessiné « trois visages reliés à une carte », côte à côte. Quand plusieurs agents dessinent une section, le tableau de série leur attribue à l'avance la composition et la référence de chaque case, pas seulement l'accent. Contrôle : regarder la section entière réduite, pas les images une par une.
+
+## Retours de Louis du 16/12/2026 (quiz 3, page Sillage)
+
+### R58. Garder les objets à leur taille d'usage : sinon, gadget
+Échange de taille de Sillage : une lettre L de 148 px sur une carte qui sort d'un grand sélecteur. « Trop voyant, gadget. » Le bénéfice (l'échange est prêt) se perdait dans l'effet.
+- **La question : le gros élément est-il l'information, ou un effet ?** Un délai choisi (« 30 jours ») ou une date de livraison peuvent être grands : c'est la réponse que le lecteur attend. Une lettre, une icône ou un bouton grossi n'apprend rien de plus en grand.
+- Préférer l'objet ordinaire bien fait : la commande, la ligne qui change, l'état. Cela ne veut pas dire vide ou gris (R55, R57).
+- **Pas d'accessoire pour justifier un mouvement ou un chiffre** : sous un nombre qui défile, la réglette n'est « pas forcément nécessaire ». La garder seulement si choisir dans une plage est le sujet.
+- À éviter : Sillage 04-B, première version.
+
+### R59. Le bas d'une carte ne s'entasse pas, et le détail réaliste reste discret
+- **Hero de Sillage** : trois rangées calmes, puis une dernière avec son cadre, son tag, sa phrase et deux boutons. « Trop d'éléments en bas, ça fait brouillon. » La ligne importante ressort par **un seul** écart avec les autres (ses deux boutons à la place du tag), pas par un cadre, un tag, une phrase et des boutons ensemble. Compter ce que la dernière rangée a de plus que ses voisines.
+- Cela n'interdit pas une rangée qui s'ouvre quand elle est **le** sujet et que le reste s'efface (Sillage 04-D, aimée : une carte nette devant une foule floue).
+- **Code-barres, QR code, tampon, cases d'un formulaire** : ils rendent un document crédible, mais un code-barres noir sur toute la largeur devient ce qu'on voit en premier. Le faire petit, en gris (`#B9B1A8`), dans un coin. Le noir reste à l'information.

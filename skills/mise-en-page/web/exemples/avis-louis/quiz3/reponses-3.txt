@@ -1,0 +1,24 @@
+Mes réponses (quiz 3, animations, 15/12) :
+
+* courant : A (Lueur bleue qui glisse) = oui ; B (Fil électrique vert, comme dans ta banque) = oui ; C (Point qui voyage) = pas répondu ; D (Trait qui se dessine et reste) = pas répondu (note : Pour les deux il faut que ça soit un poil plus lent)
+* arrivee : A (Le contour s’allume en entier) = pas répondu ; B (Un arc seulement, comme ta tuile Gmail) = pas répondu ; C (Une onde qui s’efface) = pas répondu ; D (L’icône s’enfonce un peu) = pas répondu (note : Gelle peut un peu sanenfoncer lais le but c’ets que le truc fasse un arv comme le truc avec l’effey electrique)
+* rythme : A (Lent, avec des pauses) = oui ; B (Rapide, sans pause) = pas répondu ; C (Un seul passage, puis plus rien) = pas répondu
+* fusion : A (Tous ensemble, puis un seul courant) = oui ; B (Chacun son tour) = pas répondu ; C (Ils fusionnent en courant électrique) = pas répondu ; D (Les traits se colorent et restent) = pas répondu
+* onglets : A (Un trait sous l’onglet) = oui ; B (L’onglet se remplit) = pas répondu ; C (Un anneau autour de l’icône) = pas répondu
+* etat : A (Le nouveau tag apparaît) = oui ; B (Le tag roule vers le haut) = pas répondu ; C (La coche se dessine) = pas répondu
+* liste : A (L’une après l’autre, par le bas) = oui ; B (D’un coup, du flou au net) = ça dépend ; C (L’une après l’autre, par le côté) = oui
+* chiffre : A (Les nombres défilent) = oui ; B (Défile avec la réglette) = pas répondu ; C (Remplacé d’un coup) = pas répondu
+* reponse : A (Trois points, puis la réponse) = oui ; B (Elle s’écrit lettre par lettre) = pas répondu ; C (La bulle apparaît) = pas répondu
+* decision : A (Le curseur vient cliquer) = oui ; B (Le bouton s’enfonce seul) = pas répondu ; C (Le bouton se remplit de bleu) = pas répondu
+* apres : A (Tout recommence) = oui ; B (Elle s’arrête, seul le courant continue) = pas répondu ; C (Elle s’arrête, et rejoue au survol) = pas répondu
+* page-hero : pas répondu (note : Probleme d’elelements en bas il y en a trop ca fait unpeu bouloie en bas)
+* page-outils : oui
+* page-suivi : oui
+* page-echange : non [pourquoi : Trop voyant, Gadget]
+* page-retour : pas répondu (note : J’aie pas le l’aniamtion et le code varre pas assez discret)
+* page-decision-page : oui
+* page-brancher : oui
+* page-regler : ça dépend (note : Le slider n’est pas forecement necessaire)
+* page-laisser : oui
+* page-avant : oui
+* page-apres-page : oui

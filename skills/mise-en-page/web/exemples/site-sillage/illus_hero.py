@@ -1,7 +1,7 @@
 """Sillage · 02-A (hero 946 × 440, sans fond) et 05-C (569 × 442, case fermée). Importer : hero(), laisser_faire() -> kit.Illu.
 
 Brief 02-A : la matinée de la boutique dans une grande carte. Quatre demandes en rangées égales, « En cours ». Trois passent à
-« Réglé » avec leur suite ; les rangées se resserrent alors pour laisser la place à celle de Jeanne, qui s'ouvre sur deux boutons.
+« Réglé » avec leur suite ; celle de Jeanne attend un choix : deux boutons à la place du tag.
 Brief 05-C : un téléphone posé, coupé par le bas de la case. Il s'allume, une seule notification, et c'est tout."""
 import os, sys
 sys.path.insert(0, os.path.expanduser('~/.claude/skills/illustrateur/web'))
@@ -26,56 +26,30 @@ def _regle(il, texte):
 
 
 def hero():
+    """Version du 16/12 : quatre rangées égales. Celle de Jeanne ne diffère que par ses deux boutons (R59)."""
     il = kit.Illu(946, 440, nom='02-A · Trois réglées, une vous attend')
-    L, H, MG = 946, 396, 36                     # la carte ; l'ombre vit dessous
-    R, Y0 = 58, 68                              # hauteur d'une rangée réglée, haut de la première
+    L, H, MG, R, Y0 = 946, 396, 36, 79, 76
     XI, XD, XS = 270, 318, 598                  # colonnes : icône, demande, suite
-    PY, PH = 252, 124                           # la rangée de Jeanne, ouverte
-    OUVRE = 2.8                                 # les rangées se resserrent et Jeanne s'ouvre
-    PAS = 79                                    # au départ : quatre rangées égales
-
-    il.piece('feuille-double-contour', 0, 0, taille=(L, H), nom='Carte')
-    il.html(_boite(MG, 26, L - 2 * MG, 24, 'display:flex;align-items:center;justify-content:space-between',
+    il.html(_boite(0, 0, L, H, 'border-radius:22px', classe='carte', nom='La matinée'))
+    il.html(_boite(MG, 28, L - 2 * MG, 24, 'display:flex;align-items:center;justify-content:space-between',
                    _t('Atelier Brume', 18) + _t(f'Mardi{NB}15 décembre, 9{NB}h{NB}41', 15, '#707070'), nom='En-tête'))
-
-    def rangee(c, av, nom, icone, demande, etat, t):
-        """Une rangée centrée sur c : visage, demande, état (qui change à t, collé à droite)."""
+    en_cours = lambda: il.tag('En cours', 'gris-en-cours')
+    rangs = [(2, 'Camille Roux', 'truck', f'Où est mon plaid{NB}?', 'Livraison prévue demain', .8),
+             (0, 'Hugo Martin', 'arrows-right-left', 'Échanger une chemise, M contre L', 'Taille L en stock', 1.6),
+             (1, 'Mehdi Benali', 'arrow-uturn-left', 'Renvoyer un tablier', 'Étiquette envoyée', 2.4),
+             (3, 'Jeanne Morel', 'arrow-uturn-left', 'Renvoyer une nappe', 'Après 35 jours', 3.3)]
+    for k, (av, nom, icone, demande, suite, t) in enumerate(rangs):
+        y = Y0 + R * k; c = y + R / 2
+        il.html(_boite(MG, y, L - 2 * MG, 1, 'background:#ECE7E1', nom='Trait'))
         il.avatar(av, MG, c - 20, taille=40)
         il.html(_boite(MG + 54, c - 14, 170, 28, 'display:flex;align-items:center', _t(nom, 17), nom=nom))
         il.carre(icone, XI, c - 16, taille=32, couleur=VERT)
         il.html(_boite(XD, c - 14, 300, 28, 'display:flex;align-items:center', _t(demande, 17), nom=demande))
-        b = il.bascule(il.tag('En cours', 'gris-en-cours'), etat, t).replace('class="bascule"', 'class="bascule" style="justify-items:end"', 1)
-        il.html(_boite(L - MG - 200, c - 16, 200, 32, 'display:flex;align-items:center;justify-content:flex-end', b, nom='État'))
-
-    def centre_depart(k): return Y0 + 2 + PAS * (k + .5)
-
-    demandes = [(2, 'Camille Roux', 'truck', f'Où est mon plaid{NB}?', 'Livraison prévue demain', .7),
-                (0, 'Hugo Martin', 'arrows-right-left', 'Échanger une chemise, M contre L', 'Taille L en stock', 1.35),
-                (1, 'Mehdi Benali', 'arrow-uturn-left', 'Renvoyer un tablier', 'Étiquette envoyée', 2.0)]
-    for k, (av, nom, icone, demande, suite, t) in enumerate(demandes):
-        c = Y0 + R * (k + .5)
-        with il.temps('deplace', t=OUVRE, d=.8, dy=centre_depart(k) - PAS / 2 - (c - R / 2)):
-            il.html(_boite(MG, c - R / 2, L - 2 * MG, 1, 'background:#ECE7E1', nom='Trait'))
-        with il.temps('deplace', t=OUVRE, d=.8, dy=centre_depart(k) - c):
-            rangee(c, av, nom, icone, demande, _regle(il, 'Réglé'), t)
-            with il.temps('fond', t=t + .15):
-                il.html(_boite(XS, c - 14, 200, 28, 'display:flex;align-items:center', _t(suite, 15, '#707070'), nom=suite))
-
-    # Jeanne : la seule qui vous attend
-    c = PY + 36
-    with il.temps('fond', t=OUVRE + .5, d=.5):
-        il.html(_boite(MG - 16, PY, L - 2 * MG + 32, PH, 'border-radius:16px', classe='rangee', nom='Rangée ouverte'))
-    with il.temps('deplace', t=OUVRE, d=.8, dy=centre_depart(3) - c):
-        # ce trait n'existe que rangée fermée : invisible dans l'image finale
-        il.html(f'<div class="p" data-a="sort" data-dy="0" data-t="{OUVRE}" data-d=".3" data-calque="Trait" '
-                f'style="left:{MG}px;top:{c - PAS / 2}px;width:{L - 2 * MG}px;height:1px;background:#ECE7E1;opacity:0"></div>')
-        rangee(c, 3, 'Jeanne Morel', 'arrow-uturn-left', 'Retour demandé après 35 jours', il.tag('À vous de décider', 'gris-point'), OUVRE - .15)
-    y = PY + PH - 16 - 42
-    with il.temps('fond', t=OUVRE + .75):
-        il.html(_boite(XD, y, 330, 42, 'display:flex;align-items:center', _t('Nappe en lin. Vos retours s’arrêtent à 30 jours.', 15, '#707070'), nom='Pourquoi'))
-    with il.temps('monte', t=OUVRE + .85, d=.6, dy=10):
-        il.html(_boite(L - MG - 240, y, 240, 42, 'display:flex;gap:8px;justify-content:flex-end',
-                       il._flux('bouton-sable', {'Join Waitlist': 'Refuser'}, .9) + il._flux('bouton-noir', {'Contact us': 'Accepter'}, .9), nom='Vos choix'))
+        with il.temps('fond', t=t + .15):
+            il.html(_boite(XS, c - 14, 170, 28, 'display:flex;align-items:center', _t(suite, 15, '#707070'), nom=suite))
+        fin = _regle(il, 'Réglé') if k < 3 else ('<span style="display:flex;gap:8px;white-space:nowrap">' + il._flux('bouton-sable', {'Join Waitlist': 'Refuser'}, .98)
+                                                 + il._flux('bouton-noir', {'Contact us': 'Accepter'}, .98) + '</span>')
+        il.html(_boite(L - MG - 240, c - 22, 240, 44, 'display:flex;align-items:center;justify-content:flex-end', il.bascule(en_cours(), fin, t, cote='droite'), nom='État'))
     return il
 
 
@@ -109,7 +83,7 @@ def laisser_faire():
 if __name__ == '__main__':
     d = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'captures')
     os.makedirs(d, exist_ok=True)
-    for f, code, hr, inst in ((hero, '02-A', True, (.1, 1.05, 2.3, 3.05, 3.3, 3.5, 3.8, 4.6)), (laisser_faire, '05-C', False, (.1, .9, 1.4, 1.9, 2.1, 2.35, 2.6, 4))):
+    for f, code, hr, inst in ((hero, '02-A', True, (.1, 1.4, 3.0, 4.6)), (laisser_faire, '05-C', False, (.1, .9, 1.4, 1.9, 2.1, 2.35, 2.6, 4))):
         il = f()
         il.rendu(os.path.join(d, code + '.png'))
         il.film(os.path.join(d, code + '-film.png'), inst)

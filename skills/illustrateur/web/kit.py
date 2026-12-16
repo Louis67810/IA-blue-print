@@ -39,6 +39,12 @@ def _insecables(t):
 
 _UID = itertools.count(1)
 
+def _tmp():
+    """Dossier des pages de rendu. KIT_TMP : un dossier à soi, utile dans un bac à sable (Codex) qui n'écrit pas dans le Temp de Windows."""
+    d = os.environ.get('KIT_TMP')
+    if not d: return tempfile.mkdtemp()
+    d = os.path.join(os.path.abspath(d), f'{os.getpid()}-{next(_UID)}'); os.makedirs(d, exist_ok=True); return d
+
 def logos():
     """Les logos d'outils connus utilisables dans il.tuile et il.rond."""
     return sorted(f[:-4] for f in os.listdir(os.path.join(ICI, 'pieces', 'logos')) if f.endswith('.png'))
@@ -72,7 +78,7 @@ class Illu:
         self.w, self.h, self.fond, self.nom, self.fermee = largeur, hauteur, fond, nom, fermee
         self.calques = []
         self.n = 0
-        self.boucle = 0      # secondes d'attente avant de rejouer la scène animée ; 0 = une seule fois
+        self.boucle = None   # secondes d'attente avant de rejouer la scène animée ; None = 4 s s'il y a une histoire (choix de Louis) ; 0 = une seule fois
 
     # -- animations (anim.js, voir ANIMATIONS.md) : on dessine l'état final, on dit seulement quand et comment il arrive ----
     _fige = False
@@ -81,6 +87,10 @@ class Illu:
         """Identifiant propre à cette illustration : plusieurs dans une page ne se mélangent pas leurs ombres et filtres."""
         if not hasattr(self, '_u'): self._u = next(_UID)
         return self._u
+
+    def _attente(self):
+        if self.boucle is not None: return self.boucle
+        return 4 if re.search(r'data-a=|class="bascule|data-frappe|data-boucle=0', '\n'.join(self.calques)) else 0
 
     def anime(self):
         return bool(re.search(r'data-a=|class="courant|class="bascule|data-frappe|data-voix', '\n'.join(self.calques)))
@@ -99,24 +109,25 @@ class Illu:
             p = ''.join(f' data-{k}="{v}"' for k, v in kw.items()) + (f' data-d="{d}"' if d is not None else '')
             self.calques = avant + [f'<div class="p temps" data-a="{effet}" data-t="{t}"{p} style="{o}">' + ''.join(self.calques) + '</div>']
 
-    def courant(self, chemin, couleur='#4FB4F2', sorte='segment', t=0, duree=1.4, repos=.8, boucle=True, base='#CECBCA', epaisseur=1.5, retour=False, longueur=26):
+    def courant(self, chemin, couleur='#4FB4F2', sorte='segment', t=0, duree=1.9, repos=2, boucle=True, base='#CECBCA', epaisseur=1.5, retour=False, longueur=26):
         """Un lien où quelque chose passe. chemin = attribut d d'un <path>, dessiné dans le sens du courant.
         sorte : 'segment' (lueur qui glisse, le câble de la banque 6175:443), 'electrique' (le fil vert 6175:444 : double brin qui tremble),
-                'perle' (un point qui voyage), 'trace' (le trait se dessine une fois et reste).
+                'perle' (un point qui voyage), 'trace' (le trait se dessine une fois et reste), 'arc' (le même, électrique : voir il.arrivee).
         base : couleur du fil au repos, None pour aucun. boucle=False : un seul passage."""
         self.n += 1; i = f'courant-{self.n}-{self._uid()}'
         fil = f'<path d="{chemin}" fill="none" stroke="{base}"/>' if base else ''
         def brin(l, op, w, col, bout='butt'):
             return (f'<path data-l="{l}" pathLength="100" d="{chemin}" fill="none" stroke="{col}" stroke-opacity="{op}" stroke-width="{w}" stroke-linecap="{bout}" '
-                    f'stroke-dasharray="{l} 300" stroke-dashoffset="{l / 2 - 50:g}"/>')
+                    f'stroke-dasharray="{l} 900" stroke-dashoffset="{l / 2 - 50:g}"/>')
         L = longueur; deg = [(L, .18), (L * .72, .3), (L * .46, .5), (L * .22, 1)]; fi = ''; at = ''
         if sorte == 'trace': tr = brin(100, 1, epaisseur, couleur)
         elif sorte == 'perle': tr = brin(.01, .22, 12, couleur, 'round') + brin(.01, 1, 6, couleur, 'round')
-        elif sorte == 'electrique':
+        elif sorte in ('electrique', 'arc'):
             fi = (f'<filter id="{i}" filterUnits="userSpaceOnUse" x="-10" y="-10" width="{self.w + 20}" height="{self.h + 20}" color-interpolation-filters="sRGB">'
                   '<feTurbulence type="fractalNoise" baseFrequency=".32" numOctaves="2" seed="7" result="b"/><feDisplacementMap in="SourceGraphic" in2="b" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>')
             at = f' filter="url(#{i})"'
             tr = ''.join(brin(l * 1.5, o, epaisseur + .3, couleur) for l, o in deg) + f'<g transform="translate(2.5 2)">' + ''.join(brin(l * 1.2, o, 1.2, '#FFFFFF') for l, o in deg) + '</g>'
+            if sorte == 'arc': tr = brin(100, .35, epaisseur + 2.4, couleur) + brin(100, 1, epaisseur, couleur) + f'<g transform="translate(1.5 1)">{brin(100, .9, 1, "#FFFFFF")}</g>'
         else: tr = ''.join(brin(l, o, epaisseur, couleur) for l, o in deg)
         self.calques.append(f'<svg class="p" data-calque="Courant" width="{self.w}" height="{self.h}" viewBox="0 0 {self.w} {self.h}" style="left:0;top:0;overflow:visible;pointer-events:none"><defs>{fi}</defs>{fil}'
                             f'<g class="courant" data-sorte="{sorte}" data-t="{t}" data-duree="{duree}" data-repos="{repos}"{"" if boucle else " data-boucle=0"}{" data-retour=1" if retour else ""}{at}>{tr}</g></svg>')
@@ -131,12 +142,49 @@ class Illu:
             self.calques[-1] = self.calques[-1].replace('pathLength="100"', f'pathLength="{10000 / part:.1f}"'); return self
         return self.courant(d, couleur, sorte, t, duree, boucle=sorte != 'trace', base=None, epaisseur=epaisseur)
 
+    def arrivee(self, x, y, l, h, rayon, couleur='#26E891', t=0, depuis='gauche', part=62, ecart=5, reste=True):
+        """Le courant arrive sur un outil : un arc électrique part du côté touché et court le long du contour, des deux côtés (demande de Louis, 16/12).
+        x, y, l, h, rayon : l'outil. depuis : 'gauche', 'droite', 'haut' ou 'bas'. part : % du tour. reste : un arc fin et calme demeure ensuite."""
+        x, y, l, h = x - ecart, y - ecart, l + 2 * ecart, h + 2 * ecart; r = min(rayon + ecart, l / 2, h / 2)
+        mil = [(x + l / 2, y), (x + l, y + h / 2), (x + l / 2, y + h), (x, y + h / 2)]
+        coin = [((x + l - r, y), (x + l, y + r)), ((x + l, y + h - r), (x + l - r, y + h)), ((x + r, y + h), (x, y + h - r)), ((x, y + r), (x + r, y))]
+        k = ('haut', 'droite', 'bas', 'gauche').index(depuis); P = lambda p: f'{p[0]:g} {p[1]:g}'; chemins = []
+        for sens in (1, 0):
+            d = 'M' + P(mil[k])
+            for i in range(4):
+                a, b = coin[(k + i) % 4] if sens else coin[(k - 1 - i) % 4][::-1]
+                d += f'L{P(a)}A{r:g} {r:g} 0 0 {sens} {P(b)}L{P(mil[(k + i + 1) % 4 if sens else (k - 1 - i) % 4])}'
+            chemins.append(d)
+        def pose(sorte, duree, ep):
+            for d in chemins:
+                self.courant(d, couleur, sorte, t, duree, boucle=False, base=None, epaisseur=ep)
+                self.calques[-1] = self.calques[-1].replace('pathLength="100"', f'pathLength="{20000 / part:.1f}"')
+        if reste: pose('trace', .7, 1.6)
+        with self.temps('sort', t=t + 1.5, d=.6, dy=0): pose('arc', .7, 2)
+        return self
+
+    @staticmethod
+    def defile(valeurs, taille=60, t=.8, d=1.4, couleur='#1A1A1A'):
+        """Fragment : les nombres défilent et s'arrêtent sur le dernier. Se pose dans un il.html."""
+        v = [str(x) for x in valeurs]; h = round(taille * 1.2); f = 'linear-gradient(transparent 4%,#000 22%,#000 78%,transparent 96%)'
+        return (f'<span role="img" aria-label="{v[-1]}" style="position:relative;display:inline-block;overflow:hidden;height:{h}px;vertical-align:bottom;font-size:{taille}px;line-height:{h}px;font-weight:600;letter-spacing:-.03em;'
+                f'font-variant-numeric:tabular-nums;color:{couleur};-webkit-mask-image:{f};mask-image:{f}"><span aria-hidden="true" style="visibility:hidden">{max(v, key=len)}</span>'
+                f'<span aria-hidden="true" data-a="deplace" data-dy="{h * (len(v) - 1)}" data-t="{t}" data-d="{d}" style="position:absolute;right:0;top:{-h * (len(v) - 1)}px;text-align:right">'
+                + ''.join(f'<span style="display:block;height:{h}px">{x}</span>' for x in v) + '</span></span>')
+
+    def points(self, x, y, t=.4, fin=1.6, echelle=1, style=''):
+        """Les trois points d'une réponse qui s'écrit. Là seulement pendant l'animation, entre t et fin."""
+        e = echelle; i = f'<i style="width:{7 * e:g}px;height:{7 * e:g}px;border-radius:50%;background:#A9A29B"></i>'
+        with self.temps('sort', t=fin, d=.2, dy=0):
+            self.html(f'<div class="p" data-calque="Écriture" data-a="fond" data-t="{t}" data-d=".3" style="left:{x}px;top:{y}px;height:{44 * e:g}px;padding:0 {16 * e:g}px;border-radius:{18 * e:g}px;background:#fff;box-shadow:var(--ombre-rangee);display:flex;gap:{5 * e:g}px;align-items:center;{style}">{i * 3}</div>')
+        return self
+
     def film(self, png, instants=(.1, .6, 1.2, 1.8, 2.6, 4), fond_page='#F7F5F3', marge=40, colonnes=2):
         """Planche de plusieurs instants de l'animation (en secondes), pour vérifier ce qui se passe en route."""
         import io
         from PIL import Image
         from playwright.sync_api import sync_playwright
-        f = os.path.join(tempfile.mkdtemp(), 'film.html'); b, self.boucle = self.boucle, 0
+        f = os.path.join(_tmp(), 'film.html'); b, self.boucle = self.boucle, 0
         open(f, 'w', encoding='utf8').write(self.page(False, fond_page=fond_page, marge=marge)); self.boucle = b
         L, H_ = int(self.w + 2 * marge), int(self.h + 2 * marge); n = len(instants); lig = -(-n // colonnes)
         o = Image.new('RGB', (colonnes * L, lig * H_), '#FFFFFF')
@@ -491,7 +539,7 @@ class Illu:
     # -- sortie ---------------------------------------------------------------------------------
     def fragment(self):
         fond = (f'background:{self.fond};' if self.fond else '') + ('overflow:clip;' if self.fermee else '')
-        return (f'<div class="illu" data-nom="{H.escape(self.nom)}" {f'data-boucle="{self.boucle}" ' if self.boucle else ''}style="width:{self.w}px;height:{self.h}px;{fond}">\n  '
+        return (f'<div class="illu" data-nom="{H.escape(self.nom)}" {f'data-boucle="{self._attente()}" ' if self._attente() else ''}style="width:{self.w}px;height:{self.h}px;{fond}">\n  '
                 + '\n  '.join(self.calques) + '\n</div>')
 
     def page(self, autonome=True, fond_page='#F7F5F3', marge=0):
@@ -515,7 +563,7 @@ class Illu:
 
     def rendu(self, png, echelle=2, fond_page='#F7F5F3', marge=40):
         """Capture Chrome (x2) de l'illustration avec une marge pour voir les ombres qui débordent."""
-        f = os.path.join(tempfile.mkdtemp(), 'illu.html'); self._fige = True      # capture = état final
+        f = os.path.join(_tmp(), 'illu.html'); self._fige = True      # capture = état final
         open(f, 'w', encoding='utf8').write(self.page(False, fond_page=fond_page, marge=marge)); self._fige = False
         return capture(f, png, self.w + 2 * marge, self.h + 2 * marge, echelle)
 
@@ -543,7 +591,7 @@ def capture(html, png, w, h, echelle=2):
     # Sans --disable-gpu : le rendu logiciel de Chrome perd des tuiles de 512 px quand de grandes ombres
     # (filtres SVG) se superposent ; le rendu GPU est celui d'un vrai navigateur.
     subprocess.run([chrome(), '--headless=new', '--hide-scrollbars', '--allow-file-access-from-files',
-                    f'--user-data-dir={tempfile.mkdtemp()}', f'--window-size={int(w)},{int(h)}', f'--force-device-scale-factor={echelle}',
+                    f'--user-data-dir={_tmp()}', f'--window-size={int(w)},{int(h)}', f'--force-device-scale-factor={echelle}',
                     '--virtual-time-budget=5000', f'--screenshot={png}', 'file:///' + os.path.abspath(html).replace(os.sep, '/')],
                    capture_output=True, timeout=180)
     return png

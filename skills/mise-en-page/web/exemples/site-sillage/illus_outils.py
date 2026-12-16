@@ -41,8 +41,8 @@ def outils():
     for n, t in tire.items():
         il.courant(chemin(n), '#CECBCA', 'trace', t=t, duree=.6, boucle=False, base=None, epaisseur=1)
     for n, t in passe.items():
-        il.courant(chemin(n), BLEU, 'segment', t=t, duree=1.3, repos=repos[n], base=None, epaisseur=2.5, longueur=34)
-    il.courant(chemin('gmail'), VERT, 'electrique', t=2.5, duree=1.1, repos=7, base=None, epaisseur=2.6, longueur=42)
+        il.courant(chemin(n), BLEU, 'segment', t=t, duree=1.9, repos=repos[n], base=None, epaisseur=2.5, longueur=34)
+    il.courant(chemin('gmail'), VERT, 'electrique', t=2.5, duree=1.9, repos=7, base=None, epaisseur=2.6, longueur=42)
     dx = (R ** 2 - 24 ** 2) ** .5
     for n in ronds:
         s = -1 if voie[n] < CX else 1
@@ -54,10 +54,10 @@ def outils():
     # l'arrivée du courant de Gmail : deux arcs partent de l'entrée du câble et font le tour du plateau
     x0, y0 = CX + dx, CY + 24
     for sens in (1, 0):
-        il.courant(f'M{x0:.2f} {y0}A{R} {R} 0 0 {sens} {2 * CX - x0:.2f} {2 * CY - y0}', VERT, 'trace', t=3.3, duree=.7, boucle=False, base=None, epaisseur=2.5)
+        il.courant(f'M{x0:.2f} {y0}A{R} {R} 0 0 {sens} {2 * CX - x0:.2f} {2 * CY - y0}', VERT, 'trace', t=3.9, duree=.7, boucle=False, base=None, epaisseur=2.5)
     il.html(f'<div class="p" data-calque="Nom et état" style="left:{CX - 130}px;top:{CY + R + 30}px;width:260px;display:flex;flex-direction:column;align-items:center;gap:12px">'
             + _t('Sillage', 26, style='font-weight:600;letter-spacing:-.02em')
-            + '<div class="centre">' + il.bascule(il.tag('Gmail à brancher', 'gris-point', 1.65), il.tag('Tout est branché', 'bleu-coche', 1.65), t=3.7)
+            + '<div class="centre">' + il.bascule(il.tag('Gmail à brancher', 'gris-point', 1.65), il.tag('Tout est branché', 'bleu-coche', 1.65), t=4.5)
             .replace('class="bascule"', 'class="bascule" style="justify-items:center"') + '</div></div>')
 
     # 3. les cartes, puis les ronds sur leur coin
@@ -82,9 +82,7 @@ def outils():
     for n, (x, y) in ronds.items():
         il.rond(n, x - RR, y - RR, 2 * RR)
     x, y = ronds['gmail']                       # le contour de Gmail s'allume avec celui de Sillage
-    r = RR + 5
-    for sens in (1, 0):
-        il.courant(f'M{x - r} {y}A{r} {r} 0 0 {sens} {x + r} {y}', VERT, 'trace', t=3.3, duree=.6, boucle=False, base=None, epaisseur=2.5)
+    il.arrivee(x - RR, y - RR, 2 * RR, 2 * RR, RR, VERT, t=3.9, depuis='gauche')
     return il
 
 

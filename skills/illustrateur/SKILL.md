@@ -144,8 +144,8 @@ Règles R48, R54 à R57 de `regles.md` ; images jugées dans `../brief-illustrat
 - **Agenda** : zoomé, coupé par un bord, peu de rendez-vous. Jamais de barre noire de l'heure, de barre isolée, ni de traînée de cartes.
 - **Ne pas corriger en vidant** : une image épurée et grise est refusée aussi.
 
-## Animer (début le 15/12)
-En web, une illustration peut raconter son bénéfice en mouvement : lire `web/ANIMATIONS.md`. Seulement si on le demande ; l'image finale doit être bonne sans mouvement.
+## Animer (choix de Louis, 16/12)
+En web, une illustration peut raconter son bénéfice en mouvement : `web/ANIMATIONS.md` dit quel geste il a choisi pour quel moment (courant, arrivée, liste, chiffre, réponse, décision…). Le lire dès que l'illustration est animée. Seulement si on le demande ; l'image finale doit être bonne sans mouvement. Des gestes ordinaires d'interface, jamais un objet gonflé (R58) ; rien d'entassé en bas (R59).
 
 ## Interdits
 - Cloner une illustration entière de la Section 1, ou en reconstruire une.

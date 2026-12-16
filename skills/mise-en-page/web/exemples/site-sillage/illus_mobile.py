@@ -10,8 +10,8 @@ def hero():
         il.html(f'<div class="p" style="left:26px;top:{y}px;width:328px;height:72px;border-top:1px solid #E6E0DA;display:flex;align-items:center;gap:12px"><span style="width:42px"></span><span style="font-size:16px;line-height:1.35">{n}<br><span style="font-size:14px;color:#777">{d}</span></span>'
                 f'<span style="margin-left:auto">{il.bascule(il.tag("En cours", "gris-en-cours"), il.tag("Réglé", "vert-coche"), .7 + k * .65, cote="droite")}</span></div>')
         il.avatar(a, 26, y + 15, 42)
-    il.html('<div class="p rangee" style="left:18px;top:274px;width:344px;height:156px;border-radius:14px"></div>'); il.avatar(3, 30, 290, 42)
-    il.html('<div class="p" style="left:84px;top:289px;font-size:16px;line-height:1.35">Jeanne Morel<br><span style="font-size:14px;color:#777">Retour après 35 jours</span></div>')
+    il.html('<div class="p" style="left:26px;top:268px;width:328px;height:1px;background:#E6E0DA"></div>'); il.avatar(3, 26, 290, 42)
+    il.html('<div class="p" style="left:80px;top:289px;font-size:16px;line-height:1.35">Jeanne Morel<br><span style="font-size:14px;color:#777">Renvoyer une nappe, reçue il y a 35 jours</span></div>')
     bt = 'flex:1;height:44px;border-radius:30px;display:grid;place-items:center;font-size:15px'
-    with il.temps('monte', t=2.9, dy=10): il.html(f'<div class="p" style="left:30px;top:362px;width:320px;display:flex;gap:10px"><span style="{bt};background:#F1EDE9">Refuser</span><span style="{bt};background:#1A1A1A;color:#fff">Accepter</span></div>')
+    with il.temps('monte', t=2.9, dy=10): il.html(f'<div class="p" style="left:26px;top:362px;width:328px;display:flex;gap:10px"><span style="{bt};background:#F1EDE9">Refuser</span><span style="{bt};background:#1A1A1A;color:#fff">Accepter</span></div>')
     return il

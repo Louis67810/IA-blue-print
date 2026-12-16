@@ -87,6 +87,12 @@ Le chemin est libre, ces points ne le sont pas : ce sont des décisions de Louis
 - **Web** : composer avec les pièces et sections du kit (`kit.py`, `page.py`), jamais refaire une pièce à la main en CSS ; contrôler avec la capture (`rendu`) comme dans Figma.
 - **La taille de l'emplacement** : elle change l'idée elle-même. La connaître avant de chercher une image, quand l'image va dans une mise en page.
 
+## Une page entière par plusieurs agents (Palier, 16/12)
+Quand Louis demande une page complète « avec des agents », un agent neuf par rôle, l'un après l'autre : textes et mise en page, idées, dessin, assemblage. Chacun lit son skill et les fichiers du précédent. Ce qui a compté :
+- **Relire entre deux agents** et compléter. Les textes étaient justes, mais il manquait la scène où tout se relie ; l'ajouter avant les idées a coûté dix lignes.
+- **Rendre les images et les renvoyer à l'illustrateur** au moins une fois, instants de l'animation compris. C'est là qu'on voit les cartes vides au départ, les courants trop rapides, une image creuse parce qu'elle refuse tout exemple (un devis sans montant). Dans une **image**, un exemple fictif crédible est permis ; dans les textes de la page, non.
+- Avec Codex, Chrome ne tourne pas dans son bac à sable : l'agent écrit, un autre rend les images. Consignes réutilisables : `../../mise-en-page/web/exemples/site-palier/prompts/`.
+
 ## Banques
 - Illustrations : `brief-illustration/references/banque/` (statut `project` dans `index.json`).
 - Sections : `mise-en-page/references/banque-sections-projet.md` (structure seulement).
